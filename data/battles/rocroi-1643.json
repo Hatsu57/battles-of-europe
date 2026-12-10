@@ -1,0 +1,116 @@
+{
+  "id": "rocroi-1643",
+  "name": "Battle of Rocroi",
+  "date": {
+    "start": "1643-05-19",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.93,
+    "lng": 4.52,
+    "place": "Rocroi, Ardennes",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Thirty Years' War (Franco-Spanish War)",
+  "warId": "thirty-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The young Duke of Enghien destroyed the Spanish army of Flanders' veteran infantry, a symbolic end to a century of Spanish military dominance.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    },
+    "b": {
+      "name": "Spanish Empire",
+      "parties": [
+        "Spain",
+        "Army of Flanders"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Louis, Duke of Enghien (later the Great Condé)"
+      }
+    ],
+    "b": [
+      {
+        "name": "Francisco de Melo"
+      },
+      {
+        "name": "Paul-Bernard, Count of Fontaine",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 23,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 27,000, though not all were engaged."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Very heavy: several thousand killed and thousands captured; figures vary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "A Spanish army from Flanders invaded northern France and besieged Rocroi, days after the death of Louis XIII.",
+  "summary": "The young Duke of Enghien routed the Spanish cavalry, swept around the rear of the Spanish army, and then wore down the famous Spanish tercios with artillery and repeated attacks until they surrendered.",
+  "backstory": "France and Spain had been at war since 1635. In May 1643, as Louis XIII died and the four-year-old Louis XIV took the throne, Francisco de Melo led the Army of Flanders into France and besieged Rocroi. The 21-year-old Duke of Enghien commanded the French relief army.",
+  "phases": [
+    {
+      "title": "Cavalry battle",
+      "time": "19 May, morning",
+      "description": "On the French right Enghien routed the Spanish cavalry wing, while on the left the French horse was beaten."
+    },
+    {
+      "title": "Enghien's sweep",
+      "description": "Enghien led his cavalry round behind the Spanish centre and routed the cavalry of the other wing."
+    },
+    {
+      "title": "The tercios",
+      "description": "The Spanish infantry squares held out against repeated attacks until they were surrounded and broken by artillery and cavalry; many surrendered."
+    }
+  ],
+  "significance": "Spain's army of Flanders lost its best infantry, and Enghien's reputation was made. Later writers treated Rocroi as the end of Spanish military supremacy; modern historians stress that Spain recovered and fought on until 1659, but the battle marked France's rise as Europe's leading power.",
+  "related": [
+    "nordlingen-1634"
+  ],
+  "sources": [
+    {
+      "title": "The Army of Flanders and the Spanish Road, 1567–1659",
+      "author": "Geoffrey Parker",
+      "year": 1972,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Rocroi",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Rocroi",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Rocroi"
+}

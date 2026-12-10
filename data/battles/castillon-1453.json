@@ -1,0 +1,115 @@
+{
+  "id": "castillon-1453",
+  "name": "Battle of Castillon",
+  "date": {
+    "start": "1453-07-17",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 44.85,
+    "lng": -0.03,
+    "place": "Castillon (now Castillon-la-Bataille), Gironde",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Hundred Years' War",
+  "warId": "hundred-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The last battle of the Hundred Years' War: French artillery destroyed the English army in Gascony and ended three centuries of English rule there.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France",
+        "Breton troops"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England",
+        "Gascon allies"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Jean Bureau"
+      }
+    ],
+    "b": [
+      {
+        "name": "John Talbot, Earl of Shrewsbury",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; no reliable figure."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; no reliable figure."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Heavy, including Talbot and his son; no reliable total."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "Bordeaux rebelled against France and called in the English; an English army under John Talbot tried to hold Gascony.",
+  "summary": "John Talbot attacked a fortified French artillery camp outside Castillon, believing the French were retreating. Massed French guns cut down his army, and Talbot was killed.",
+  "backstory": "The French had taken Normandy in 1450 and Gascony in 1451. In 1452 Bordeaux invited the English back, and the veteran Talbot retook much of the province. In 1453 French armies returned, and one besieged Castillon, building a fortified artillery park beside the Dordogne.",
+  "phases": [
+    {
+      "title": "Misleading report",
+      "time": "17 July",
+      "description": "Told that the French were withdrawing, Talbot hurried to attack before his whole army arrived."
+    },
+    {
+      "title": "Into the guns",
+      "description": "The English attacked the fortified camp and were shattered by about 300 guns of various sizes."
+    },
+    {
+      "title": "Flank attack",
+      "description": "Breton cavalry struck the English flank. Talbot's horse was killed by a cannonball; he was trapped and killed."
+    }
+  ],
+  "significance": "Bordeaux surrendered in October 1453. England lost all its French lands except Calais, and the Hundred Years' War ended without a formal treaty. Castillon is one of the first battles in Europe decided largely by field artillery.",
+  "related": [
+    "orleans-1428",
+    "agincourt-1415"
+  ],
+  "sources": [
+    {
+      "title": "The Hundred Years War",
+      "author": "Anne Curry",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Castillon",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Castillon",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Castillon",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Castillon"
+}

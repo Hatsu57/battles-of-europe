@@ -1,0 +1,149 @@
+{
+  "id": "dnieper-1943",
+  "name": "Battle of the Dnieper",
+  "date": {
+    "start": "1943-08-26",
+    "end": "1943-12-23",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.5,
+    "lng": 31.5,
+    "place": "The Dnieper river, from Smolensk to the Black Sea",
+    "modernCountry": "Ukraine",
+    "confidence": "high",
+    "note": "A front of about 1,400 km; the marker is on the middle Dnieper."
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "One of the largest operations of the war: the Red Army crossed the Dnieper, liberated Kiev and much of left-bank Ukraine, and broke Germany's planned 'East Wall'.",
+  "belligerents": {
+    "a": {
+      "name": "Soviet Union",
+      "parties": [
+        "Soviet Union"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Georgy Zhukov"
+      },
+      {
+        "name": "Nikolai Vatutin"
+      },
+      {
+        "name": "Ivan Konev"
+      },
+      {
+        "name": "Konstantin Rokossovsky"
+      },
+      {
+        "name": "Rodion Malinovsky"
+      },
+      {
+        "name": "Fyodor Tolbukhin"
+      }
+    ],
+    "b": [
+      {
+        "name": "Erich von Manstein"
+      },
+      {
+        "name": "Ewald von Kleist"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 2.6 million."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 1.25 million."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 1.3 million casualties, including about 417,000 killed and missing (Krivosheev)."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Several hundred thousand; estimates vary widely."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Soviet victory"
+  },
+  "cause": "After Kursk, the Red Army pursued the retreating Germans to the Dnieper, where Hitler ordered a defensive line to be held.",
+  "summary": "The Red Army pursued the Germans to the Dnieper and crossed the great river at dozens of points, often on improvised rafts. Kiev was liberated in November, and the German defensive line along the river was broken.",
+  "backstory": "Germany's failure at Kursk in July 1943 handed the initiative to the Red Army for good. Soviet offensives drove Army Group South back across eastern Ukraine. Hitler ordered a stand on the 'Panther–Wotan' line along the Dnieper, but much of it had not been fortified.",
+  "phases": [
+    {
+      "title": "Race to the river",
+      "time": "August–September",
+      "description": "Soviet fronts advanced on a broad front; the Germans destroyed what they could as they withdrew (scorched earth)."
+    },
+    {
+      "title": "Bridgeheads",
+      "time": "Late September–October",
+      "description": "Soviet troops crossed the wide river on improvised craft and seized many bridgeheads; a Soviet airborne drop at Kanev failed."
+    },
+    {
+      "title": "Kiev",
+      "time": "3–6 November",
+      "description": "A surprise attack from the Lyutezh bridgehead north of the city liberated Kiev on 6 November."
+    },
+    {
+      "title": "German counter-attacks",
+      "time": "November–December",
+      "description": "Manstein counter-attacked west of Kiev at Zhitomir, but the Soviets held most of their gains."
+    }
+  ],
+  "significance": "Left-bank Ukraine and Kiev were liberated, and the Germans' hope of a stable eastern front ended. The cost was enormous: some 2,400 Soviet soldiers were made Heroes of the Soviet Union for the crossing alone.",
+  "related": [
+    "kursk-1943",
+    "bagration-1944"
+  ],
+  "sources": [
+    {
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler",
+      "author": "David M. Glantz and Jonathan M. House",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century",
+      "author": "G. F. Krivosheev (ed.)",
+      "year": 1997,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Dnieper",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Dnieper",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Dnieper",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of the Dnieper"
+}

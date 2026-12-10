@@ -1,0 +1,121 @@
+{
+  "id": "molodi-1572",
+  "name": "Battle of Molodi",
+  "date": {
+    "start": "1572-07-29",
+    "end": "1572-08-02",
+    "precision": "day",
+    "note": "Old Style dates."
+  },
+  "location": {
+    "lat": 55.28,
+    "lng": 37.5,
+    "place": "Molodi, about 60 km south of Moscow",
+    "modernCountry": "Russia",
+    "confidence": "high"
+  },
+  "war": "Russo-Crimean Wars",
+  "warId": "russo-crimean-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed a large Crimean–Ottoman invasion aimed at Moscow, a year after the Crimeans had burned the city, and secured Russia's hold on the Volga.",
+  "belligerents": {
+    "a": {
+      "name": "Tsardom of Russia",
+      "parties": [
+        "Tsardom of Russia"
+      ]
+    },
+    "b": {
+      "name": "Crimean Khanate",
+      "parties": [
+        "Crimean Khanate",
+        "Ottoman janissaries",
+        "Nogai Horde"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Mikhail Vorotynsky"
+      },
+      {
+        "name": "Dmitry Khvorostinin"
+      }
+    ],
+    "b": [
+      {
+        "name": "Devlet I Giray"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Modern estimates about 20,000–25,000; uncertain."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Modern estimates range widely, from about 40,000 upward."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Very heavy; the Crimean army is reported to have lost most of its men."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Russian victory"
+  },
+  "cause": "Khan Devlet Giray, who had burned Moscow in 1571, invaded again to force Russia to give up Kazan and Astrakhan.",
+  "summary": "Devlet Giray's Crimean army marched on Moscow, but was forced to turn on its Russian pursuers at Molodi. For days the Russians held a mobile wooden fortress against the Crimean assaults, then attacked from two sides and routed the invaders.",
+  "backstory": "In 1571 the Crimean Tatars broke through and burned Moscow. Encouraged, Devlet Giray returned in 1572 with a larger army, including Ottoman janissaries, intending to conquer Muscovy. Prince Vorotynsky commanded the Russian frontier army with a portable wooden fortress, the gulyay-gorod.",
+  "phases": [
+    {
+      "title": "The Khan crosses the Oka",
+      "time": "Late July",
+      "description": "The Crimean army slipped past the Russian line on the Oka and marched on Moscow, with the Russians following."
+    },
+    {
+      "title": "Rearguard attacked",
+      "time": "29–30 July",
+      "description": "Khvorostinin attacked the Crimean rearguard near Molodi, forcing the khan to turn and fight."
+    },
+    {
+      "title": "The walking fortress",
+      "time": "30 July–2 August",
+      "description": "Russian troops held the gulyay-gorod against repeated assaults. On 2 August Vorotynsky led troops round to attack the Crimeans from behind while the fort's garrison sallied; the Crimean army was routed."
+    }
+  ],
+  "significance": "Russia kept Kazan and Astrakhan, and the Crimean Khanate did not attempt a full conquest of Muscovy again. Though little known in the West, Molodi is regarded by Russian historians as one of the decisive battles of the 16th century.",
+  "related": [
+    "kazan-1552"
+  ],
+  "sources": [
+    {
+      "title": "Russia's Steppe Frontier: The Making of a Colonial Empire, 1500–1800",
+      "author": "Michael Khodarkovsky",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Ivan the Terrible",
+      "author": "Isabel de Madariaga",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Molodi",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Molodi",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Molodi"
+}

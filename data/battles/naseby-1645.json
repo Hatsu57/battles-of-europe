@@ -1,0 +1,131 @@
+{
+  "id": "naseby-1645",
+  "name": "Battle of Naseby",
+  "date": {
+    "start": "1645-06-14",
+    "precision": "day",
+    "note": "14 June 1645 (Old Style)."
+  },
+  "location": {
+    "lat": 52.4,
+    "lng": -0.98,
+    "place": "Naseby, Northamptonshire",
+    "modernCountry": "United Kingdom",
+    "confidence": "high"
+  },
+  "war": "First English Civil War",
+  "warId": "english-civil-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The New Model Army destroyed Charles I's main field army, deciding the First English Civil War.",
+  "belligerents": {
+    "a": {
+      "name": "Parliament (New Model Army)",
+      "parties": [
+        "Parliamentarians"
+      ]
+    },
+    "b": {
+      "name": "Royalists",
+      "parties": [
+        "Royalists"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Sir Thomas Fairfax"
+      },
+      {
+        "name": "Oliver Cromwell"
+      },
+      {
+        "name": "Henry Ireton",
+        "fate": "wounded"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles I"
+      },
+      {
+        "name": "Prince Rupert of the Rhine"
+      },
+      {
+        "name": "Lord Astley"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 13,500–15,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 9,000–12,000."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "About 1,000 killed and around 4,500 captured, including almost all the infantry; the artillery and baggage were lost."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Parliamentarian victory"
+  },
+  "cause": "The newly formed New Model Army forced battle on the king's smaller army in the Midlands.",
+  "summary": "The New Model Army met Charles I's army near Naseby. Rupert's cavalry charge carried away one wing but rode off the field; Cromwell's cavalry routed the other Royalist wing and then surrounded the king's infantry, almost all of whom were captured.",
+  "backstory": "Parliament had created the New Model Army in early 1645, a national, professional army under Sir Thomas Fairfax. The king's army had stormed Leicester in May. Fairfax marched to intercept, and Cromwell joined him with cavalry the day before the battle.",
+  "phases": [
+    {
+      "title": "Rupert charges",
+      "time": "14 June, morning",
+      "description": "Prince Rupert's cavalry routed Ireton's horse on the Parliamentarian left, then rode on to attack the baggage train."
+    },
+    {
+      "title": "Infantry battle",
+      "description": "The veteran Royalist infantry pushed back the New Model foot in the centre."
+    },
+    {
+      "title": "Cromwell decides it",
+      "description": "Cromwell's cavalry routed the Royalist horse on the other wing, then turned on the Royalist infantry, with Okey's dragoons attacking from the flank. The Royalist foot surrendered."
+    }
+  ],
+  "significance": "The king never raised another army as strong. His captured private letters, showing he sought Irish and foreign troops, were published by Parliament. The war ended in 1646 and, after a second civil war, Charles was tried and executed in 1649.",
+  "related": [
+    "marston-moor-1644"
+  ],
+  "sources": [
+    {
+      "title": "Naseby: The Decisive Campaign",
+      "author": "Glenn Foard",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Civil War: The Wars of the Three Kingdoms, 1638–1660",
+      "author": "Trevor Royle",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Naseby",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Naseby",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Naseby",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Naseby"
+}

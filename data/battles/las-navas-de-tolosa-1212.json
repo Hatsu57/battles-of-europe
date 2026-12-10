@@ -1,0 +1,123 @@
+{
+  "id": "las-navas-de-tolosa-1212",
+  "name": "Battle of Las Navas de Tolosa",
+  "date": {
+    "start": "1212-07-16",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 38.28,
+    "lng": -3.58,
+    "place": "Near Santa Elena, Sierra Morena, Jaén",
+    "modernCountry": "Spain",
+    "confidence": "medium"
+  },
+  "war": "Reconquista",
+  "warId": "reconquista",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Broke Almohad power in Iberia and opened Andalusia to the Christian kingdoms; the turning point of the Reconquista.",
+  "belligerents": {
+    "a": {
+      "name": "Christian kingdoms",
+      "parties": [
+        "Castile",
+        "Aragon",
+        "Navarre",
+        "Portuguese and crusader contingents"
+      ]
+    },
+    "b": {
+      "name": "Almohad Caliphate",
+      "parties": [
+        "Almohad Caliphate"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Alfonso VIII of Castile"
+      },
+      {
+        "name": "Peter II of Aragon"
+      },
+      {
+        "name": "Sancho VII of Navarre"
+      }
+    ],
+    "b": [
+      {
+        "name": "Muhammad al-Nasir"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Contemporary figures are not reliable; modern estimates vary widely."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Contemporary figures are enormous and not reliable."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Very heavy; chronicles give huge figures that are not credible."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Christian victory"
+  },
+  "cause": "After the Almohads crushed Castile at Alarcos in 1195, Pope Innocent III proclaimed a crusade and the Christian kings united against them.",
+  "summary": "The united armies of Castile, Aragon and Navarre crossed the Sierra Morena by a hidden pass and attacked the Almohad caliph's army. A final charge by the three kings broke through to the caliph's camp; al-Nasir fled and his army was destroyed.",
+  "backstory": "The Almohads, a Berber dynasty from Morocco, controlled al-Andalus and had beaten Alfonso VIII badly at Alarcos. In 1211 the caliph al-Nasir took the castle of Salvatierra. Alfonso secured a crusade from the pope, and knights from across Europe gathered at Toledo with the armies of Castile, Aragon and Navarre, although most of the foreign crusaders went home before the battle.",
+  "phases": [
+    {
+      "title": "The hidden pass",
+      "time": "July 1212",
+      "description": "The Almohads held the main pass through the Sierra Morena. A shepherd reportedly showed the Christians another route, and they came down onto the plain of Las Navas."
+    },
+    {
+      "title": "Frontal attack",
+      "time": "16 July",
+      "description": "The Christian vanguard attacked up the slope; the fighting was hard and the lines wavered."
+    },
+    {
+      "title": "The kings charge",
+      "description": "The three kings led their reserves into the attack. The Navarrese reached the caliph's fortified camp, said to be ringed with chained guards. Al-Nasir fled and his army collapsed."
+    }
+  ],
+  "significance": "Almohad power in Spain collapsed within a generation. Castile and Aragon went on to take Córdoba (1236), Valencia (1238) and Seville (1248), leaving only the Emirate of Granada in Muslim hands. The chains of Navarre's coat of arms are traditionally linked to the battle.",
+  "sources": [
+    {
+      "title": "De rebus Hispaniae",
+      "author": "Rodrigo Jiménez de Rada",
+      "type": "primary"
+    },
+    {
+      "title": "Reconquest and Crusade in Medieval Spain",
+      "author": "Joseph F. O'Callaghan",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Las Navas de Tolosa",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Las Navas de Tolosa",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Las Navas de Tolosa"
+}

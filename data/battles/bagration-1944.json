@@ -1,0 +1,146 @@
+{
+  "id": "bagration-1944",
+  "name": "Operation Bagration",
+  "date": {
+    "start": "1944-06-22",
+    "end": "1944-08-19",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 53.9,
+    "lng": 27.56,
+    "place": "Belarus, centred on Minsk",
+    "modernCountry": "Belarus",
+    "confidence": "high",
+    "note": "A front of several hundred kilometres; the marker is at Minsk."
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The destruction of German Army Group Centre, the heaviest single defeat in German military history, which carried the Red Army to the Vistula.",
+  "belligerents": {
+    "a": {
+      "name": "Soviet Union",
+      "parties": [
+        "Soviet Union"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Aleksandr Vasilevsky"
+      },
+      {
+        "name": "Georgy Zhukov"
+      },
+      {
+        "name": "Konstantin Rokossovsky"
+      },
+      {
+        "name": "Ivan Chernyakhovsky"
+      },
+      {
+        "name": "Ivan Bagramyan"
+      },
+      {
+        "name": "Georgy Zakharov"
+      }
+    ],
+    "b": [
+      {
+        "name": "Ernst Busch"
+      },
+      {
+        "name": "Walter Model"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 1.7–2.3 million."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 800,000–850,000 in Army Group Centre."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 765,000 casualties, including about 180,000 killed and missing (Krivosheev)."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Estimates range from about 300,000 to 450,000 killed, wounded and captured."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Soviet victory"
+  },
+  "cause": "The Red Army's summer offensive of 1944 aimed to destroy Army Group Centre and liberate Belarus.",
+  "summary": "Three years to the day after Germany invaded the Soviet Union, four Soviet fronts attacked Army Group Centre in Belarus. Ordered to hold fortified towns, German forces were encircled one after another, Minsk was liberated, and the Red Army swept about 500 km west to the Vistula.",
+  "backstory": "Expecting the main Soviet blow in Ukraine, the Germans had moved their reserves south. Army Group Centre held a long salient in Belarus with few panzer divisions. Hitler ordered key towns to be held as 'fortresses'. The Soviets massed huge forces in secret, with partisans attacking German railways just before the offensive.",
+  "phases": [
+    {
+      "title": "Breakthrough",
+      "time": "22–28 June",
+      "description": "Four Soviet fronts attacked on the anniversary of the German invasion. Vitebsk and Bobruisk were encircled."
+    },
+    {
+      "title": "Minsk",
+      "time": "3 July",
+      "description": "Soviet tank armies liberated Minsk, trapping over 100,000 Germans to the east."
+    },
+    {
+      "title": "Pursuit",
+      "time": "July–August",
+      "description": "The Red Army advanced about 500 km to the Vistula and the borders of East Prussia, and took Vilnius, Lublin and Brest."
+    }
+  ],
+  "significance": "Army Group Centre was destroyed, opening the road to Poland and Germany. In July 57,000 German prisoners were paraded through Moscow. Coming just after D-Day, it showed that Germany's defeat was now only a matter of time.",
+  "related": [
+    "kursk-1943",
+    "warsaw-uprising-1944",
+    "vistula-oder-1945"
+  ],
+  "sources": [
+    {
+      "title": "Bagration 1944: The Destruction of Army Group Centre",
+      "author": "Steven J. Zaloga",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler",
+      "author": "David M. Glantz and Jonathan M. House",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century",
+      "author": "G. F. Krivosheev (ed.)",
+      "year": 1997,
+      "type": "secondary"
+    },
+    {
+      "title": "Operation Bagration",
+      "url": "https://en.wikipedia.org/wiki/Operation_Bagration",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Operation Bagration"
+}

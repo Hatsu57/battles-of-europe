@@ -1,0 +1,128 @@
+{
+  "id": "kunersdorf-1759",
+  "name": "Battle of Kunersdorf",
+  "date": {
+    "start": "1759-08-12",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 52.37,
+    "lng": 14.6,
+    "place": "Kunersdorf (Kunowice), near Frankfurt an der Oder",
+    "modernCountry": "Poland",
+    "confidence": "high"
+  },
+  "war": "Seven Years' War",
+  "warId": "seven-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "A Russian–Austrian army destroyed Frederick the Great's army, the worst defeat of his reign; Prussia was saved only by its enemies' failure to follow up.",
+  "belligerents": {
+    "a": {
+      "name": "Russia and Austria",
+      "parties": [
+        "Russian Empire",
+        "Habsburg Monarchy"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of Prussia",
+      "parties": [
+        "Kingdom of Prussia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Pyotr Saltykov"
+      },
+      {
+        "name": "Ernst Gideon von Laudon"
+      }
+    ],
+    "b": [
+      {
+        "name": "Frederick II"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 59,000–64,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 50,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 15,000–16,000 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 19,000 killed, wounded and captured; only a few thousand stayed with the colours that night."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Russian–Austrian victory"
+  },
+  "cause": "A Russian army joined by an Austrian corps advanced to the Oder, threatening Berlin; Frederick attacked it in its entrenched camp.",
+  "summary": "Frederick attacked the Russian and Austrian armies on the hills of Kunersdorf. After early success he pressed on against the strong centre in the summer heat, and his exhausted army was routed by Laudon's cavalry.",
+  "backstory": "By 1759 Prussia was worn down by three years of war on several fronts. The Russian army under Saltykov defeated a Prussian corps at Kay in July and joined Laudon's Austrians near Frankfurt an der Oder. Frederick marched to attack them on the hills of Kunersdorf.",
+  "phases": [
+    {
+      "title": "Flank attack",
+      "time": "12 August, morning",
+      "description": "After a long march, the Prussians attacked the Russian left on the Mühlberg heights and took it."
+    },
+    {
+      "title": "The Kuhgrund",
+      "time": "Afternoon",
+      "description": "Frederick pressed his exhausted troops on against the Russian centre on the Spitzberg, across a steep ravine. Attacks failed with heavy losses."
+    },
+    {
+      "title": "Collapse",
+      "time": "Evening",
+      "description": "Laudon's cavalry charged the disordered Prussians, and the army fled. Frederick had a horse shot under him; a snuffbox in his pocket stopped a bullet."
+    }
+  ],
+  "significance": "Frederick wrote that all was lost and considered suicide. But the allies, quarrelling and fearful of losses, did not march on Berlin, an escape he called 'the miracle of the House of Brandenburg'. Prussia survived until Russia left the war in 1762.",
+  "related": [
+    "rossbach-1757",
+    "leuthen-1757"
+  ],
+  "sources": [
+    {
+      "title": "Frederick the Great: A Military Life",
+      "author": "Christopher Duffy",
+      "year": 1985,
+      "type": "secondary"
+    },
+    {
+      "title": "The Seven Years War in Europe, 1756–1763",
+      "author": "Franz A. J. Szabo",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Kunersdorf",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Kunersdorf",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kunersdorf",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Kunersdorf"
+}

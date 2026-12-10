@@ -1,0 +1,125 @@
+{
+  "id": "valmy-1792",
+  "name": "Battle of Valmy",
+  "date": {
+    "start": "1792-09-20",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.08,
+    "lng": 4.77,
+    "place": "Valmy, Marne",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "War of the First Coalition",
+  "warId": "war-of-the-first-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The French revolutionary army stopped the Prussian invasion; the next day the monarchy was abolished and the Republic proclaimed.",
+  "belligerents": {
+    "a": {
+      "name": "Revolutionary France",
+      "parties": [
+        "Revolutionary France"
+      ]
+    },
+    "b": {
+      "name": "Prussia and émigrés",
+      "parties": [
+        "Kingdom of Prussia",
+        "French émigrés"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "François Christophe Kellermann"
+      },
+      {
+        "name": "Charles François Dumouriez"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles William Ferdinand, Duke of Brunswick"
+      },
+      {
+        "name": "Frederick William II"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 47,000 in the two French armies, roughly 36,000 engaged."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 34,000–35,000."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "medium",
+      "note": "Very light for so famous a battle: a few hundred on each side, mostly from the cannonade."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "French victory"
+  },
+  "cause": "Prussia and Austria invaded France to restore Louis XVI's authority; the Prussian army was marching on Paris.",
+  "summary": "At Valmy the revolutionary army and the Prussian invaders exchanged a long cannonade. When the French held firm, cheering 'Vive la Nation!', the Duke of Brunswick called off his infantry attack, and the Prussians soon withdrew from France.",
+  "backstory": "France declared war on Austria in April 1792, and Prussia joined Austria. The Duke of Brunswick's army took Longwy and Verdun and threatened Paris, provoking the September Massacres and the overthrow of the king. Dumouriez and Kellermann gathered their armies across the Prussian line of advance in the Argonne.",
+  "phases": [
+    {
+      "title": "Cannonade",
+      "time": "20 September, morning",
+      "description": "In fog and rain, the two armies exchanged a long artillery bombardment; the French gunners, many from the old royal army, held their own."
+    },
+    {
+      "title": "'Vive la Nation!'",
+      "time": "About 1 pm",
+      "description": "As the Prussian infantry formed to attack, Kellermann waved his hat on his sword and his troops cheered. Brunswick, seeing them stand firm, called off the attack."
+    },
+    {
+      "title": "Withdrawal",
+      "time": "Late September",
+      "description": "With disease in his army and supplies short, Brunswick negotiated and retreated across the frontier."
+    }
+  ],
+  "significance": "France was saved from invasion. On 21–22 September the Convention abolished the monarchy and proclaimed the Republic. Goethe, who was present, later wrote that a new era of world history began that day. Within weeks French armies were on the offensive in Belgium and the Rhineland.",
+  "related": [
+    "fleurus-1794"
+  ],
+  "sources": [
+    {
+      "title": "The French Revolutionary Wars, 1787–1802",
+      "author": "T. C. W. Blanning",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "Campaign in France 1792",
+      "author": "Johann Wolfgang von Goethe",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Valmy",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Valmy",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Valmy",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Valmy"
+}

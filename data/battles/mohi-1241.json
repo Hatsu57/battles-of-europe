@@ -1,0 +1,134 @@
+{
+  "id": "mohi-1241",
+  "name": "Battle of Mohi",
+  "altNames": [
+    "Battle of the Sajó River"
+  ],
+  "date": {
+    "start": "1241-04-11",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 47.98,
+    "lng": 20.93,
+    "place": "Mohi, on the Sajó river",
+    "modernCountry": "Hungary",
+    "confidence": "high"
+  },
+  "war": "Mongol invasion of Europe",
+  "warId": "mongol-invasion-europe",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed the Hungarian royal army and laid the Kingdom of Hungary open to a year of Mongol devastation.",
+  "belligerents": {
+    "a": {
+      "name": "Mongol Empire",
+      "parties": [
+        "Mongol Empire"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of Hungary",
+      "parties": [
+        "Kingdom of Hungary",
+        "Croatia",
+        "Knights Templar"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Batu Khan"
+      },
+      {
+        "name": "Subutai"
+      }
+    ],
+    "b": [
+      {
+        "name": "Béla IV"
+      },
+      {
+        "name": "Coloman of Galicia",
+        "fate": "mortally wounded"
+      },
+      {
+        "name": "Ugrin Csák",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Very heavy; much of the Hungarian army, two archbishops and several bishops were killed."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Mongol victory"
+  },
+  "cause": "Batu Khan invaded Hungary, which had given refuge to the Cumans fleeing the Mongols.",
+  "summary": "The Mongols forced the bridge over the Sajó and surrounded the Hungarian army in its wagon fort. They left an escape route open, then cut down the fleeing troops along the road. King Béla escaped; his army was destroyed.",
+  "backstory": "Béla IV had admitted the Cuman khan Köten and his people, whom the Mongols considered their subjects. Hungarian nobles, suspicious of the Cumans, murdered Köten, and the Cumans left the country just as the Mongols invaded through the Carpathians in March 1241. Béla gathered his army at Pest and marched east to meet them.",
+  "phases": [
+    {
+      "title": "The bridge",
+      "time": "10–11 April, night",
+      "description": "The Hungarians camped behind the Sajó, holding the bridge. The Mongols forced the bridge with stone-throwers while Subutai crossed further south."
+    },
+    {
+      "title": "The wagon fort",
+      "time": "11 April",
+      "description": "Surrounded on three sides, the Hungarians packed into their wagon laager, where arrows and fire arrows caused heavy losses."
+    },
+    {
+      "title": "The gap",
+      "description": "The Mongols left a gap to the west; fleeing Hungarians streamed through it and were cut down over two days of pursuit. Béla escaped."
+    }
+  ],
+  "significance": "The Mongols occupied the Hungarian plain for a year, killing or displacing a large part of the population; estimates of the losses vary widely. They withdrew in 1242, probably after news of the Great Khan Ögedei's death. Béla rebuilt the kingdom with stone castles and new settlers.",
+  "related": [
+    "legnica-1241",
+    "kiev-1240"
+  ],
+  "sources": [
+    {
+      "title": "Carmen miserabile",
+      "author": "Master Roger of Torre Maggiore",
+      "type": "primary"
+    },
+    {
+      "title": "Historia Salonitana",
+      "author": "Thomas of Split",
+      "type": "primary"
+    },
+    {
+      "title": "The Mongols and the West, 1221–1410",
+      "author": "Peter Jackson",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Mohi",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Mohi"
+}

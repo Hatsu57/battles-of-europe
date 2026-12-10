@@ -1,0 +1,146 @@
+{
+  "id": "trafalgar-1805",
+  "name": "Battle of Trafalgar",
+  "date": {
+    "start": "1805-10-21",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 36.2,
+    "lng": -6.25,
+    "place": "Off Cape Trafalgar, near Cádiz",
+    "modernCountry": "Spain",
+    "confidence": "high",
+    "note": "Fought at sea west of Cape Trafalgar."
+  },
+  "war": "War of the Third Coalition",
+  "warId": "war-of-the-third-coalition",
+  "type": "naval",
+  "tier": 1,
+  "tierReason": "Nelson's destruction of the Franco-Spanish fleet secured British command of the sea for the rest of the Napoleonic Wars.",
+  "belligerents": {
+    "a": {
+      "name": "United Kingdom",
+      "parties": [
+        "United Kingdom"
+      ]
+    },
+    "b": {
+      "name": "France and Spain",
+      "parties": [
+        "French Empire",
+        "Spain"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Horatio Nelson",
+        "fate": "killed"
+      },
+      {
+        "name": "Cuthbert Collingwood"
+      }
+    ],
+    "b": [
+      {
+        "name": "Pierre-Charles Villeneuve",
+        "fate": "captured"
+      },
+      {
+        "name": "Federico Gravina",
+        "fate": "mortally wounded"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 27,
+      "high": 27,
+      "kind": "ships",
+      "note": "27 ships of the line.",
+      "confidence": "high"
+    },
+    "b": {
+      "low": 33,
+      "high": 33,
+      "kind": "ships",
+      "note": "33 ships of the line.",
+      "confidence": "high"
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 450 killed and 1,200 wounded; no ships lost."
+    },
+    "b": {
+      "confidence": "medium",
+      "note": "22 ships lost (most captured, many later sinking in the storm); several thousand killed and wounded and about 7,000 captured."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive British victory"
+  },
+  "cause": "The Franco-Spanish fleet left Cádiz for the Mediterranean and was intercepted by Nelson's fleet.",
+  "summary": "Nelson's fleet attacked the Franco-Spanish line in two columns, broke through it and destroyed it piecemeal. Twenty-two allied ships were taken or destroyed without a British loss, but Nelson was killed by a sniper.",
+  "backstory": "Napoleon had planned to invade Britain if his fleet could control the Channel. Villeneuve's fleet, after a long chase across the Atlantic, ended up in Cádiz, and the invasion was abandoned in August 1805. Ordered to sail for Naples, Villeneuve left Cádiz on 19 October; Nelson was waiting offshore.",
+  "phases": [
+    {
+      "title": "England expects",
+      "time": "21 October, morning",
+      "description": "Nelson signalled 'England expects that every man will do his duty' and his fleet bore down in two columns, perpendicular to the Franco-Spanish line."
+    },
+    {
+      "title": "Breaking the line",
+      "time": "About noon",
+      "description": "Collingwood's Royal Sovereign and then Nelson's Victory broke through the allied line, splitting it into three parts to be overwhelmed ship by ship."
+    },
+    {
+      "title": "Death of Nelson",
+      "time": "About 1:15 pm",
+      "description": "Nelson was shot by a marksman on the Redoutable and died about three hours later, as victory became clear."
+    },
+    {
+      "title": "The storm",
+      "time": "22–28 October",
+      "description": "A great storm hit the battered fleets; many prizes sank or were wrecked or retaken."
+    }
+  ],
+  "significance": "Britain's naval supremacy was not seriously challenged again for a century. Napoleon, unable to invade Britain, turned to economic warfare with the Continental System. Nelson became Britain's greatest national hero, commemorated in Trafalgar Square.",
+  "related": [
+    "ulm-1805",
+    "austerlitz-1805"
+  ],
+  "sources": [
+    {
+      "title": "Trafalgar: The Biography of a Battle",
+      "author": "Roy Adkins",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "The Command of the Ocean",
+      "author": "N. A. M. Rodger",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Trafalgar",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Trafalgar",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "medium"
+  },
+  "wikipedia": "Battle of Trafalgar"
+}

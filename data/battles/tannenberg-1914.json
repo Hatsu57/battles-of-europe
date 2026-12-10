@@ -1,0 +1,129 @@
+{
+  "id": "tannenberg-1914",
+  "name": "Battle of Tannenberg (1914)",
+  "date": {
+    "start": "1914-08-26",
+    "end": "1914-08-30",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 53.5,
+    "lng": 20.1,
+    "place": "Near Allenstein (Olsztyn) and Hohenstein (Olsztynek), East Prussia",
+    "modernCountry": "Poland",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The German Eighth Army encircled and destroyed the Russian Second Army, ending the Russian invasion of East Prussia and making Hindenburg and Ludendorff famous.",
+  "belligerents": {
+    "a": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    },
+    "b": {
+      "name": "Russian Empire",
+      "parties": [
+        "Russian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Paul von Hindenburg"
+      },
+      {
+        "name": "Erich Ludendorff"
+      },
+      {
+        "name": "Hermann von François"
+      },
+      {
+        "name": "Max Hoffmann"
+      }
+    ],
+    "b": [
+      {
+        "name": "Alexander Samsonov",
+        "fate": "suicide"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 150,000–166,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 200,000–230,000 in the Second Army."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 12,000–20,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 30,000 killed and wounded and about 90,000 captured."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive German victory"
+  },
+  "cause": "Russia invaded East Prussia with two armies to draw German troops from France; Germany concentrated against one of them.",
+  "summary": "Germany's Eighth Army, guided by intercepted Russian radio messages, struck both flanks of the Russian Second Army and encircled its centre in the forests of East Prussia. Most of the army was killed or captured, and its commander Samsonov shot himself.",
+  "backstory": "Russia honoured its promise to France by attacking Germany early, sending the First Army under Rennenkampf and the Second under Samsonov into East Prussia. After a setback at Gumbinnen, the German command was given to Hindenburg and Ludendorff. Using railways and intercepted uncoded Russian radio messages, they left a screen against Rennenkampf and turned on Samsonov.",
+  "phases": [
+    {
+      "title": "The trap is set",
+      "time": "23–26 August",
+      "description": "German corps moved by rail and road to the flanks of Samsonov's army as it advanced north."
+    },
+    {
+      "title": "Flanks broken",
+      "time": "26–28 August",
+      "description": "François' corps broke the Russian left at Usdau; Mackensen's and Below's corps drove in the right."
+    },
+    {
+      "title": "Encirclement",
+      "time": "29–30 August",
+      "description": "The Russian centre corps were surrounded in the forests. Samsonov shot himself; tens of thousands surrendered."
+    }
+  ],
+  "significance": "East Prussia was saved, and Hindenburg and Ludendorff became national heroes who later dominated Germany's war effort. The name Tannenberg was chosen to 'avenge' the medieval defeat of 1410. Russia's early defeat dented its prestige, though its invasion had helped draw German troops from France before the Marne.",
+  "related": [
+    "marne-1914",
+    "grunwald-1410"
+  ],
+  "sources": [
+    {
+      "title": "Tannenberg: Clash of Empires, 1914",
+      "author": "Dennis E. Showalter",
+      "year": 1991,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Tannenberg",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Tannenberg",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tannenberg",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Tannenberg"
+}

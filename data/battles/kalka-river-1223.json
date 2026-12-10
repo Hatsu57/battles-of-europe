@@ -1,0 +1,136 @@
+{
+  "id": "kalka-river-1223",
+  "name": "Battle of the Kalka River",
+  "date": {
+    "start": "1223-05-31",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 47.4,
+    "lng": 37.6,
+    "place": "Kalka river, near the Sea of Azov",
+    "modernCountry": "Ukraine",
+    "confidence": "low",
+    "note": "The river has not been certainly identified; probably the Kalchyk or Kalmius."
+  },
+  "war": "Mongol invasion of Europe",
+  "warId": "mongol-invasion-europe",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first clash between the Mongols and the Rus', in which a coalition of Rus' princes and Cumans was destroyed.",
+  "belligerents": {
+    "a": {
+      "name": "Mongol Empire",
+      "parties": [
+        "Mongol Empire"
+      ]
+    },
+    "b": {
+      "name": "Rus' principalities and Cumans",
+      "parties": [
+        "Kiev",
+        "Galicia",
+        "Chernigov",
+        "Smolensk",
+        "Cumans"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Jebe"
+      },
+      {
+        "name": "Subutai"
+      }
+    ],
+    "b": [
+      {
+        "name": "Mstislav III of Kiev",
+        "fate": "executed"
+      },
+      {
+        "name": "Mstislav Mstislavich"
+      },
+      {
+        "name": "Mstislav of Chernigov",
+        "fate": "killed"
+      },
+      {
+        "name": "Köten"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Modern estimates generally about 20,000–23,000; uncertain."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Chronicles say only one in ten of the Rus' returned; six princes were killed."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Mongol victory"
+  },
+  "cause": "A Mongol reconnaissance force raiding west of the Caspian attacked the Cumans, who called on the Rus' princes for help.",
+  "summary": "A Mongol raiding army lured a coalition of Rus' princes and Cumans deep into the steppe, then destroyed it in detail at the Kalka. The captured Prince of Kiev was crushed to death beneath the victors' feast.",
+  "backstory": "Genghis Khan's generals Jebe and Subutai had ridden through Persia and the Caucasus and defeated the Cumans (Polovtsians) on the steppe. The Cuman khan Köten appealed to his son-in-law Mstislav of Galicia, and several Rus' princes agreed to march together. They killed Mongol envoys sent to them and advanced into the steppe.",
+  "phases": [
+    {
+      "title": "Feigned retreat",
+      "time": "May 1223",
+      "description": "The Mongols withdrew for about nine days, drawing the Rus' and Cumans far into the steppe."
+    },
+    {
+      "title": "Uncoordinated attack",
+      "time": "31 May",
+      "description": "Mstislav of Galicia and the Cumans crossed the Kalka and attacked without waiting for the others. The Mongols turned; the Cumans fled back through the Rus' lines and the army was routed piecemeal."
+    },
+    {
+      "title": "Fall of the camp",
+      "time": "Three days later",
+      "description": "Mstislav of Kiev held a fortified camp until he surrendered on a promise of no bloodshed. He and other princes were crushed under boards on which the Mongols feasted."
+    }
+  ],
+  "significance": "The Mongols withdrew east, and the Rus' did not prepare for their return. Fourteen years later Batu Khan's great invasion overran the Rus' principalities, beginning more than two centuries of Mongol overlordship.",
+  "related": [
+    "kiev-1240"
+  ],
+  "sources": [
+    {
+      "title": "Novgorod First Chronicle, s.a. 1224",
+      "type": "primary"
+    },
+    {
+      "title": "Medieval Russia, 980–1584",
+      "author": "Janet Martin",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Kalka River",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Kalka River",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of the Kalka River"
+}

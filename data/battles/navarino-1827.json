@@ -1,0 +1,126 @@
+{
+  "id": "navarino-1827",
+  "name": "Battle of Navarino",
+  "date": {
+    "start": "1827-10-20",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 36.93,
+    "lng": 21.69,
+    "place": "Bay of Navarino (Pylos), Peloponnese",
+    "modernCountry": "Greece",
+    "confidence": "high"
+  },
+  "war": "Greek War of Independence",
+  "warId": "greek-war-of-independence",
+  "type": "naval",
+  "tier": 1,
+  "tierReason": "The allied fleets destroyed the Ottoman–Egyptian fleet, making Greek independence certain; the last major battle fought entirely by sailing ships.",
+  "belligerents": {
+    "a": {
+      "name": "Britain, France and Russia",
+      "parties": [
+        "United Kingdom",
+        "Kingdom of France",
+        "Russian Empire"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire and Egypt",
+      "parties": [
+        "Ottoman Empire",
+        "Egypt Eyalet",
+        "Tunisian squadron"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Sir Edward Codrington"
+      },
+      {
+        "name": "Henri de Rigny"
+      },
+      {
+        "name": "Lodewijk van Heiden"
+      }
+    ],
+    "b": [
+      {
+        "name": "Moharrem Bey"
+      },
+      {
+        "name": "Tahir Pasha"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 22–27 warships, including 10–11 ships of the line."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 78–89 warships and transports, most of them smaller."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 180 killed and 480 wounded; no ships lost."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 60 ships destroyed; several thousand men killed or wounded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive allied victory"
+  },
+  "cause": "Britain, France and Russia sent their fleets to force an armistice in the Greek war; Ibrahim Pasha's Ottoman–Egyptian fleet was anchored at Navarino.",
+  "summary": "The British, French and Russian fleets entered the Bay of Navarino to pressure the Ottoman–Egyptian fleet. A shot set off a general battle at anchor, and within about four hours most of the Ottoman–Egyptian fleet was destroyed.",
+  "backstory": "The Greeks rose against Ottoman rule in 1821. By 1827 Ibrahim Pasha's Egyptian army had reconquered most of the Peloponnese with great brutality. By the Treaty of London the three powers demanded an armistice and sent squadrons to enforce it. On 20 October Codrington led the allied fleet into the bay where the Ottoman–Egyptian fleet lay at anchor in a horseshoe.",
+  "phases": [
+    {
+      "title": "Into the bay",
+      "time": "20 October, about 2 pm",
+      "description": "The allied ships entered the bay and anchored close to the Ottoman–Egyptian line."
+    },
+    {
+      "title": "A shot is fired",
+      "description": "A boat from a British frigate was fired on as it approached a fireship; firing quickly became general."
+    },
+    {
+      "title": "Destruction",
+      "time": "About four hours",
+      "description": "At close range the allied ships' superior gunnery destroyed the Ottoman–Egyptian fleet; many ships were burned or blown up by their own crews."
+    }
+  ],
+  "significance": "Without its fleet, Egypt could not supply its army in Greece, which was withdrawn in 1828. After a Russo-Turkish war, the London Protocol of 1830 recognised an independent Greece, the first new nation-state carved from the Ottoman Empire.",
+  "sources": [
+    {
+      "title": "The Battle of Navarino",
+      "author": "C. M. Woodhouse",
+      "year": 1965,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Navarino",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Navarino",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Navarino",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Navarino"
+}

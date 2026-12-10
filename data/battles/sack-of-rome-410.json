@@ -1,0 +1,116 @@
+{
+  "id": "sack-of-rome-410",
+  "name": "Sack of Rome (410)",
+  "date": {
+    "start": "0410-08-24",
+    "end": "0410-08-27",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 41.9,
+    "lng": 12.5,
+    "place": "Rome",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "Gothic wars of Alaric",
+  "warId": "alaric-gothic-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The first time in about 800 years that Rome fell to a foreign enemy; a shock that echoed across the Roman world.",
+  "belligerents": {
+    "a": {
+      "name": "Visigoths",
+      "parties": [
+        "Visigoths under Alaric"
+      ]
+    },
+    "b": {
+      "name": "Western Roman Empire",
+      "parties": [
+        "Western Roman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Alaric I"
+      }
+    ],
+    "b": [
+      {
+        "name": "Honorius (at Ravenna)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Rome had no field army; the emperor stayed behind the marshes of Ravenna."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded; ancient writers stress plunder and captives more than deaths."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Visigothic capture and sack of Rome"
+  },
+  "cause": "Alaric's long demands for land, pay and a Roman command for his Goths were repeatedly refused by Emperor Honorius' court.",
+  "summary": "After two earlier blockades failed to force concessions from the Western court at Ravenna, Alaric's Goths entered Rome through the Salarian Gate and plundered it for three days. Rome had not fallen to a foreign enemy since the Gauls about eight centuries before.",
+  "backstory": "Alaric's Goths had been in and out of Roman service since the 390s. After the execution in 408 of the general Stilicho, who had dealt with Alaric, the Ravenna court refused all compromise. Alaric blockaded Rome in 408 and again in 409, setting up a puppet emperor, Priscus Attalus, to put pressure on Honorius. When talks collapsed once more in 410, he besieged the city a third time.",
+  "phases": [
+    {
+      "title": "Third siege",
+      "time": "Summer 410",
+      "description": "The Goths cut Rome off from its grain supplies, as in the previous two blockades."
+    },
+    {
+      "title": "The Salarian Gate",
+      "time": "Night of 24 August",
+      "description": "The Goths entered through the Salarian Gate, perhaps opened from inside."
+    },
+    {
+      "title": "Three days of plunder",
+      "time": "24–27 August",
+      "description": "The city was looted for three days. Alaric ordered the churches respected and the basilicas of St Peter and St Paul spared as sanctuaries; many captives were taken, including the emperor's sister Galla Placidia."
+    }
+  ],
+  "significance": "Rome was no longer the seat of government, but the shock was immense. Jerome wrote that 'the city which had taken the whole world was itself taken', and Augustine wrote The City of God in response to pagan claims that abandoning the old gods had caused the disaster. Alaric died months later; his successors led the Visigoths to Gaul and Spain, where they founded a kingdom.",
+  "sources": [
+    {
+      "title": "Seven Books of History Against the Pagans, VII.39",
+      "author": "Orosius",
+      "type": "primary"
+    },
+    {
+      "title": "The City of God",
+      "author": "Augustine of Hippo",
+      "type": "primary"
+    },
+    {
+      "title": "The Fall of the Roman Empire: A New History",
+      "author": "Peter Heather",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Sack of Rome (410)",
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Sack of Rome (410)"
+}

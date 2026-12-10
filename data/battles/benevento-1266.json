@@ -1,0 +1,112 @@
+{
+  "id": "benevento-1266",
+  "name": "Battle of Benevento",
+  "date": {
+    "start": "1266-02-26",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 41.13,
+    "lng": 14.78,
+    "place": "Near Benevento, Campania",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "Angevin conquest of the Kingdom of Sicily",
+  "warId": "angevin-conquest-sicily",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed King Manfred and ended Hohenstaufen rule in southern Italy, giving the Kingdom of Sicily to Charles of Anjou.",
+  "belligerents": {
+    "a": {
+      "name": "Charles of Anjou",
+      "parties": [
+        "Angevin army",
+        "Papal and Guelph allies"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of Sicily",
+      "parties": [
+        "Kingdom of Sicily",
+        "Ghibelline allies",
+        "Saracens of Lucera"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Charles of Anjou"
+      }
+    ],
+    "b": [
+      {
+        "name": "Manfred of Sicily",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Angevin victory"
+  },
+  "cause": "The papacy, determined to end Hohenstaufen power in Italy, offered the Kingdom of Sicily to Charles of Anjou, brother of Louis IX of France.",
+  "summary": "Charles of Anjou's French knights defeated Manfred's army outside Benevento. Manfred's Italian barons deserted him, and he died charging into the fighting.",
+  "backstory": "Manfred, an illegitimate son of Emperor Frederick II, ruled the Kingdom of Sicily, which included southern Italy. The popes, at war with the Hohenstaufen for decades, gave the crown to Charles of Anjou. Charles was crowned in Rome in January 1266 and marched south at once.",
+  "phases": [
+    {
+      "title": "Saracen archers",
+      "time": "26 February",
+      "description": "Manfred's Saracen foot archers attacked first and did damage before French cavalry rode them down."
+    },
+    {
+      "title": "German knights",
+      "description": "Manfred's German heavy cavalry pushed back the first French line; the French were ordered to strike at the horses' unprotected armpits when the Germans raised their swords."
+    },
+    {
+      "title": "Desertion and death",
+      "description": "Manfred's third line, of Italian barons, largely deserted. Manfred charged into the fight and was killed."
+    }
+  ],
+  "significance": "The Hohenstaufen dynasty lost its Italian kingdom; Conradin's attempt to win it back ended at Tagliacozzo in 1268 and with his execution. The Angevins ruled southern Italy until the Sicilian Vespers of 1282 split Sicily off to Aragon.",
+  "sources": [
+    {
+      "title": "The Sicilian Vespers",
+      "author": "Steven Runciman",
+      "year": 1958,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Benevento",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Benevento",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Benevento",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Benevento"
+}

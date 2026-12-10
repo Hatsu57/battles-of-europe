@@ -1,0 +1,140 @@
+{
+  "id": "wagram-1809",
+  "name": "Battle of Wagram",
+  "date": {
+    "start": "1809-07-05",
+    "end": "1809-07-06",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.3,
+    "lng": 16.56,
+    "place": "Deutsch-Wagram, Marchfeld",
+    "modernCountry": "Austria",
+    "confidence": "high"
+  },
+  "war": "War of the Fifth Coalition",
+  "warId": "war-of-the-fifth-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "One of the largest battles fought in Europe to that date; Napoleon's victory forced Austria out of the war.",
+  "belligerents": {
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire",
+        "Italy",
+        "Saxony",
+        "Bavaria",
+        "other allies"
+      ]
+    },
+    "b": {
+      "name": "Austrian Empire",
+      "parties": [
+        "Austrian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Louis-Nicolas Davout"
+      },
+      {
+        "name": "André Masséna"
+      },
+      {
+        "name": "Jacques MacDonald"
+      }
+    ],
+    "b": [
+      {
+        "name": "Archduke Charles",
+        "fate": "wounded"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 160,000–190,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 130,000–140,000."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Very heavy: roughly 30,000–40,000 on each side, including prisoners; figures vary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "French victory"
+  },
+  "cause": "After his defeat at Aspern-Essling, Napoleon built up his forces on Lobau island and crossed the Danube again to destroy Archduke Charles' army.",
+  "summary": "Napoleon crossed the Danube in force and fought Archduke Charles for two days on the Marchfeld. After a dangerous Austrian attack on his left, he massed over 100 guns in the centre; Davout turned the Austrian left, and Charles withdrew in good order.",
+  "backstory": "Napoleon spent six weeks after Aspern-Essling building strong bridges and gathering reinforcements, including the Army of Italy. On the night of 4–5 July, in a thunderstorm, he crossed the Danube on several new bridges, outflanking the Austrian defences.",
+  "phases": [
+    {
+      "title": "Crossing and first attacks",
+      "time": "5 July",
+      "description": "The French crossed and deployed on the Marchfeld; evening attacks on the Austrian line along the Russbach heights failed."
+    },
+    {
+      "title": "Austrian counter-attack",
+      "time": "6 July, morning",
+      "description": "Charles attacked the French left near the Danube, threatening the bridges. Masséna made a dangerous flank march across the battlefield to meet the threat."
+    },
+    {
+      "title": "Grand battery and MacDonald's column",
+      "time": "Midday",
+      "description": "Napoleon massed over 100 guns in the centre. Davout rolled up the Austrian left, and MacDonald's huge column attacked the centre."
+    },
+    {
+      "title": "Withdrawal",
+      "time": "Afternoon",
+      "description": "Charles withdrew in good order; the expected Austrian reinforcements under Archduke John arrived too late."
+    }
+  ],
+  "territorialChanges": "Treaty of Schönbrunn, 1809: Austria ceded Salzburg to Bavaria, western Galicia to the Duchy of Warsaw, and the Illyrian provinces to France.",
+  "significance": "Austria signed an armistice at Znaim and the Treaty of Schönbrunn (1809), losing territory and 3.5 million subjects. In 1810 Napoleon married the Austrian emperor's daughter Marie-Louise. The battle showed how costly his victories were becoming as his enemies improved.",
+  "related": [
+    "aspern-essling-1809"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Thunder on the Danube: Napoleon's Defeat of the Habsburgs",
+      "author": "John H. Gill",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Wagram",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Wagram",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wagram",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Wagram"
+}

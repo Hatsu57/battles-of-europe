@@ -1,0 +1,124 @@
+{
+  "id": "rivoli-1797",
+  "name": "Battle of Rivoli",
+  "date": {
+    "start": "1797-01-14",
+    "end": "1797-01-15",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.57,
+    "lng": 10.81,
+    "place": "Rivoli Veronese, near Lake Garda",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "War of the First Coalition",
+  "warId": "war-of-the-first-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Bonaparte's victory destroyed the last Austrian attempt to relieve Mantua and won northern Italy for France.",
+  "belligerents": {
+    "a": {
+      "name": "French Republic",
+      "parties": [
+        "French Republic"
+      ]
+    },
+    "b": {
+      "name": "Habsburg Monarchy",
+      "parties": [
+        "Habsburg Monarchy"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon Bonaparte"
+      },
+      {
+        "name": "André Masséna"
+      },
+      {
+        "name": "Barthélemy Joubert"
+      }
+    ],
+    "b": [
+      {
+        "name": "József Alvinczi"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 22,000–23,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 28,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 3,200–5,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 14,000, mostly prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "The Austrians made a fourth attempt to relieve the besieged fortress of Mantua, the key to northern Italy.",
+  "summary": "Alvinczi's Austrian columns converged on the Rivoli plateau, but Bonaparte concentrated against each as it arrived and defeated them one by one. A column that reached his rear was trapped and captured.",
+  "backstory": "In 1796 Bonaparte, aged 26, had driven the Austrians out of most of northern Italy and besieged Mantua. Three Austrian relief attempts failed. In January 1797 Alvinczi advanced down the Adige valley with several columns that were meant to converge on the Rivoli plateau.",
+  "phases": [
+    {
+      "title": "Joubert holds",
+      "time": "14 January, dawn",
+      "description": "Joubert's division held the Rivoli plateau against Austrian columns coming from several directions."
+    },
+    {
+      "title": "Bonaparte arrives",
+      "description": "Bonaparte arrived during the night and, with Masséna's division after a night march, beat the Austrian columns one by one as they emerged onto the plateau."
+    },
+    {
+      "title": "Encirclement",
+      "time": "15 January",
+      "description": "A column that had got round to the French rear was trapped and captured. Bonaparte then marched south and captured another relief force near Mantua."
+    }
+  ],
+  "significance": "Mantua surrendered on 2 February 1797. Bonaparte advanced toward Vienna, and Austria signed the preliminaries of Leoben and then the Treaty of Campo Formio (1797), giving up Belgium and Lombardy. Bonaparte's fame in France was secured.",
+  "related": [
+    "fleurus-1794",
+    "marengo-1800"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Rivoli",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Rivoli",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rivoli",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Rivoli"
+}

@@ -1,0 +1,147 @@
+{
+  "id": "moscow-1941",
+  "name": "Battle of Moscow",
+  "date": {
+    "start": "1941-10-02",
+    "end": "1942-01-07",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 55.75,
+    "lng": 37,
+    "place": "Approaches to Moscow",
+    "modernCountry": "Russia",
+    "confidence": "high",
+    "note": "A front of several hundred kilometres; the marker is west of the city."
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Red Army stopped the German drive on Moscow and counter-attacked: Germany's first major defeat on land and the end of its hope of a quick victory over the Soviet Union.",
+  "belligerents": {
+    "a": {
+      "name": "Soviet Union",
+      "parties": [
+        "Soviet Union"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Georgy Zhukov"
+      },
+      {
+        "name": "Ivan Konev"
+      },
+      {
+        "name": "Konstantin Rokossovsky"
+      }
+    ],
+    "b": [
+      {
+        "name": "Fedor von Bock"
+      },
+      {
+        "name": "Heinz Guderian"
+      },
+      {
+        "name": "Erich Hoepner"
+      },
+      {
+        "name": "Günther von Kluge"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied greatly; Siberian and Far Eastern reserves arrived in the winter."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Army Group Centre, about 1.9 million men at the start of Operation Typhoon."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "disputed",
+      "note": "Very heavy: estimates range from about 650,000 to over 1,000,000 casualties, including large encirclements at Vyazma and Bryansk."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Estimates range from about 250,000 to over 400,000 casualties."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Soviet victory"
+  },
+  "cause": "Germany launched Operation Typhoon to capture Moscow before winter.",
+  "summary": "Operation Typhoon destroyed huge Soviet armies in October, but mud, cold and stiffening resistance stopped the Germans within sight of Moscow. In December fresh Soviet armies counter-attacked and drove them back.",
+  "backstory": "After the battles of Smolensk and Kiev, Army Group Centre attacked on 2 October 1941 and encircled huge Soviet forces at Vyazma and Bryansk. Moscow panicked in mid-October and the government partly evacuated, but Stalin stayed. Zhukov took command of the defence.",
+  "phases": [
+    {
+      "title": "Vyazma and Bryansk",
+      "time": "October",
+      "description": "German pincers trapped several Soviet armies; the road to Moscow lay open."
+    },
+    {
+      "title": "Mud",
+      "time": "Mid-October–November",
+      "description": "Autumn rains turned roads to mud, slowing the German advance. The Soviets rebuilt their defences."
+    },
+    {
+      "title": "The last push",
+      "time": "November–early December",
+      "description": "In freezing weather German spearheads came within about 30 km of the Kremlin but were exhausted."
+    },
+    {
+      "title": "Counter-offensive",
+      "time": "5 December–January",
+      "description": "Fresh Soviet armies, including troops from Siberia, counter-attacked and drove the Germans back 100–250 km."
+    }
+  ],
+  "significance": "Germany's plan to defeat the Soviet Union in a single campaign failed. Days after the counter-offensive began, Japan attacked Pearl Harbor and Hitler declared war on the United States, turning the war into a global conflict that Germany could not win.",
+  "related": [
+    "smolensk-1941",
+    "kiev-1941",
+    "stalingrad-1942"
+  ],
+  "sources": [
+    {
+      "title": "The Battle for Moscow",
+      "author": "David Stahel",
+      "year": 2015,
+      "type": "secondary"
+    },
+    {
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler",
+      "author": "David M. Glantz and Jonathan M. House",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Moscow",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Moscow",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Moscow"
+}

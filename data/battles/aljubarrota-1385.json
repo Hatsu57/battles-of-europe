@@ -1,0 +1,115 @@
+{
+  "id": "aljubarrota-1385",
+  "name": "Battle of Aljubarrota",
+  "date": {
+    "start": "1385-08-14",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 39.6,
+    "lng": -8.92,
+    "place": "São Jorge, near Aljubarrota",
+    "modernCountry": "Portugal",
+    "confidence": "high"
+  },
+  "war": "1383–1385 Portuguese interregnum",
+  "warId": "portuguese-interregnum-1383",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Secured Portugal's independence from Castile and established the House of Aviz, which led Portugal's age of exploration.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Portugal",
+      "parties": [
+        "Kingdom of Portugal",
+        "English archers"
+      ]
+    },
+    "b": {
+      "name": "Crown of Castile",
+      "parties": [
+        "Castile",
+        "French knights",
+        "Aragonese allies"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "John I of Portugal"
+      },
+      {
+        "name": "Nuno Álvares Pereira"
+      }
+    ],
+    "b": [
+      {
+        "name": "John I of Castile"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Commonly given as about 6,500–7,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Commonly given as about 30,000; probably exaggerated."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Heavy, including many Castilian and French nobles; no reliable total."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Portuguese victory"
+  },
+  "cause": "John I of Castile, married to the heiress of the Portuguese king, invaded to claim the crown; the Portuguese Cortes had chosen John of Aviz as king instead.",
+  "summary": "Outnumbered Portuguese troops with English archers held a fortified position near Aljubarrota. The Castilian and French attacks were broken within about an hour, and the King of Castile fled.",
+  "backstory": "When Ferdinand I of Portugal died in 1383, his daughter Beatriz was married to John I of Castile, threatening a union of the crowns. Lisbon and much of the country rose for John, Master of Aviz, who was proclaimed king in April 1385. Castile invaded with a large army including French knights. John of Aviz, with English archers and the gifted constable Nuno Álvares Pereira, blocked the road to Lisbon.",
+  "phases": [
+    {
+      "title": "Defensive position",
+      "time": "14 August",
+      "description": "The Portuguese formed up on a plateau with ditches, pits and abatis in front and archers on the flanks, a defence like those the English used in France."
+    },
+    {
+      "title": "French charge",
+      "time": "Late afternoon",
+      "description": "The French and Castilian vanguard attacked across the narrow front and was shot down and stopped in the obstacles."
+    },
+    {
+      "title": "Rout",
+      "time": "Evening",
+      "description": "The main Castilian army attacked and was beaten in under an hour. John of Castile fled to Santarém and then home by sea."
+    }
+  ],
+  "significance": "Portuguese independence was confirmed and the House of Aviz was established. The Treaty of Windsor (1386) created the Anglo-Portuguese alliance, the oldest still in force. Under the Aviz kings Portugal began its overseas expansion.",
+  "sources": [
+    {
+      "title": "Crónica de D. João I",
+      "author": "Fernão Lopes",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Aljubarrota",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Aljubarrota",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aljubarrota",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Aljubarrota"
+}

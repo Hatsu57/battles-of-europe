@@ -1,0 +1,126 @@
+{
+  "id": "lechfeld-955",
+  "name": "Battle of Lechfeld",
+  "date": {
+    "start": "0955-08-10",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.3,
+    "lng": 10.9,
+    "place": "The Lech floodplain, near Augsburg",
+    "modernCountry": "Germany",
+    "confidence": "medium"
+  },
+  "war": "Hungarian invasions of Europe",
+  "warId": "hungarian-invasions-europe",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Ended half a century of Hungarian raids on western Europe and established Otto I as the leading ruler of Latin Christendom.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Germany",
+      "parties": [
+        "East Francia",
+        "Duchy of Bohemia"
+      ]
+    },
+    "b": {
+      "name": "Hungarians",
+      "parties": [
+        "Principality of Hungary"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Otto I"
+      },
+      {
+        "name": "Conrad the Red",
+        "fate": "killed"
+      }
+    ],
+    "b": [
+      {
+        "name": "Bulcsú",
+        "fate": "executed"
+      },
+      {
+        "name": "Lél",
+        "fate": "executed"
+      },
+      {
+        "name": "Súr",
+        "fate": "executed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Widukind describes eight 'legions'; modern estimates are about 8,000–10,000."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "No reliable figure; chroniclers stress the Hungarians' great numbers."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Very heavy, especially in the pursuit over the following days."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive German victory"
+  },
+  "cause": "A large Hungarian army besieged Augsburg; Otto I brought the forces of the German duchies to relieve it.",
+  "summary": "Otto I's army, drawn from all the German duchies, met a large Hungarian force besieging Augsburg. After a dangerous early setback the Germans broke the Hungarians, and the pursuit destroyed their army.",
+  "backstory": "Since the 890s mounted Hungarian raiders had struck as far as Italy, Burgundy and Spain. In 955 a large army invaded Bavaria and besieged Augsburg, which Bishop Ulrich defended. Otto, who had just ended a rebellion by his son Liudolf, gathered contingents from Franconia, Swabia, Bavaria and Bohemia.",
+  "phases": [
+    {
+      "title": "The Hungarians strike first",
+      "time": "10 August",
+      "description": "Hungarian horsemen crossed the Lech and attacked the rear of Otto's column, scattering the Bohemian and Swabian contingents and taking the baggage."
+    },
+    {
+      "title": "Conrad's counter-attack",
+      "description": "Duke Conrad the Red led the Franconians against the raiders and recovered the baggage; he was later killed by an arrow."
+    },
+    {
+      "title": "Main charge and pursuit",
+      "description": "Otto charged with the main army under the Holy Lance. The Hungarians broke; over the next days many were caught at river crossings, and their leaders were captured and hanged at Regensburg."
+    }
+  ],
+  "significance": "Hungarian raids into the West ended. The Hungarians settled in the Carpathian Basin and within half a century formed a Christian kingdom under Stephen I. Otto's prestige led to his imperial coronation in Rome in 962, founding the Holy Roman Empire. Bavaria's eastern march, the future Austria, was re-established.",
+  "sources": [
+    {
+      "title": "Deeds of the Saxons, III.44–49",
+      "author": "Widukind of Corvey",
+      "type": "primary"
+    },
+    {
+      "title": "Life of St Ulrich",
+      "author": "Gerhard of Augsburg",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Lechfeld",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Lechfeld",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lechfeld",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Lechfeld"
+}

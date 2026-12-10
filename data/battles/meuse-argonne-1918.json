@@ -1,0 +1,128 @@
+{
+  "id": "meuse-argonne-1918",
+  "name": "Meuse–Argonne offensive",
+  "date": {
+    "start": "1918-09-26",
+    "end": "1918-11-11",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.25,
+    "lng": 5,
+    "place": "Between the Argonne Forest and the Meuse",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest battle in United States history, part of the final Allied offensive that forced Germany to seek an armistice.",
+  "belligerents": {
+    "a": {
+      "name": "United States and France",
+      "parties": [
+        "United States",
+        "France"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "John J. Pershing"
+      },
+      {
+        "name": "Hunter Liggett"
+      },
+      {
+        "name": "Henri Gouraud"
+      }
+    ],
+    "b": [
+      {
+        "name": "Max von Gallwitz"
+      },
+      {
+        "name": "Crown Prince Wilhelm"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 1.2 million American soldiers took part."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 450,000 at the start, reinforced during the battle."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 26,000 American killed and about 95,000 wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Estimates of about 100,000 or more casualties."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Allied victory"
+  },
+  "cause": "Part of Foch's general offensive along the Western Front; the Americans attacked toward the railway hub of Sedan.",
+  "summary": "Over a million American soldiers attacked between the Argonne Forest and the Meuse. After weeks of costly fighting through deep German defences, they broke through in November and reached the heights above Sedan just before the armistice.",
+  "backstory": "The American Expeditionary Forces had grown to over a million men by autumn 1918. After reducing the Saint-Mihiel salient in mid-September, Pershing moved his army to attack between the Argonne Forest and the Meuse, through heavily fortified country, toward the vital German railway at Sedan.",
+  "phases": [
+    {
+      "title": "First attack",
+      "time": "26 September–early October",
+      "description": "The inexperienced American divisions advanced but were stopped by strong defences around Montfaucon and in the Argonne; the 'Lost Battalion' was surrounded for days."
+    },
+    {
+      "title": "Attrition",
+      "time": "October",
+      "description": "Costly attacks broke through the Kriemhilde Stellung, part of the Hindenburg Line."
+    },
+    {
+      "title": "Breakout",
+      "time": "1–11 November",
+      "description": "Under Liggett, the reorganised First Army broke through and reached the heights overlooking Sedan before the armistice."
+    }
+  ],
+  "significance": "Together with British, French and Belgian attacks elsewhere, the offensive exhausted the German army and helped bring the armistice of 11 November 1918. More than 26,000 Americans died, the most in any single battle in US history.",
+  "related": [
+    "amiens-1918"
+  ],
+  "sources": [
+    {
+      "title": "To Conquer Hell: The Meuse-Argonne, 1918",
+      "author": "Edward G. Lengel",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Meuse-Argonne Offensive",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Meuse–Argonne offensive",
+      "url": "https://en.wikipedia.org/wiki/Meuse%E2%80%93Argonne_offensive",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "medium"
+  },
+  "wikipedia": "Meuse–Argonne offensive"
+}

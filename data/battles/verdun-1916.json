@@ -1,39 +1,141 @@
 {
   "id": "verdun-1916",
   "name": "Battle of Verdun",
-  "date": { "start": "1916-02-21", "end": "1916-12-18", "precision": "day" },
-  "location": { "lat": 49.208, "lng": 5.43, "place": "Heights north of Verdun (Douaumont, Vaux, Mort-Homme)", "modernCountry": "France", "confidence": "high" },
+  "date": {
+    "start": "1916-02-21",
+    "end": "1916-12-18",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.208,
+    "lng": 5.43,
+    "place": "Heights north of Verdun (Douaumont, Vaux, Mort-Homme)",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
   "war": "First World War",
   "warId": "world-war-i",
   "type": "land",
   "tier": 1,
   "tierReason": "The longest battle of the First World War, with about 700,000 casualties; it became the symbol of French endurance.",
   "belligerents": {
-    "a": { "name": "France", "parties": ["French Third Republic"] },
-    "b": { "name": "German Empire", "parties": ["German Empire"] }
+    "a": {
+      "name": "France",
+      "parties": [
+        "French Third Republic"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "Philippe Pétain" }, { "name": "Robert Nivelle" }, { "name": "Charles Mangin" }, { "name": "Joseph Joffre" }],
-    "b": [{ "name": "Erich von Falkenhayn" }, { "name": "Crown Prince Wilhelm" }, { "name": "Konstantin Schmidt von Knobelsdorf" }]
+    "a": [
+      {
+        "name": "Philippe Pétain"
+      },
+      {
+        "name": "Robert Nivelle"
+      },
+      {
+        "name": "Charles Mangin"
+      },
+      {
+        "name": "Joseph Joffre"
+      }
+    ],
+    "b": [
+      {
+        "name": "Erich von Falkenhayn"
+      },
+      {
+        "name": "Crown Prince Wilhelm"
+      },
+      {
+        "name": "Konstantin Schmidt von Knobelsdorf"
+      }
+    ]
   },
   "strength": {
-    "a": { "confidence": "medium", "note": "Most of the French army's divisions were rotated through Verdun during 1916." },
-    "b": { "confidence": "medium", "note": "Fifth Army, reinforced through the year." }
+    "a": {
+      "confidence": "medium",
+      "note": "Most of the French army's divisions were rotated through Verdun during 1916."
+    },
+    "b": {
+      "confidence": "medium",
+      "note": "Fifth Army, reinforced through the year."
+    }
   },
   "casualties": {
-    "a": { "low": 377000, "high": 377000, "confidence": "medium", "note": "About 163,000 killed or missing." },
-    "b": { "low": 337000, "high": 337000, "confidence": "medium", "note": "About 143,000 killed or missing." },
-    "total": { "low": 714000, "high": 714000, "confidence": "disputed", "note": "Commonly cited; some estimates approach one million." }
+    "a": {
+      "low": 377000,
+      "high": 377000,
+      "confidence": "medium",
+      "note": "About 163,000 killed or missing."
+    },
+    "b": {
+      "low": 337000,
+      "high": 337000,
+      "confidence": "medium",
+      "note": "About 143,000 killed or missing."
+    },
+    "total": {
+      "low": 714000,
+      "high": 714000,
+      "confidence": "disputed",
+      "note": "Commonly cited; some estimates approach one million."
+    }
   },
-  "result": { "winner": "a", "outcome": "pyrrhic", "label": "French defensive victory" },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "French defensive victory"
+  },
   "cause": "Falkenhayn aimed to 'bleed France white' by attacking a place it would defend at any cost.",
   "summary": "The German offensive opened with a bombardment of unprecedented weight and took Fort Douaumont within days. Pétain organised the defence and the 'Voie Sacrée', a single road that supplied the front by truck. Through spring and summer the fighting ground on at the Mort-Homme, Hill 304, Fort Vaux and Fleury. After the Somme drew German reserves away, French counter-offensives from October retook Douaumont and Vaux and most of the lost ground.",
+  "backstory": "Erich von Falkenhayn, chief of the German General Staff, chose to attack the salient of Verdun, a fortress city with great symbolic meaning for France. He later claimed his aim was to force France to defend it to the last and 'bleed white' its army. The French had stripped Verdun's forts of guns to use elsewhere.",
+  "phases": [
+    {
+      "title": "German assault",
+      "time": "21 February 1916",
+      "description": "After a massive bombardment, German troops advanced; Fort Douaumont fell on 25 February."
+    },
+    {
+      "title": "'They shall not pass'",
+      "time": "Spring 1916",
+      "description": "Pétain organised the defence and the 'Voie Sacrée' supply road. Fighting raged on the Mort-Homme and Hill 304; Fort Vaux fell in June."
+    },
+    {
+      "title": "French counter-offensives",
+      "time": "October–December 1916",
+      "description": "Under Nivelle and Mangin, the French retook Douaumont and Vaux and most of the lost ground."
+    }
+  ],
   "significance": "Neither side broke, but both were drained. Falkenhayn was dismissed and replaced by Hindenburg and Ludendorff. In France Verdun became the defining memory of the war; Pétain's fame from it later shaped his role in 1940.",
   "territorialChanges": "None; the front ended close to where it began.",
   "sources": [
-    { "title": "The Price of Glory: Verdun 1916", "author": "Alistair Horne", "year": 1962, "type": "secondary" },
-    { "title": "Battle of Verdun", "url": "https://en.wikipedia.org/wiki/Battle_of_Verdun", "type": "reference" }
+    {
+      "title": "The Price of Glory: Verdun 1916",
+      "author": "Alistair Horne",
+      "year": 1962,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Verdun",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Verdun",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "medium", "note": "Official figures exist, but counting methods differed between the armies." },
-  "wikipedia": "Battle of Verdun"
+  "confidence": {
+    "figures": "medium",
+    "note": "Official figures exist, but counting methods differed between the armies."
+  },
+  "wikipedia": "Battle of Verdun",
+  "related": [
+    "somme-1916",
+    "brusilov-offensive-1916"
+  ]
 }

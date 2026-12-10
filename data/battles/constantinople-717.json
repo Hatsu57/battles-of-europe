@@ -1,0 +1,118 @@
+{
+  "id": "constantinople-717",
+  "name": "Siege of Constantinople (717–718)",
+  "altNames": [
+    "Second Arab Siege of Constantinople"
+  ],
+  "date": {
+    "start": "0717-07-15",
+    "end": "0718-08-15",
+    "precision": "approx",
+    "note": "Arab forces arrived in July–August 717 and withdrew on 15 August 718."
+  },
+  "location": {
+    "lat": 41.02,
+    "lng": 28.93,
+    "place": "Constantinople",
+    "modernCountry": "Turkey",
+    "confidence": "high"
+  },
+  "war": "Arab–Byzantine wars",
+  "warId": "arab-byzantine-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The failure of the largest Umayyad assault on Constantinople preserved the Byzantine Empire and halted Arab expansion into south-eastern Europe.",
+  "belligerents": {
+    "a": {
+      "name": "Byzantine Empire",
+      "parties": [
+        "Byzantine Empire",
+        "Bulgars"
+      ]
+    },
+    "b": {
+      "name": "Umayyad Caliphate",
+      "parties": [
+        "Umayyad Caliphate"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Leo III the Isaurian"
+      },
+      {
+        "name": "Tervel of Bulgaria"
+      }
+    ],
+    "b": [
+      {
+        "name": "Maslama ibn Abd al-Malik"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Theophanes speaks of 1,800 ships and a huge army; modern estimates vary widely."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "disputed",
+      "note": "Very heavy: much of the army and fleet was lost to famine, disease, Greek fire, Bulgar attacks and storms on the way home."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Byzantine victory"
+  },
+  "cause": "The Umayyad caliphs set out to capture Constantinople and destroy the Byzantine Empire, exploiting its political chaos.",
+  "summary": "A year-long Umayyad siege of Constantinople by land and sea. Greek fire, a brutal winter, famine and a Bulgar attack destroyed the besiegers; only a remnant of the army and fleet returned home.",
+  "backstory": "After decades of war and a series of coups in Constantinople, Caliph Sulayman sent his brother Maslama with a vast army and fleet to take the city. Just before they arrived, the general Leo the Isaurian seized the throne in March 717 and prepared the defences.",
+  "phases": [
+    {
+      "title": "Blockade",
+      "time": "Summer 717",
+      "description": "Maslama's army crossed into Thrace and dug in before the Land Walls, while the Arab fleet tried to close the Bosporus. Byzantine ships using Greek fire destroyed part of it."
+    },
+    {
+      "title": "Winter of hunger",
+      "time": "Winter 717–718",
+      "description": "An unusually harsh winter with long snow cover struck the Arab camp; famine and disease killed many men and animals."
+    },
+    {
+      "title": "Bulgar attack and retreat",
+      "time": "Spring–August 718",
+      "description": "Reinforcement fleets were destroyed or deserted, Bulgars under Tervel attacked the camp in Thrace, and the caliph ordered withdrawal on 15 August 718. Storms wrecked much of the retreating fleet."
+    }
+  ],
+  "significance": "The empire survived, and the Arab advance into Europe from the east was stopped for good; the frontier settled in the Taurus mountains. Historians often compare its importance to the Frankish victory at Tours fifteen years later.",
+  "sources": [
+    {
+      "title": "Chronicle",
+      "author": "Theophanes the Confessor",
+      "type": "primary"
+    },
+    {
+      "title": "Siege of Constantinople (717–718)",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Constantinople (717–718)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Constantinople (717–718)"
+}

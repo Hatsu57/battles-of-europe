@@ -1,0 +1,105 @@
+{
+  "id": "covadonga-722",
+  "name": "Battle of Covadonga",
+  "date": {
+    "start": "0722",
+    "precision": "approx",
+    "note": "Traditionally 718; most modern historians favour 722."
+  },
+  "location": {
+    "lat": 43.31,
+    "lng": -5.06,
+    "place": "Covadonga, Picos de Europa, Asturias",
+    "modernCountry": "Spain",
+    "confidence": "medium"
+  },
+  "war": "Reconquista",
+  "warId": "reconquista",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first Christian victory over the Umayyads in Iberia; it secured the Kingdom of Asturias and is traditionally seen as the start of the Reconquista.",
+  "belligerents": {
+    "a": {
+      "name": "Asturians",
+      "parties": [
+        "Asturian Christians"
+      ]
+    },
+    "b": {
+      "name": "Umayyad Caliphate",
+      "parties": [
+        "Umayyad Caliphate"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Pelagius (Pelayo)"
+      }
+    ],
+    "b": [
+      {
+        "name": "Alqama",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Small; not recorded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "The Chronicle of Alfonso III claims 187,000 men, an impossible figure; probably a punitive force of modest size."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "No reliable figures; chronicle numbers are legendary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Asturian victory"
+  },
+  "cause": "Pelagius, a Visigothic noble, led a revolt in the Asturian mountains against Umayyad rule and tribute.",
+  "summary": "An Umayyad force sent to crush Pelagius' revolt was ambushed in the narrow mountain valley of Covadonga and driven off. The battle was probably small, but it secured an independent Christian kingdom in Asturias.",
+  "backstory": "After the fall of the Visigothic kingdom, the Umayyads controlled almost all of Iberia, including a garrison at Gijón. Pelagius, a Visigothic noble, refused to submit and was elected leader by the Asturians. A Muslim expedition was sent to crush the revolt in the Picos de Europa.",
+  "phases": [
+    {
+      "title": "Into the valley",
+      "description": "The Umayyad force pursued Pelagius into the narrow valley of Covadonga, where his men held a cave (the Santa Cueva) above the gorge."
+    },
+    {
+      "title": "Ambush",
+      "description": "The Asturians attacked from the heights with rocks and arrows; the attackers, trapped in the gorge, were routed. Their commander Alqama was killed."
+    }
+  ],
+  "significance": "The Kingdom of Asturias, founded by Pelagius, grew into León and later Castile. Later chroniclers turned Covadonga into a miraculous founding victory, and it became a central symbol of Spanish national identity.",
+  "sources": [
+    {
+      "title": "Chronicle of Alfonso III",
+      "type": "primary"
+    },
+    {
+      "title": "Reconquest and Crusade in Medieval Spain",
+      "author": "Joseph F. O'Callaghan",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Covadonga",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Covadonga",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown",
+    "note": "Mostly known from Asturian chronicles written about 160 years later."
+  },
+  "wikipedia": "Battle of Covadonga"
+}

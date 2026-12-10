@@ -1,0 +1,129 @@
+{
+  "id": "lutzen-1632",
+  "name": "Battle of Lützen (1632)",
+  "date": {
+    "start": "1632-11-16",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.25,
+    "lng": 12.15,
+    "place": "Lützen, near Leipzig",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "Thirty Years' War",
+  "warId": "thirty-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Swedes held the field against Wallenstein, but King Gustavus Adolphus, the greatest commander of the age, was killed.",
+  "belligerents": {
+    "a": {
+      "name": "Sweden and Protestant allies",
+      "parties": [
+        "Swedish Empire",
+        "German Protestant allies"
+      ]
+    },
+    "b": {
+      "name": "Holy Roman Empire",
+      "parties": [
+        "Holy Roman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Gustavus Adolphus",
+        "fate": "killed"
+      },
+      {
+        "name": "Bernhard of Saxe-Weimar"
+      }
+    ],
+    "b": [
+      {
+        "name": "Albrecht von Wallenstein"
+      },
+      {
+        "name": "Gottfried Heinrich zu Pappenheim",
+        "fate": "mortally wounded"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Roughly 16,000–19,000; uncertain."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Roughly similar, including Pappenheim's cavalry who arrived during the battle; uncertain."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "low",
+      "note": "Heavy on both sides, several thousand each; uncertain."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "Swedish tactical victory; King Gustavus Adolphus killed"
+  },
+  "cause": "Gustavus Adolphus attacked Wallenstein's army after learning it had dispersed into winter quarters.",
+  "summary": "Gustavus Adolphus attacked Wallenstein's army near Lützen in thick fog. The king was killed leading a cavalry charge, but his army fought on under Bernhard of Saxe-Weimar and forced Wallenstein to withdraw at nightfall.",
+  "backstory": "After Breitenfeld (1631), Gustavus Adolphus had swept across Germany. The Emperor recalled Wallenstein, who raised a new army and checked the Swedes at the Alte Veste near Nuremberg. In November Wallenstein sent Pappenheim's corps away, thinking the campaign over. Gustavus moved to strike.",
+  "phases": [
+    {
+      "title": "Fog and the road",
+      "time": "16 November, morning",
+      "description": "Fog delayed the Swedish attack against Wallenstein's line along the Leipzig road, giving time for Pappenheim to be recalled."
+    },
+    {
+      "title": "Death of the king",
+      "time": "Midday",
+      "description": "Leading a cavalry charge in the fog, Gustavus Adolphus became separated and was shot several times and killed. Pappenheim arrived, attacked and was mortally wounded."
+    },
+    {
+      "title": "Bernhard's assault",
+      "time": "Afternoon",
+      "description": "Bernhard of Saxe-Weimar took command and the Swedes stormed Wallenstein's batteries. At nightfall Wallenstein withdrew to Leipzig, leaving his guns."
+    }
+  ],
+  "significance": "The Swedes held the field, but the death of Gustavus Adolphus deprived the Protestant cause of its leader. Sweden remained in Germany under Chancellor Oxenstierna, and the war dragged on for sixteen more years.",
+  "related": [
+    "breitenfeld-1631",
+    "nordlingen-1634"
+  ],
+  "sources": [
+    {
+      "title": "Europe's Tragedy: A History of the Thirty Years War",
+      "author": "Peter H. Wilson",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Lützen 1632",
+      "author": "Richard Brzezinski",
+      "year": 2001,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Lützen",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Lützen (1632)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Lützen (1632)"
+}

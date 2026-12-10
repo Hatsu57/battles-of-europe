@@ -1,0 +1,118 @@
+{
+  "id": "edington-878",
+  "name": "Battle of Edington",
+  "altNames": [
+    "Battle of Ethandun"
+  ],
+  "date": {
+    "start": "0878-05",
+    "precision": "month",
+    "note": "Early May 878, seven weeks after Easter according to the Anglo-Saxon Chronicle."
+  },
+  "location": {
+    "lat": 51.28,
+    "lng": -2.1,
+    "place": "Edington (Ethandun), Wiltshire",
+    "modernCountry": "United Kingdom",
+    "confidence": "medium",
+    "note": "Usually identified with Edington, Wiltshire."
+  },
+  "war": "Viking invasions of England",
+  "warId": "viking-invasions-england",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Alfred's victory saved Wessex, the last independent English kingdom, from the Great Heathen Army.",
+  "belligerents": {
+    "a": {
+      "name": "Wessex",
+      "parties": [
+        "Wessex"
+      ]
+    },
+    "b": {
+      "name": "Great Heathen Army",
+      "parties": [
+        "Danish Vikings"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Alfred the Great"
+      }
+    ],
+    "b": [
+      {
+        "name": "Guthrum"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive West Saxon victory"
+  },
+  "cause": "A surprise Danish attack in January 878 had driven Alfred into hiding in the Somerset marshes; he gathered the levies of Wessex to strike back.",
+  "summary": "Alfred, having rallied the West Saxon levies after months in hiding, defeated Guthrum's Danish army at Edington and besieged it until it surrendered. Guthrum accepted baptism with Alfred as godfather.",
+  "backstory": "The Great Heathen Army had conquered Northumbria, East Anglia and much of Mercia since 865. In January 878 Guthrum seized Chippenham in a surprise winter attack and overran much of Wessex. Alfred fled to Athelney in the Somerset Levels, where he raided the Danes. In spring he called the men of Somerset, Wiltshire and Hampshire to meet him at Egbert's Stone.",
+  "phases": [
+    {
+      "title": "Muster",
+      "time": "May 878",
+      "description": "The levies of three shires joined Alfred at Egbert's Stone; the army marched to Edington."
+    },
+    {
+      "title": "Shield wall",
+      "description": "Asser says Alfred fought 'with a dense shield-wall' against the whole Danish army and, after a long struggle, put it to flight."
+    },
+    {
+      "title": "Siege of Chippenham",
+      "time": "Two weeks",
+      "description": "Alfred besieged the survivors in their stronghold until hunger forced them to give hostages and surrender."
+    }
+  ],
+  "territorialChanges": "Guthrum withdrew to East Anglia; England was divided between Wessex and English Mercia on one side and the Danelaw on the other.",
+  "significance": "Wessex survived and became the base from which Alfred's successors united England in the 10th century. The Treaty of Alfred and Guthrum later recognised Danish rule in the east, the region known as the Danelaw.",
+  "sources": [
+    {
+      "title": "Anglo-Saxon Chronicle, s.a. 878",
+      "type": "primary"
+    },
+    {
+      "title": "Life of King Alfred",
+      "author": "Asser",
+      "type": "primary"
+    },
+    {
+      "title": "Alfred",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Edington",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Edington",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Edington"
+}

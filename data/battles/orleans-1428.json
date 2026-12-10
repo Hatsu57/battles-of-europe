@@ -1,0 +1,142 @@
+{
+  "id": "orleans-1428",
+  "name": "Siege of Orléans",
+  "date": {
+    "start": "1428-10-12",
+    "end": "1429-05-08",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 47.9,
+    "lng": 1.9,
+    "place": "Orléans",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Hundred Years' War",
+  "warId": "hundred-years-war",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Joan of Arc's relief of Orléans turned the tide of the Hundred Years' War in France's favour and led to Charles VII's coronation at Reims.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England",
+        "Burgundian contingents"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Joan of Arc"
+      },
+      {
+        "name": "Jean de Dunois"
+      },
+      {
+        "name": "La Hire"
+      }
+    ],
+    "b": [
+      {
+        "name": "Thomas Montacute, Earl of Salisbury",
+        "fate": "mortally wounded"
+      },
+      {
+        "name": "William de la Pole, Earl of Suffolk"
+      },
+      {
+        "name": "John Talbot"
+      },
+      {
+        "name": "William Glasdale",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "The garrison and relief forces varied through the siege; no reliable total."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Probably about 5,000 at most; too few to surround the city completely."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "The English, holding northern France, besieged Orléans to open the way across the Loire into the lands still loyal to the uncrowned Charles VII.",
+  "summary": "The English besieged Orléans for seven months. In late April 1429 Joan of Arc arrived with reinforcements, and within ten days the French stormed the English forts and forced them to lift the siege.",
+  "backstory": "After Henry V's death in 1422, his brother the Duke of Bedford ruled northern France for the infant Henry VI. Charles VII, the disinherited Dauphin, held the south. In October 1428 the English besieged Orléans, the key crossing of the Loire. Their commander Salisbury was killed by a cannon shot early in the siege. In 1429 a young peasant woman, Joan of Arc, persuaded Charles that God had sent her to save the city.",
+  "phases": [
+    {
+      "title": "The English bastilles",
+      "time": "October 1428–April 1429",
+      "description": "The English took the Tourelles fort at the bridge and built a ring of forts around the city, but could not close it completely."
+    },
+    {
+      "title": "Joan arrives",
+      "time": "29 April 1429",
+      "description": "Joan entered Orléans with a supply convoy and inspired the defenders."
+    },
+    {
+      "title": "The forts fall",
+      "time": "4–7 May",
+      "description": "The French took the forts of Saint-Loup and Saint-Jean-le-Blanc, then stormed the Tourelles. Joan was wounded by an arrow but returned to the fight."
+    },
+    {
+      "title": "Lifting the siege",
+      "time": "8 May",
+      "description": "The English drew up for battle, then withdrew. 8 May is still celebrated in Orléans."
+    }
+  ],
+  "significance": "The victory was followed by the Loire campaign and the English defeat at Patay. Charles VII was crowned at Reims in July 1429. Joan was captured in 1430 and burned in 1431, but the war had turned; the English lost Paris in 1436 and Normandy in 1450.",
+  "related": [
+    "agincourt-1415",
+    "castillon-1453"
+  ],
+  "sources": [
+    {
+      "title": "Trial of Joan of Arc and the Nullification Trial",
+      "type": "primary"
+    },
+    {
+      "title": "Joan of Arc: A Military Leader",
+      "author": "Kelly DeVries",
+      "year": 1999,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Orléans",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Orléans",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Siege of Orléans"
+}

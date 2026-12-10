@@ -1,0 +1,149 @@
+{
+  "id": "somme-1916",
+  "name": "Battle of the Somme",
+  "date": {
+    "start": "1916-07-01",
+    "end": "1916-11-18",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.01,
+    "lng": 2.68,
+    "place": "Along the Somme, Picardy",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "One of the bloodiest battles in history, with over a million casualties; its first day is the worst in the history of the British Army.",
+  "belligerents": {
+    "a": {
+      "name": "Britain and France",
+      "parties": [
+        "British Empire",
+        "France"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Douglas Haig"
+      },
+      {
+        "name": "Henry Rawlinson"
+      },
+      {
+        "name": "Ferdinand Foch"
+      },
+      {
+        "name": "Émile Fayolle"
+      }
+    ],
+    "b": [
+      {
+        "name": "Erich von Falkenhayn"
+      },
+      {
+        "name": "Paul von Hindenburg"
+      },
+      {
+        "name": "Fritz von Below"
+      },
+      {
+        "name": "Max von Gallwitz"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Very large: 51 British and 48 French divisions took part over the battle."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 50 German divisions took part."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 420,000 British and Empire and about 200,000 French casualties. On 1 July alone the British suffered 57,470 casualties, 19,240 of them killed."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Estimates range from about 430,000 to over 500,000 casualties."
+    }
+  },
+  "result": {
+    "winner": "none",
+    "outcome": "inconclusive",
+    "label": "Inconclusive; limited Allied gains"
+  },
+  "cause": "Planned as a joint Allied offensive, it was also meant to relieve the French at Verdun.",
+  "summary": "A great Anglo-French offensive on the Somme began with the British Army's worst day, when nearly 20,000 men were killed. Four and a half months of attrition followed, with over a million casualties on both sides, for an advance of about 10 km.",
+  "backstory": "At Chantilly in December 1915 the Allies agreed to attack together in 1916. The German attack at Verdun in February forced the French to reduce their part, and the British, with a large new volunteer army including 'Pals' battalions, took the main role. Haig hoped for a breakthrough; Rawlinson favoured limited bite-and-hold attacks.",
+  "phases": [
+    {
+      "title": "The first day",
+      "time": "1 July",
+      "description": "After a week-long bombardment that failed to cut the wire or destroy deep German dugouts, British infantry advanced across no man's land and were cut down by machine guns. The French south of the river did much better."
+    },
+    {
+      "title": "Attrition",
+      "time": "July–September",
+      "description": "Repeated attacks took woods and villages such as Mametz, Delville Wood and Pozières at great cost. Germans counter-attacked every lost position."
+    },
+    {
+      "title": "Tanks",
+      "time": "15 September",
+      "description": "Tanks were used for the first time, at Flers-Courcelette, with limited effect."
+    },
+    {
+      "title": "Mud",
+      "time": "October–November",
+      "description": "Rain turned the battlefield to mud; the battle ended with the capture of Beaumont-Hamel. The Allies had advanced about 10 km at most."
+    }
+  ],
+  "significance": "The Somme relieved pressure on Verdun and wore down the German army, which retreated to the Hindenburg Line in early 1917. For Britain, the slaughter of the volunteer army became a lasting symbol of the war's futility, though historians still debate its strategic value.",
+  "related": [
+    "verdun-1916",
+    "passchendaele-1917"
+  ],
+  "sources": [
+    {
+      "title": "Bloody Victory: The Sacrifice on the Somme and the Making of the Twentieth Century",
+      "author": "William Philpott",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "The First Day on the Somme",
+      "author": "Martin Middlebrook",
+      "year": 1971,
+      "type": "secondary"
+    },
+    {
+      "title": "First Battle of the Somme",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Somme",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of the Somme"
+}

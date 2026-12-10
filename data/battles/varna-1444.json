@@ -1,0 +1,123 @@
+{
+  "id": "varna-1444",
+  "name": "Battle of Varna",
+  "date": {
+    "start": "1444-11-10",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 43.22,
+    "lng": 27.85,
+    "place": "Near Varna, Black Sea coast",
+    "modernCountry": "Bulgaria",
+    "confidence": "high"
+  },
+  "war": "Crusade of Varna",
+  "warId": "crusade-of-varna",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The last major crusade against the Ottomans ended with the death of King Władysław III, sealing the fate of Constantinople.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    },
+    "b": {
+      "name": "Crusaders",
+      "parties": [
+        "Poland",
+        "Kingdom of Hungary",
+        "Wallachia",
+        "Papal States"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Murad II"
+      }
+    ],
+    "b": [
+      {
+        "name": "Władysław III of Poland and Hungary",
+        "fate": "killed"
+      },
+      {
+        "name": "John Hunyadi"
+      },
+      {
+        "name": "Cardinal Julian Cesarini",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; the Ottoman army was much larger."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates generally about 20,000; uncertain."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Ottoman victory"
+  },
+  "cause": "Urged on by the papal legate, King Władysław broke a ten-year truce with Sultan Murad II and invaded Ottoman Bulgaria.",
+  "summary": "A crusade led by the young King Władysław III met Sultan Murad II's larger army near Varna. The king charged the sultan's janissaries and was killed, and the crusader army collapsed.",
+  "backstory": "In 1443 Hunyadi's 'Long Campaign' had driven deep into the Balkans, and Murad II agreed to the Peace of Szeged in 1444. Cardinal Cesarini argued that an oath to an infidel was not binding, and the crusade set out again, expecting a Venetian fleet to stop Murad crossing from Asia. Murad crossed anyway and caught the crusaders at Varna.",
+  "phases": [
+    {
+      "title": "Hunyadi's wings",
+      "time": "10 November",
+      "description": "On the flanks Hunyadi's troops drove back Ottoman attacks."
+    },
+    {
+      "title": "The king's charge",
+      "description": "Władysław led a charge of his knights against the janissaries guarding the sultan. He was killed and his head was displayed on a lance."
+    },
+    {
+      "title": "Rout",
+      "description": "Hearing of the king's death, the crusader army broke. Hunyadi escaped; Cesarini was killed."
+    }
+  ],
+  "significance": "Varna ended the West's last serious attempt to rescue Byzantium. Nine years later Murad's son Mehmed II took Constantinople. Władysław, known as Warneńczyk, became a symbol of Polish and Hungarian crusading.",
+  "related": [
+    "nicopolis-1396",
+    "constantinople-1453"
+  ],
+  "sources": [
+    {
+      "title": "The Crusade of Varna, 1443–45",
+      "author": "Colin Imber",
+      "year": 2006,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Varna",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Varna",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Varna",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Varna"
+}

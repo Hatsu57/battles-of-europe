@@ -1,0 +1,120 @@
+{
+  "id": "muhlberg-1547",
+  "name": "Battle of Mühlberg",
+  "date": {
+    "start": "1547-04-24",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.43,
+    "lng": 13.22,
+    "place": "Mühlberg on the Elbe",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "Schmalkaldic War",
+  "warId": "schmalkaldic-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Charles V crushed the Protestant Schmalkaldic League and captured its leader, the height of his power in Germany.",
+  "belligerents": {
+    "a": {
+      "name": "Holy Roman Empire",
+      "parties": [
+        "Charles V",
+        "Spain",
+        "Albertine Saxony",
+        "Papal troops"
+      ]
+    },
+    "b": {
+      "name": "Schmalkaldic League",
+      "parties": [
+        "Electorate of Saxony"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Charles V"
+      },
+      {
+        "name": "Fernando Álvarez de Toledo, Duke of Alba"
+      },
+      {
+        "name": "Maurice of Saxony"
+      }
+    ],
+    "b": [
+      {
+        "name": "John Frederick I of Saxony",
+        "fate": "captured"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; the elector's army was smaller."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Heavy in the pursuit; no reliable figure."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive imperial victory"
+  },
+  "cause": "Charles V went to war against the Lutheran princes of the Schmalkaldic League to restore imperial authority and religious unity.",
+  "summary": "Charles V's army forded the Elbe in morning fog and caught the Saxon elector's army on the march. The Protestants were routed and Elector John Frederick was captured.",
+  "backstory": "The Lutheran princes had formed the Schmalkaldic League in 1531. With peace on his other fronts, Charles V moved against them in 1546, aided by the Protestant Maurice of Saxony, who hoped to take his cousin's electorate. Elector John Frederick withdrew along the Elbe.",
+  "phases": [
+    {
+      "title": "Crossing in the fog",
+      "time": "24 April, morning",
+      "description": "Spanish soldiers swam the Elbe and a peasant showed the imperial cavalry a ford; the army crossed under cover of fog."
+    },
+    {
+      "title": "Pursuit",
+      "description": "The elector's army, caught on the march, retreated toward Wittenberg and was overtaken in the Lochau heath."
+    },
+    {
+      "title": "Capture",
+      "time": "Evening",
+      "description": "The Saxon army was routed; John Frederick, wounded in the face, was taken prisoner."
+    }
+  ],
+  "territorialChanges": "The Saxon electoral title and lands around Wittenberg passed from the Ernestine to the Albertine Wettins (Maurice).",
+  "significance": "The electoral title and much of Saxony passed to Maurice. Titian painted Charles as a victorious knight at Mühlberg. But the victory did not last: Maurice turned on Charles in 1552, and the Peace of Augsburg (1555) recognised Lutheranism in the Empire.",
+  "sources": [
+    {
+      "title": "Emperor: A New Life of Charles V",
+      "author": "Geoffrey Parker",
+      "year": 2019,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Mühlberg",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Mühlberg",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_M%C3%BChlberg",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Mühlberg"
+}

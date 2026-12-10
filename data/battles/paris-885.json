@@ -1,0 +1,121 @@
+{
+  "id": "paris-885",
+  "name": "Siege of Paris (885–886)",
+  "date": {
+    "start": "0885-11-24",
+    "end": "0886-10",
+    "precision": "day",
+    "note": "The Vikings arrived on 24 or 25 November 885; the siege ended in October 886."
+  },
+  "location": {
+    "lat": 48.855,
+    "lng": 2.347,
+    "place": "Paris (Île de la Cité)",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Viking raids in Francia",
+  "warId": "viking-raids-francia",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Count Odo's defence of Paris discredited Emperor Charles the Fat, led to his deposition and began the rise of the Robertian (later Capetian) dynasty.",
+  "belligerents": {
+    "a": {
+      "name": "West Franks",
+      "parties": [
+        "Francia",
+        "Paris"
+      ]
+    },
+    "b": {
+      "name": "Vikings",
+      "parties": [
+        "Danish Vikings"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Odo, Count of Paris"
+      },
+      {
+        "name": "Bishop Gozlin"
+      },
+      {
+        "name": "Charles the Fat"
+      }
+    ],
+    "b": [
+      {
+        "name": "Sigfred"
+      },
+      {
+        "name": "Sinric"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Abbo speaks of about 200 armed men; the real garrison was probably larger."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Abbo claims 700 ships and 30,000–40,000 men, certainly an exaggeration."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "City held; Vikings bought off"
+  },
+  "cause": "A large Viking fleet sailing up the Seine to plunder Burgundy demanded passage through Paris; Count Odo and Bishop Gozlin refused.",
+  "summary": "For almost a year Count Odo and Bishop Gozlin held Paris against a large Viking army. When Emperor Charles the Fat finally arrived, he paid the Vikings to leave and let them raid Burgundy, which his subjects saw as shameful.",
+  "backstory": "Paris on its island controlled the Seine with fortified bridges. In 885 a great Viking army led by Sigfred came up the river. The defenders refused to let it pass, and the Vikings settled in for a long siege.",
+  "phases": [
+    {
+      "title": "Assault on the tower",
+      "time": "November 885",
+      "description": "The Vikings attacked the tower guarding the northern bridge with rams, fire and siege engines, and were beaten back."
+    },
+    {
+      "title": "Long siege",
+      "time": "Winter–summer 886",
+      "description": "The bridge was cut by a flood in February 886; Bishop Gozlin died of disease. Odo slipped out to seek help from the emperor."
+    },
+    {
+      "title": "The emperor's deal",
+      "time": "October 886",
+      "description": "Charles the Fat arrived with an army but did not fight. He paid the Vikings and let them sail on to plunder Burgundy."
+    }
+  ],
+  "significance": "Charles the Fat was deposed in 887, and the empire of Charlemagne broke up for good. Odo was elected King of West Francia in 888, the first non-Carolingian king. His family, the Robertians, became the Capetians, who ruled France from 987. Paris emerged as the heart of the kingdom.",
+  "sources": [
+    {
+      "title": "Bella Parisiacae urbis (The Wars of the City of Paris)",
+      "author": "Abbo of Saint-Germain",
+      "type": "primary"
+    },
+    {
+      "title": "Odo, king of France",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Paris (885–886)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(885%E2%80%93886)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Paris (885–886)"
+}

@@ -1,0 +1,134 @@
+{
+  "id": "ulm-1805",
+  "name": "Ulm campaign",
+  "altNames": [
+    "Battle of Ulm",
+    "Capitulation of Ulm"
+  ],
+  "date": {
+    "start": "1805-10-16",
+    "end": "1805-10-20",
+    "precision": "day",
+    "note": "The final investment of Ulm; the campaign began on 25 September and Mack capitulated on 20 October."
+  },
+  "location": {
+    "lat": 48.4,
+    "lng": 9.99,
+    "place": "Ulm, Württemberg",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "War of the Third Coalition",
+  "warId": "war-of-the-third-coalition",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Napoleon surrounded and captured an entire Austrian army with very little fighting, a model of strategic manoeuvre that opened the road to Vienna and Austerlitz.",
+  "belligerents": {
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire",
+        "Bavaria",
+        "Württemberg"
+      ]
+    },
+    "b": {
+      "name": "Austrian Empire",
+      "parties": [
+        "Austrian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Michel Ney"
+      },
+      {
+        "name": "Joachim Murat"
+      }
+    ],
+    "b": [
+      {
+        "name": "Karl Mack von Leiberich (surrendered)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "The Grande Armée had about 200,000 men in the campaign; fewer were engaged at Ulm."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 72,000 Austrians were in the campaign."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "About 23,000–27,000 surrendered at Ulm itself; about 60,000 Austrians were lost in the whole campaign, most as prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "Austria invaded Bavaria, France's ally, expecting Russian help; Napoleon marched the Grande Armée from the Channel coast to the Danube to trap it.",
+  "summary": "Napoleon marched the Grande Armée round the Austrian army at Ulm, cutting it off from Vienna and its Russian allies. After failed attempts to break out, General Mack surrendered with his army.",
+  "backstory": "Britain, Austria and Russia formed the Third Coalition in 1805. Mack advanced to Ulm, expecting the French to come through the Black Forest and the Russians to arrive soon. Napoleon instead swung the Grande Armée, in seven corps, from the Rhine across the Danube behind Mack, cutting him off from Vienna and the Russians.",
+  "phases": [
+    {
+      "title": "The great wheel",
+      "time": "25 September–7 October",
+      "description": "The French corps marched round the Austrian northern flank and crossed the Danube east of Ulm."
+    },
+    {
+      "title": "Breakout attempts",
+      "time": "11–14 October",
+      "description": "Austrian attempts to break out failed at Haslach-Jungingen and Elchingen, where Ney stormed the bridge and heights."
+    },
+    {
+      "title": "Capitulation",
+      "time": "20 October",
+      "description": "Surrounded in Ulm, Mack surrendered with his army; thousands of Austrian soldiers marched out and laid down their arms."
+    }
+  ],
+  "significance": "Austria lost most of its army in Germany at small cost to the French. Napoleon entered Vienna on 13 November and defeated the Russians and Austrians at Austerlitz on 2 December. The day after Ulm, the French navy was destroyed at Trafalgar.",
+  "related": [
+    "austerlitz-1805",
+    "trafalgar-1805"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Napoleon: A Life",
+      "author": "Andrew Roberts",
+      "year": 2014,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Ulm",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Ulm",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ulm",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Ulm"
+}

@@ -1,38 +1,149 @@
 {
   "id": "lepanto-1571",
   "name": "Battle of Lepanto",
-  "date": { "start": "1571-10-07", "precision": "day" },
-  "location": { "lat": 38.3, "lng": 21.15, "place": "Gulf of Patras, off the Echinades islands", "modernCountry": "Greece", "confidence": "medium" },
+  "date": {
+    "start": "1571-10-07",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 38.3,
+    "lng": 21.15,
+    "place": "Gulf of Patras, off the Echinades islands",
+    "modernCountry": "Greece",
+    "confidence": "medium"
+  },
   "war": "Ottoman–Venetian War (1570–1573)",
   "warId": "ottoman-venetian-war-1570",
   "type": "naval",
   "tier": 1,
   "tierReason": "The first major Ottoman defeat at sea and the largest galley battle in history.",
   "belligerents": {
-    "a": { "name": "Holy League", "parties": ["Spanish Empire", "Republic of Venice", "Papal States", "Republic of Genoa", "Duchy of Savoy", "Knights Hospitaller"] },
-    "b": { "name": "Ottoman Empire", "parties": ["Ottoman Empire"] }
+    "a": {
+      "name": "Holy League",
+      "parties": [
+        "Spanish Empire",
+        "Republic of Venice",
+        "Papal States",
+        "Republic of Genoa",
+        "Duchy of Savoy",
+        "Knights Hospitaller"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "John of Austria" }, { "name": "Sebastiano Venier" }, { "name": "Marcantonio Colonna" }, { "name": "Gianandrea Doria" }, { "name": "Álvaro de Bazán" }],
-    "b": [{ "name": "Müezzinzade Ali Pasha", "fate": "killed" }, { "name": "Uluç Ali" }, { "name": "Mehmed Siroco", "fate": "killed" }]
+    "a": [
+      {
+        "name": "John of Austria"
+      },
+      {
+        "name": "Sebastiano Venier"
+      },
+      {
+        "name": "Marcantonio Colonna"
+      },
+      {
+        "name": "Gianandrea Doria"
+      },
+      {
+        "name": "Álvaro de Bazán"
+      }
+    ],
+    "b": [
+      {
+        "name": "Müezzinzade Ali Pasha",
+        "fate": "killed"
+      },
+      {
+        "name": "Uluç Ali"
+      },
+      {
+        "name": "Mehmed Siroco",
+        "fate": "killed"
+      }
+    ]
   },
   "strength": {
-    "a": { "kind": "ships", "low": 212, "high": 212, "confidence": "medium", "note": "About 206 galleys and 6 Venetian galleasses." },
-    "b": { "kind": "ships", "low": 280, "high": 290, "confidence": "medium", "note": "About 220–230 galleys and 56 smaller galliots." }
+    "a": {
+      "kind": "ships",
+      "low": 212,
+      "high": 212,
+      "confidence": "medium",
+      "note": "About 206 galleys and 6 Venetian galleasses."
+    },
+    "b": {
+      "kind": "ships",
+      "low": 280,
+      "high": 290,
+      "confidence": "medium",
+      "note": "About 220–230 galleys and 56 smaller galliots."
+    }
   },
   "casualties": {
-    "a": { "low": 7500, "high": 7500, "kind": "killed", "confidence": "low", "note": "About 7,500 killed." },
-    "b": { "low": 20000, "high": 20000, "confidence": "low", "note": "About 20,000 killed, wounded or captured; some 12,000 Christian galley slaves were freed." }
+    "a": {
+      "low": 7500,
+      "high": 7500,
+      "kind": "killed",
+      "confidence": "low",
+      "note": "About 7,500 killed."
+    },
+    "b": {
+      "low": 20000,
+      "high": 20000,
+      "confidence": "low",
+      "note": "About 20,000 killed, wounded or captured; some 12,000 Christian galley slaves were freed."
+    }
   },
-  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Holy League victory" },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Holy League victory"
+  },
   "cause": "After the Ottomans invaded Venetian Cyprus in 1570, Pope Pius V brought Spain and Venice together in a Holy League to fight the Ottoman fleet.",
   "summary": "The two fleets met in line abreast at the mouth of the Gulf of Patras. The Venetian galleasses, heavily armed floating batteries, broke up the Ottoman formation before contact. In the centre the flagships collided and the Ottoman flagship was boarded and Ali Pasha killed. On the seaward wing Uluç Ali outmanoeuvred Doria and escaped with part of his squadron, but the rest of the Ottoman fleet was destroyed or captured.",
+  "backstory": "In 1570 the Ottomans invaded Venetian Cyprus. Pope Pius V formed a Holy League of Spain, Venice, the Papal States and others. Famagusta fell in August 1571, and its commander was flayed alive, but the League's fleet under Don John of Austria sailed east and found the Ottoman fleet in the Gulf of Patras.",
+  "phases": [
+    {
+      "title": "Galleasses",
+      "time": "7 October, morning",
+      "description": "Six heavily armed Venetian galleasses placed ahead of the Christian line disrupted the Ottoman advance with their guns."
+    },
+    {
+      "title": "Centre and flanks",
+      "time": "Midday",
+      "description": "The flagships clashed in the centre; Spanish infantry boarded Ali Pasha's flagship Sultana and he was killed. On the left the Venetians drove the Ottoman right ashore."
+    },
+    {
+      "title": "Uluç Ali escapes",
+      "time": "Afternoon",
+      "description": "On the Christian right, Uluç Ali broke through and captured a Maltese flagship, but withdrew with part of his squadron when the centre collapsed."
+    }
+  ],
   "significance": "Lepanto ended the idea that the Ottoman navy could not be beaten and was celebrated across Catholic Europe. Strategically its results were limited: Cyprus was not recovered, Venice made a separate peace in 1573, and the Ottomans rebuilt their fleet within a year. The loss of trained sailors and archers was harder to replace.",
   "territorialChanges": "None directly; Venice ceded Cyprus to the Ottomans in the 1573 peace.",
   "sources": [
-    { "title": "Crescent and Cross: The Battle of Lepanto 1571", "author": "Hugh Bicheno", "year": 2003, "type": "secondary" },
-    { "title": "Battle of Lepanto", "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto", "type": "reference" }
+    {
+      "title": "Crescent and Cross: The Battle of Lepanto 1571",
+      "author": "Hugh Bicheno",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Lepanto",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "low" },
-  "wikipedia": "Battle of Lepanto"
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Lepanto",
+  "related": [
+    "malta-1565"
+  ]
 }

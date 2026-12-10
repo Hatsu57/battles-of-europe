@@ -1,0 +1,117 @@
+{
+  "id": "milvian-bridge-312",
+  "name": "Battle of the Milvian Bridge",
+  "date": {
+    "start": "0312-10-28",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 41.935,
+    "lng": 12.467,
+    "place": "Milvian Bridge over the Tiber, north of Rome",
+    "modernCountry": "Italy",
+    "confidence": "medium",
+    "note": "Fighting began further north near Saxa Rubra and ended at the bridge."
+  },
+  "war": "Civil wars of the Tetrarchy",
+  "warId": "civil-wars-of-the-tetrarchy",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Made Constantine master of the western empire; his attribution of victory to the Christian God began the Christianisation of the Roman state.",
+  "belligerents": {
+    "a": {
+      "name": "Constantine",
+      "parties": [
+        "Roman army of Constantine"
+      ]
+    },
+    "b": {
+      "name": "Maxentius",
+      "parties": [
+        "Roman army of Maxentius",
+        "Praetorian Guard"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Constantine I"
+      }
+    ],
+    "b": [
+      {
+        "name": "Maxentius",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Zosimus gives about 98,000 for Constantine; ancient figures are unreliable."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Zosimus gives about 188,000 for Maxentius, certainly exaggerated."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not reliably recorded; many of Maxentius' men drowned in the Tiber."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive victory for Constantine"
+  },
+  "cause": "The Tetrarchy had collapsed into rival emperors; Constantine invaded Italy to overthrow Maxentius, who held Rome.",
+  "summary": "Constantine's invasion of Italy ended on the Tiber just north of Rome. Maxentius chose to fight with the river behind him; when his line broke, his men were driven into the water and Maxentius drowned. Constantine entered Rome as sole ruler of the West.",
+  "backstory": "Diocletian's system of four co-emperors broke down after his abdication in 305. Constantine was acclaimed by his father's troops at York in 306; the same year Maxentius seized Rome. In spring 312 Constantine crossed the Alps, won battles at Turin and Verona and marched on Rome. Maxentius, after first planning to sit out a siege behind the Aurelian Walls, came out to fight.",
+  "phases": [
+    {
+      "title": "The sign",
+      "time": "27–28 October 312",
+      "description": "According to Lactantius, Constantine was told in a dream to mark his soldiers' shields with a Christian symbol; Eusebius later told of a vision of a cross in the sky."
+    },
+    {
+      "title": "Cavalry battle",
+      "time": "28 October",
+      "description": "Maxentius drew up with the Tiber at his back, crossing on a temporary bridge of boats. Constantine's cavalry broke Maxentius' cavalry on the wings."
+    },
+    {
+      "title": "Collapse at the river",
+      "description": "Maxentius' infantry gave way. The Praetorian Guard fought on, but the retreat jammed at the river and the bridge of boats gave way. Maxentius drowned; his body was recovered and his head carried into Rome."
+    }
+  ],
+  "territorialChanges": "Italy and Africa passed from Maxentius to Constantine.",
+  "significance": "Constantine credited the Christian God with his victory. In 313 he and Licinius proclaimed toleration for Christians (the 'Edict of Milan'), and under Constantine Christianity moved from a persecuted sect to the favoured religion of the empire, with consequences for all of European history. The Praetorian Guard was disbanded.",
+  "sources": [
+    {
+      "title": "On the Deaths of the Persecutors, 44",
+      "author": "Lactantius",
+      "type": "primary"
+    },
+    {
+      "title": "Life of Constantine, Book 1",
+      "author": "Eusebius of Caesarea",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of the Milvian Bridge",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Milvian Bridge",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of the Milvian Bridge"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "kulikovo-1380",
+  "name": "Battle of Kulikovo",
+  "date": {
+    "start": "1380-09-08",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 53.66,
+    "lng": 38.66,
+    "place": "Kulikovo Field, near the Don and Nepryadva rivers",
+    "modernCountry": "Russia",
+    "confidence": "medium"
+  },
+  "war": "Russian–Golden Horde wars",
+  "warId": "rus-golden-horde-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first major victory of the Rus' over the Golden Horde, which made Moscow the leader of the Russian lands.",
+  "belligerents": {
+    "a": {
+      "name": "Grand Duchy of Moscow and allies",
+      "parties": [
+        "Moscow",
+        "Russian principalities"
+      ]
+    },
+    "b": {
+      "name": "Golden Horde",
+      "parties": [
+        "Mamai's Horde",
+        "Genoese mercenaries"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Dmitry Donskoy"
+      },
+      {
+        "name": "Vladimir the Bold"
+      },
+      {
+        "name": "Dmitry Bobrok-Volynsky"
+      }
+    ],
+    "b": [
+      {
+        "name": "Mamai"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Chronicle figures are legendary; modern estimates vary widely."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Chronicle figures are legendary; modern estimates vary widely."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Heavy on both sides; chronicle figures are not reliable."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Muscovite victory"
+  },
+  "cause": "Grand Prince Dmitry of Moscow stopped paying tribute to Mamai, the warlord who controlled the western Golden Horde.",
+  "summary": "Dmitry of Moscow led a coalition of Russian princes across the Don to meet Mamai's army. After the Russian left wing gave way, a hidden reserve struck the Tatars from ambush and routed them.",
+  "backstory": "The Golden Horde was split by civil war. Mamai, a general who ruled its western half through puppet khans, tried to restore control over the Rus' and punish Dmitry of Moscow, who had beaten a Tatar army on the Vozha in 1378. Mamai allied with Lithuania and Ryazan; Dmitry crossed the Don to fight before they could join him.",
+  "phases": [
+    {
+      "title": "Single combat",
+      "time": "8 September, morning",
+      "description": "Tradition says the monk Peresvet and the Tatar champion Chelubey killed each other before the battle."
+    },
+    {
+      "title": "Pressure on the left",
+      "description": "The Tatars broke the Russian left wing and pushed toward the river."
+    },
+    {
+      "title": "The ambush regiment",
+      "description": "A hidden reserve under Vladimir the Bold and Dmitry Bobrok struck the Tatars in the flank and rear. Mamai's army fled and was pursued to the river Krasivaya Mecha."
+    }
+  ],
+  "significance": "Moscow did not win independence: Khan Tokhtamysh sacked it in 1382 and tribute resumed. But Kulikovo made Moscow the champion of the Russian lands, and Dmitry earned the name Donskoy ('of the Don'). Overlordship by the Horde ended in 1480.",
+  "sources": [
+    {
+      "title": "Zadonshchina",
+      "type": "primary"
+    },
+    {
+      "title": "Medieval Russia, 980–1584",
+      "author": "Janet Martin",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Kulikovo",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Kulikovo",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kulikovo",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Kulikovo"
+}

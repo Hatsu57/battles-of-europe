@@ -1,0 +1,143 @@
+{
+  "id": "marston-moor-1644",
+  "name": "Battle of Marston Moor",
+  "date": {
+    "start": "1644-07-02",
+    "precision": "day",
+    "note": "2 July 1644 (Old Style, as used in England)."
+  },
+  "location": {
+    "lat": 53.96,
+    "lng": -1.27,
+    "place": "Marston Moor, west of York",
+    "modernCountry": "United Kingdom",
+    "confidence": "high"
+  },
+  "war": "First English Civil War",
+  "warId": "english-civil-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest battle of the English Civil Wars; it gave Parliament and the Scots control of northern England.",
+  "belligerents": {
+    "a": {
+      "name": "Parliament and Scottish Covenanters",
+      "parties": [
+        "Parliamentarians",
+        "Scottish Covenanters"
+      ]
+    },
+    "b": {
+      "name": "Royalists",
+      "parties": [
+        "Royalists"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Earl of Leven"
+      },
+      {
+        "name": "Lord Fairfax"
+      },
+      {
+        "name": "Earl of Manchester"
+      },
+      {
+        "name": "Oliver Cromwell"
+      },
+      {
+        "name": "Sir Thomas Fairfax"
+      }
+    ],
+    "b": [
+      {
+        "name": "Prince Rupert of the Rhine"
+      },
+      {
+        "name": "Marquess of Newcastle"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 28,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 18,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "Probably a few hundred killed."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 4,000 killed and 1,500 captured, by contemporary reports."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Parliamentarian victory"
+  },
+  "cause": "Prince Rupert relieved the Royalist garrison besieged in York, and then offered battle to the combined Parliamentarian and Scottish armies.",
+  "summary": "The combined Parliamentarian and Scottish armies attacked the Royalists on Marston Moor in an evening thunderstorm. The battle went both ways until Cromwell's cavalry routed Rupert's wing and then swept across the field to win the battle.",
+  "backstory": "In 1643 Parliament allied with the Scottish Covenanters, whose army entered England in January 1644. The allied armies besieged York, held by the Marquess of Newcastle. Prince Rupert relieved the city on 1 July and, interpreting the king's orders as a command to fight, offered battle on Marston Moor.",
+  "phases": [
+    {
+      "title": "Surprise attack",
+      "time": "2 July, about 7 pm",
+      "description": "Believing there would be no battle that day, the Royalists were preparing supper when the allies attacked in a thunderstorm."
+    },
+    {
+      "title": "Cromwell wins the left",
+      "description": "Cromwell's cavalry with Scottish horse under David Leslie routed Rupert's cavalry."
+    },
+    {
+      "title": "Royalist success on the right",
+      "description": "Royalist cavalry under Goring routed Sir Thomas Fairfax's wing and some allied infantry; several allied commanders fled the field."
+    },
+    {
+      "title": "Cromwell turns",
+      "time": "Late evening",
+      "description": "Cromwell's disciplined cavalry wheeled across the field and defeated Goring's horse. Newcastle's 'Whitecoat' infantry fought almost to the last man."
+    }
+  ],
+  "significance": "York surrendered and the king lost the north of England. Cromwell's reputation as a cavalry commander was made. Disputes among Parliament's generals after the battle led to the creation of the New Model Army.",
+  "related": [
+    "naseby-1645"
+  ],
+  "sources": [
+    {
+      "title": "Civil War: The Wars of the Three Kingdoms, 1638–1660",
+      "author": "Trevor Royle",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Britain in Revolution, 1625–1660",
+      "author": "Austin Woolrych",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Marston Moor",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Marston Moor",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Marston_Moor",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Marston Moor"
+}

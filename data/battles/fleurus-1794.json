@@ -1,0 +1,118 @@
+{
+  "id": "fleurus-1794",
+  "name": "Battle of Fleurus (1794)",
+  "date": {
+    "start": "1794-06-26",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.48,
+    "lng": 4.55,
+    "place": "Fleurus, near Charleroi",
+    "modernCountry": "Belgium",
+    "confidence": "high"
+  },
+  "war": "War of the First Coalition",
+  "warId": "war-of-the-first-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Won the Austrian Netherlands for France and broke the First Coalition in the north; the first battle in which an observation balloon was used.",
+  "belligerents": {
+    "a": {
+      "name": "Revolutionary France",
+      "parties": [
+        "Revolutionary France"
+      ]
+    },
+    "b": {
+      "name": "First Coalition",
+      "parties": [
+        "Habsburg Monarchy",
+        "Dutch Republic",
+        "Hanover"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Jean-Baptiste Jourdan"
+      }
+    ],
+    "b": [
+      {
+        "name": "Prince Josias of Saxe-Coburg-Saalfeld"
+      },
+      {
+        "name": "William, Prince of Orange"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 75,000–80,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 50,000."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "low",
+      "note": "A few thousand on each side; figures vary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "Jourdan's army had taken Charleroi; the Austrians attacked to relieve it, unaware that it had already surrendered.",
+  "summary": "Coburg's Austrian and Dutch army attacked Jourdan's larger army around Fleurus. The French held, helped by reports from an observation balloon, and Coburg withdrew after learning that Charleroi had already fallen.",
+  "backstory": "In 1793 the Coalition had driven the French out of Belgium. The Republic's mass conscription, the levée en masse, built huge new armies. In June 1794 Jourdan's Army of the Sambre-et-Meuse besieged Charleroi, which fell on 25 June. The next day Coburg attacked the French around Fleurus.",
+  "phases": [
+    {
+      "title": "The balloon",
+      "time": "26 June",
+      "description": "The French observation balloon L'Entreprenant stayed aloft for most of the day, reporting Austrian movements."
+    },
+    {
+      "title": "Five attacks",
+      "description": "Coburg's columns attacked along a wide arc. Several French divisions were pushed back, but Jourdan moved reserves to hold."
+    },
+    {
+      "title": "Coburg withdraws",
+      "time": "Evening",
+      "description": "Learning that Charleroi had fallen, Coburg broke off the battle and retreated."
+    }
+  ],
+  "significance": "The Austrians abandoned Belgium for good; it was annexed to France in 1795. French armies went on to overrun the Dutch Republic, which became the Batavian Republic. The victory also undermined the case for the Terror; Robespierre fell a month later.",
+  "related": [
+    "valmy-1792",
+    "rivoli-1797"
+  ],
+  "sources": [
+    {
+      "title": "The French Revolutionary Wars, 1787–1802",
+      "author": "T. C. W. Blanning",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Fleurus",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Fleurus (1794)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fleurus_(1794)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Fleurus (1794)"
+}

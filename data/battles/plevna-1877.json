@@ -1,0 +1,126 @@
+{
+  "id": "plevna-1877",
+  "name": "Siege of Plevna",
+  "date": {
+    "start": "1877-07-20",
+    "end": "1877-12-10",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 43.42,
+    "lng": 24.62,
+    "place": "Plevna (Pleven)",
+    "modernCountry": "Bulgaria",
+    "confidence": "high"
+  },
+  "war": "Russo-Turkish War (1877–1878)",
+  "warId": "russo-turkish-war-1877",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Osman Pasha's defence held the Russian advance for five months; its fall opened the way to Constantinople and the liberation of Bulgaria.",
+  "belligerents": {
+    "a": {
+      "name": "Russia and Romania",
+      "parties": [
+        "Russian Empire",
+        "Romania"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Grand Duke Nicholas Nikolaevich"
+      },
+      {
+        "name": "Eduard Totleben"
+      },
+      {
+        "name": "Carol I of Romania"
+      },
+      {
+        "name": "Mikhail Skobelev"
+      }
+    ],
+    "b": [
+      {
+        "name": "Osman Nuri Pasha (wounded, captured)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Rising to about 100,000–150,000 by the end."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 40,000–50,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 35,000–40,000 killed and wounded in the assaults and siege."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Heavy, and the whole remaining garrison of about 40,000 was captured."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Russian–Romanian victory"
+  },
+  "cause": "Russia invaded the Ottoman Balkans in support of the Slav uprisings; Osman Pasha fortified Plevna on the flank of the Russian advance.",
+  "summary": "Osman Pasha turned the town of Plevna into a ring of earthwork redoubts and threw back three costly Russian and Romanian assaults. Surrounded and starving after five months, he tried to break out and was forced to surrender.",
+  "backstory": "After the Ottoman suppression of uprisings in Bosnia and Bulgaria, Russia declared war in April 1877 and crossed the Danube. Osman Pasha marched to Plevna and dug a ring of earthwork redoubts that threatened the Russian flank and communications.",
+  "phases": [
+    {
+      "title": "Three assaults",
+      "time": "July–September",
+      "description": "Three Russian assaults, the last with Romanian help, were thrown back with very heavy losses by rifle fire from the redoubts. The Romanians took the Grivitsa redoubt."
+    },
+    {
+      "title": "Blockade",
+      "time": "October–November",
+      "description": "Totleben, the defender of Sevastopol, took charge and surrounded Plevna completely."
+    },
+    {
+      "title": "Breakout and surrender",
+      "time": "10 December",
+      "description": "Starving, Osman tried to break out across the Vit river; he was wounded and the army surrendered."
+    }
+  ],
+  "territorialChanges": "Congress of Berlin, 1878: an autonomous Principality of Bulgaria; independence for Romania, Serbia and Montenegro; Russia gained southern Bessarabia and Kars.",
+  "significance": "The Russian army crossed the Balkan mountains and reached the outskirts of Constantinople. The Treaty of San Stefano and the Congress of Berlin (1878) created an autonomous Bulgaria and recognised the independence of Romania, Serbia and Montenegro. Plevna showed the power of modern rifles behind field fortifications.",
+  "sources": [
+    {
+      "title": "Bayonets before Bullets: The Imperial Russian Army, 1861–1914",
+      "author": "Bruce W. Menning",
+      "year": 1992,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Plevna",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Plevna",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Plevna",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Plevna"
+}

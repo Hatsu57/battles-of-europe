@@ -1,0 +1,122 @@
+{
+  "id": "sedan-1940",
+  "name": "Battle of Sedan (1940)",
+  "date": {
+    "start": "1940-05-12",
+    "end": "1940-05-15",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.7,
+    "lng": 4.94,
+    "place": "Sedan, on the Meuse",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "German panzers crossed the Meuse at Sedan and broke the French front, the decisive blow of the Fall of France.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    },
+    "b": {
+      "name": "France",
+      "parties": [
+        "France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Heinz Guderian"
+      },
+      {
+        "name": "Ewald von Kleist"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles Huntziger"
+      },
+      {
+        "name": "Pierre Lafontaine"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Three panzer divisions of Guderian's corps, with massive air support."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Two second-line French infantry divisions held the sector."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "No reliable totals for this phase."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive German victory"
+  },
+  "cause": "Germany's plan sent its main armoured force through the Ardennes, where the French expected no major attack, to cross the Meuse at Sedan.",
+  "summary": "German panzer divisions emerged from the Ardennes at Sedan. After a massive air bombardment, German infantry crossed the Meuse in rubber boats, the French defence collapsed, and the panzers broke out toward the Channel.",
+  "backstory": "The Allies expected the main German attack to come through Belgium, as in 1914, and sent their best armies there. The German plan, shaped by Erich von Manstein, instead pushed seven panzer divisions through the wooded Ardennes. The Sedan sector was held by reserve divisions of poorly equipped older men.",
+  "phases": [
+    {
+      "title": "Through the Ardennes",
+      "time": "10–12 May",
+      "description": "Panzer columns pushed through the Ardennes and reached the Meuse at Sedan by the evening of 12 May."
+    },
+    {
+      "title": "Bombing and crossing",
+      "time": "13 May",
+      "description": "Hours of attacks by dive bombers broke French morale; German infantry crossed the Meuse in rubber boats and took the heights. A panic spread through French rear units."
+    },
+    {
+      "title": "Breakout",
+      "time": "14–15 May",
+      "description": "French counter-attacks were late and weak. Allied bombers lost heavily attacking the bridges. The panzers broke out west toward the Channel."
+    }
+  ],
+  "significance": "The breakthrough split the Allied armies. The panzers reached the Channel on 20 May, trapping the British and French armies in Belgium. France asked for an armistice on 17 June. The speed of the campaign gave rise to the term Blitzkrieg.",
+  "related": [
+    "dunkirk-1940",
+    "sedan-1870"
+  ],
+  "sources": [
+    {
+      "title": "The Blitzkrieg Legend: The 1940 Campaign in the West",
+      "author": "Karl-Heinz Frieser",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "To Lose a Battle: France 1940",
+      "author": "Alistair Horne",
+      "year": 1969,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Sedan (1940)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Sedan_(1940)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Sedan (1940)"
+}

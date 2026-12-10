@@ -1,0 +1,133 @@
+{
+  "id": "strasbourg-357",
+  "name": "Battle of Strasbourg",
+  "altNames": [
+    "Battle of Argentoratum"
+  ],
+  "date": {
+    "start": "0357-08",
+    "precision": "approx",
+    "note": "August 357."
+  },
+  "location": {
+    "lat": 48.6,
+    "lng": 7.7,
+    "place": "Near Argentoratum (Strasbourg), on the Rhine",
+    "modernCountry": "France",
+    "confidence": "low",
+    "note": "Somewhere north-west of Strasbourg; the exact site is debated."
+  },
+  "war": "Julian's campaigns against the Alamanni",
+  "warId": "julian-alamanni-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Restored the Roman Rhine frontier after years of Alamannic raids and launched the career of the future emperor Julian.",
+  "belligerents": {
+    "a": {
+      "name": "Western Roman Empire",
+      "parties": [
+        "Western Roman Empire"
+      ]
+    },
+    "b": {
+      "name": "Alamanni",
+      "parties": [
+        "Alamanni"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Julian"
+      }
+    ],
+    "b": [
+      {
+        "name": "Chnodomar",
+        "fate": "captured"
+      },
+      {
+        "name": "Serapio"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 13000,
+      "high": 13000,
+      "kind": "troops",
+      "note": "Ammianus' figure.",
+      "confidence": "low"
+    },
+    "b": {
+      "low": 35000,
+      "high": 35000,
+      "kind": "troops",
+      "note": "Ammianus' figure; modern historians think it may be inflated.",
+      "confidence": "low"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 247,
+      "high": 247,
+      "kind": "killed",
+      "note": "Ammianus: 243 soldiers and 4 senior officers killed.",
+      "confidence": "low"
+    },
+    "b": {
+      "low": 6000,
+      "high": 6000,
+      "kind": "killed",
+      "note": "Ammianus: 6,000 killed on the field, plus many drowned in the Rhine.",
+      "confidence": "low"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Roman victory"
+  },
+  "cause": "Alamannic confederations had overrun the Rhineland; the young Caesar Julian set out to drive them back across the river.",
+  "summary": "Julian's small, well-trained army met a far larger Alamannic coalition near Strasbourg. After his cavalry faltered, the Roman infantry held a fierce Alamannic charge, then routed them into the Rhine. King Chnodomar was taken prisoner.",
+  "backstory": "In the 350s, amid Roman civil war, Alamannic kings crossed the Rhine and seized much of Alsace. Constantius II sent his cousin Julian, a 25-year-old student of philosophy with no military record, to Gaul as Caesar. A planned pincer with a second Roman army failed, leaving Julian with about 13,000 men facing a large Alamannic coalition under King Chnodomar.",
+  "phases": [
+    {
+      "title": "The march",
+      "time": "Morning",
+      "description": "Julian's army marched all morning to reach the Alamanni, who were drawn up in the plain with warriors hidden in the ditches on their flank."
+    },
+    {
+      "title": "Cavalry wavers",
+      "description": "The Roman heavy cavalry on the right was driven back. Julian rode out personally to rally it behind the infantry."
+    },
+    {
+      "title": "Infantry holds",
+      "description": "The Alamanni charged in a dense wedge and broke into the Roman first line, but the reserve legion (the Primani) held. The Alamanni broke and were driven into the Rhine; Chnodomar was captured trying to escape."
+    }
+  ],
+  "significance": "The victory secured the Rhine for a generation and made Julian a hero to his troops, who proclaimed him Augustus in 360. It is one of the best-documented Roman battles, thanks to Ammianus Marcellinus.",
+  "sources": [
+    {
+      "title": "Res Gestae, Book XVI",
+      "author": "Ammianus Marcellinus",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Strasbourg",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Strasbourg",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Strasbourg",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low",
+    "note": "Figures from Ammianus, a partisan of Julian."
+  },
+  "wikipedia": "Battle of Strasbourg"
+}

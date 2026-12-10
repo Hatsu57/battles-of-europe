@@ -1,0 +1,119 @@
+{
+  "id": "courtrai-1302",
+  "name": "Battle of the Golden Spurs",
+  "altNames": [
+    "Battle of Courtrai",
+    "Battle of Kortrijk"
+  ],
+  "date": {
+    "start": "1302-07-11",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.83,
+    "lng": 3.27,
+    "place": "Groeninge field, Kortrijk (Courtrai)",
+    "modernCountry": "Belgium",
+    "confidence": "high"
+  },
+  "war": "Franco-Flemish War",
+  "warId": "franco-flemish-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Flemish town militias on foot destroyed the flower of the French chivalry, a famous early defeat of mounted knights by infantry.",
+  "belligerents": {
+    "a": {
+      "name": "County of Flanders",
+      "parties": [
+        "Flemish town militias"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "William of Jülich"
+      },
+      {
+        "name": "Guy of Namur"
+      },
+      {
+        "name": "Jan Borluut"
+      }
+    ],
+    "b": [
+      {
+        "name": "Robert II of Artois",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Modern estimates about 8,000–10,000, almost all infantry."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Modern estimates about 8,000, including some 2,500 mounted men-at-arms."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "medium",
+      "note": "Very heavy among the French nobility; hundreds of gilded spurs were hung in the Church of Our Lady in Kortrijk."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Flemish victory"
+  },
+  "cause": "The Flemish towns rose against French occupation; after the massacre of the French garrison at Bruges (the Bruges Matins), Philip IV sent an army to punish them.",
+  "summary": "Flemish guild militias on foot, protected by streams and ditches, met the charge of the French knights with pikes and spiked clubs. The French cavalry was destroyed and its commander Robert of Artois killed.",
+  "backstory": "Philip IV of France had annexed Flanders and imprisoned its count. On 18 May 1302 the people of Bruges killed the French garrison. The guild militias of Bruges and other towns, led by members of the count's family, besieged the castle of Kortrijk, and a French army under Robert of Artois came to relieve it.",
+  "phases": [
+    {
+      "title": "The ground",
+      "time": "11 July",
+      "description": "The Flemings formed up with their backs to the river Lys, their front protected by streams and ditches."
+    },
+    {
+      "title": "French crossbows",
+      "description": "French crossbowmen pushed back the Flemings; Robert of Artois then sent his knights forward, riding over his own infantry."
+    },
+    {
+      "title": "In the ditches",
+      "description": "The knights floundered crossing the streams and ditches and were met by a wall of pikes and goedendags. Few were spared; Robert of Artois was killed."
+    }
+  ],
+  "significance": "Flanders kept its autonomy, though France won at Mons-en-Pévèle in 1304. With Bannockburn and the Swiss victories, Courtrai showed that disciplined infantry could beat knights, a change in European warfare. 11 July is the official holiday of the Flemish Community of Belgium.",
+  "sources": [
+    {
+      "title": "The Battle of the Golden Spurs (Courtrai, 11 July 1302)",
+      "author": "J. F. Verbruggen",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Golden Spurs",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Golden Spurs",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Golden_Spurs",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of the Golden Spurs"
+}

@@ -1,38 +1,121 @@
 {
   "id": "tours-732",
   "name": "Battle of Tours",
-  "altNames": ["Battle of Poitiers (732)", "Balat al-Shuhada"],
-  "date": { "start": "0732-10-10", "precision": "approx", "note": "Traditionally 10 October 732; some scholars argue for 733." },
-  "location": { "lat": 46.76, "lng": 0.42, "place": "Between Poitiers and Tours", "modernCountry": "France", "confidence": "low", "note": "Often placed near Moussais-la-Bataille, north of Poitiers; not certain." },
+  "altNames": [
+    "Battle of Poitiers (732)",
+    "Balat al-Shuhada"
+  ],
+  "date": {
+    "start": "0732-10-10",
+    "precision": "approx",
+    "note": "Traditionally 10 October 732; some scholars argue for 733."
+  },
+  "location": {
+    "lat": 46.76,
+    "lng": 0.42,
+    "place": "Between Poitiers and Tours",
+    "modernCountry": "France",
+    "confidence": "low",
+    "note": "Often placed near Moussais-la-Bataille, north of Poitiers; not certain."
+  },
   "war": "Umayyad invasions of Gaul",
   "warId": "umayyad-invasions-gaul",
   "type": "land",
   "tier": 1,
   "tierReason": "Stopped the largest Umayyad raid into Francia and made Charles Martel master of the Frankish realm.",
   "belligerents": {
-    "a": { "name": "Franks", "parties": ["Frankish Kingdom", "Duchy of Aquitaine"] },
-    "b": { "name": "Umayyad Caliphate", "parties": ["Umayyad Caliphate (al-Andalus)"] }
+    "a": {
+      "name": "Franks",
+      "parties": [
+        "Frankish Kingdom",
+        "Duchy of Aquitaine"
+      ]
+    },
+    "b": {
+      "name": "Umayyad Caliphate",
+      "parties": [
+        "Umayyad Caliphate (al-Andalus)"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "Charles Martel" }, { "name": "Odo the Great" }],
-    "b": [{ "name": "Abd al-Rahman al-Ghafiqi", "fate": "killed" }]
+    "a": [
+      {
+        "name": "Charles Martel"
+      },
+      {
+        "name": "Odo the Great"
+      }
+    ],
+    "b": [
+      {
+        "name": "Abd al-Rahman al-Ghafiqi",
+        "fate": "killed"
+      }
+    ]
   },
   "strength": {
-    "a": { "confidence": "unknown", "note": "No reliable figures; modern estimates vary widely." },
-    "b": { "confidence": "unknown", "note": "No reliable figures; chronicle numbers are not credible." }
+    "a": {
+      "confidence": "unknown",
+      "note": "No reliable figures; modern estimates vary widely."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "No reliable figures; chronicle numbers are not credible."
+    }
   },
   "casualties": {
-    "total": { "confidence": "unknown", "note": "Figures in the chronicles (e.g. hundreds of thousands of Muslim dead) are not credible." }
+    "total": {
+      "confidence": "unknown",
+      "note": "Figures in the chronicles (e.g. hundreds of thousands of Muslim dead) are not credible."
+    }
   },
-  "result": { "winner": "a", "outcome": "decisive", "label": "Frankish victory" },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Frankish victory"
+  },
   "cause": "The governor of al-Andalus led a large expedition through Aquitaine toward the rich abbey of Saint-Martin at Tours.",
   "summary": "After defeating Duke Odo of Aquitaine near Bordeaux, Abd al-Rahman's army advanced north. Charles Martel met it between Poitiers and Tours with a heavy Frankish infantry army that held its ground in a defensive formation against repeated cavalry attacks. Abd al-Rahman was killed and his army withdrew during the night, leaving its camp behind.",
+  "backstory": "The Umayyads had conquered Visigothic Spain after 711 and raided north of the Pyrenees, taking Narbonne. In 732 Abd al-Rahman al-Ghafiqi, governor of al-Andalus, invaded Aquitaine, defeated Duke Odo on the Garonne and sacked Bordeaux, then advanced toward the rich abbey of Saint-Martin at Tours. Odo appealed to Charles Martel, mayor of the palace of the Franks.",
+  "phases": [
+    {
+      "title": "Days of waiting",
+      "time": "October 732",
+      "description": "Charles drew up his largely infantry army on wooded high ground between Tours and Poitiers. The armies faced each other for several days."
+    },
+    {
+      "title": "The Frankish wall",
+      "description": "The Umayyad cavalry attacked repeatedly but could not break the Franks, who, a chronicler wrote, stood 'like a wall of ice'."
+    },
+    {
+      "title": "Death of Abd al-Rahman",
+      "description": "Abd al-Rahman was killed; during the night the Umayyad army abandoned its camp and withdrew south."
+    }
+  ],
   "significance": "Long celebrated as the battle that 'saved Christian Europe'; many modern historians see it as the defeat of a large raid rather than an invasion. Either way it ended major Umayyad incursions north of the Loire and greatly strengthened Charles Martel, grandfather of Charlemagne, and the Carolingian house.",
   "sources": [
-    { "title": "Chronicle of 754 (Mozarabic Chronicle)", "type": "primary" },
-    { "title": "The Continuations of the Chronicle of Fredegar", "type": "primary" },
-    { "title": "Battle of Tours", "url": "https://en.wikipedia.org/wiki/Battle_of_Tours", "type": "reference" }
+    {
+      "title": "Chronicle of 754 (Mozarabic Chronicle)",
+      "type": "primary"
+    },
+    {
+      "title": "The Continuations of the Chronicle of Fredegar",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Tours",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "unknown", "note": "Date, place and numbers are disputed." },
-  "wikipedia": "Battle of Tours"
+  "confidence": {
+    "figures": "unknown",
+    "note": "Date, place and numbers are disputed."
+  },
+  "wikipedia": "Battle of Tours",
+  "related": [
+    "guadalete-711",
+    "covadonga-722"
+  ]
 }

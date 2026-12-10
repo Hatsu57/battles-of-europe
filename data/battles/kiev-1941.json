@@ -1,0 +1,125 @@
+{
+  "id": "kiev-1941",
+  "name": "Battle of Kiev (1941)",
+  "date": {
+    "start": "1941-08-23",
+    "end": "1941-09-26",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.45,
+    "lng": 30.52,
+    "place": "Kiev and the east bank of the Dnieper",
+    "modernCountry": "Ukraine",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest encirclement in military history: the Germans trapped the Soviet South-Western Front and took several hundred thousand prisoners.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    },
+    "b": {
+      "name": "Soviet Union",
+      "parties": [
+        "Soviet Union"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Gerd von Rundstedt"
+      },
+      {
+        "name": "Heinz Guderian"
+      },
+      {
+        "name": "Ewald von Kleist"
+      }
+    ],
+    "b": [
+      {
+        "name": "Semyon Budyonny"
+      },
+      {
+        "name": "Mikhail Kirponos",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Two panzer groups and several armies of Army Groups Centre and South."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 750,000–850,000 in the South-Western Front."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "Probably about 60,000–100,000 casualties."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 600,000–665,000 captured according to German reports, and very many killed; total losses about 700,000."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive German victory"
+  },
+  "cause": "Hitler diverted Guderian's panzers south from the Moscow axis to destroy the Soviet armies holding Kiev.",
+  "summary": "Guderian's panzers drove south and Kleist's north until they met far behind Kiev, trapping the Soviet South-Western Front. Stalin had forbidden a withdrawal, and several hundred thousand Soviet soldiers were captured.",
+  "backstory": "In August 1941 Hitler, against his generals' advice, turned Guderian's Panzer Group 2 south from Army Group Centre to meet Kleist's Panzer Group 1. Stalin refused to let the South-Western Front withdraw from Kiev.",
+  "phases": [
+    {
+      "title": "Pincers",
+      "time": "23 August–14 September",
+      "description": "Guderian drove south and Kleist north from a Dnieper bridgehead; they met at Lokhvytsia, about 200 km east of Kiev."
+    },
+    {
+      "title": "The pocket",
+      "time": "15–26 September",
+      "description": "Kiev fell on 19 September. Soviet attempts to break out failed; the commander Kirponos was killed."
+    }
+  ],
+  "significance": "Ukraine east to the Donbas lay open to the Germans. Days after Kiev fell, SS units and police massacred over 33,000 Jews at Babi Yar. The diversion also delayed the attack on Moscow until October, which many historians see as costly for Germany.",
+  "related": [
+    "smolensk-1941",
+    "moscow-1941"
+  ],
+  "sources": [
+    {
+      "title": "Kiev 1941: Hitler's Battle for Supremacy in the East",
+      "author": "David Stahel",
+      "year": 2012,
+      "type": "secondary"
+    },
+    {
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler",
+      "author": "David M. Glantz and Jonathan M. House",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Kiev (1941)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Kiev (1941)"
+}

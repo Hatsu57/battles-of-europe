@@ -1,0 +1,123 @@
+{
+  "id": "mursa-major-351",
+  "name": "Battle of Mursa Major",
+  "date": {
+    "start": "0351-09-28",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.55,
+    "lng": 18.69,
+    "place": "Mursa (Osijek), on the Drava",
+    "modernCountry": "Croatia",
+    "confidence": "medium"
+  },
+  "war": "Civil war of Constantius II and Magnentius",
+  "warId": "constantius-magnentius-civil-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "One of the bloodiest battles in Roman history; it decided the civil war for Constantius II and badly drained the empire's field armies.",
+  "belligerents": {
+    "a": {
+      "name": "Constantius II",
+      "parties": [
+        "Roman army of Constantius II"
+      ]
+    },
+    "b": {
+      "name": "Magnentius",
+      "parties": [
+        "Roman army of Magnentius"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Constantius II"
+      }
+    ],
+    "b": [
+      {
+        "name": "Magnentius"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 80000,
+      "high": 80000,
+      "kind": "troops",
+      "note": "Zosimus' figure.",
+      "confidence": "low"
+    },
+    "b": {
+      "low": 36000,
+      "high": 36000,
+      "kind": "troops",
+      "note": "Zosimus' figure.",
+      "confidence": "low"
+    }
+  },
+  "casualties": {
+    "total": {
+      "low": 54000,
+      "high": 54000,
+      "kind": "killed",
+      "note": "Zonaras reports 54,000 dead on both sides together; an ancient figure, probably exaggerated.",
+      "confidence": "low"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "Victory for Constantius II"
+  },
+  "cause": "Magnentius murdered the western emperor Constans in 350 and seized the West; Constans' brother Constantius II marched to avenge him.",
+  "summary": "Two Roman armies met outside Mursa on the Drava in one of the costliest battles of the fourth century. Constantius' heavy cavalry finally broke Magnentius' army, but losses on both sides were enormous.",
+  "backstory": "In January 350 the general Magnentius was proclaimed emperor at Autun; Constans, youngest son of Constantine, was hunted down and killed. Constantius II, ruling the East and at war with Persia, refused to recognise him. After manoeuvring along the Sava and Drava in 351, Magnentius attacked the fortified town of Mursa, and Constantius came to relieve it.",
+  "phases": [
+    {
+      "title": "Battle on the plain",
+      "time": "28 September 351",
+      "description": "The armies met on the open plain west of Mursa. The infantry fought a long, bloody struggle in the centre."
+    },
+    {
+      "title": "Heavy cavalry decides",
+      "description": "Constantius' armoured cavalry (cataphracts) and mounted archers broke Magnentius' left wing and turned the flank of his infantry."
+    },
+    {
+      "title": "Retreat",
+      "time": "Night",
+      "description": "Magnentius' army fought on into the night before breaking. He escaped to Italy and Gaul, but was defeated again in 353 and killed himself."
+    }
+  ],
+  "significance": "The battle restored the unity of the Constantinian dynasty, but ancient writers saw the losses at Mursa as a blow from which the Roman army never fully recovered, weakening the frontiers against the Germanic peoples and Persia.",
+  "sources": [
+    {
+      "title": "New History, Book 2",
+      "author": "Zosimus",
+      "type": "primary"
+    },
+    {
+      "title": "Epitome of Histories, Book 13",
+      "author": "Joannes Zonaras",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Mursa",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Mursa Major",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mursa_Major",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low",
+    "note": "All figures are ancient and probably inflated."
+  },
+  "wikipedia": "Battle of Mursa Major"
+}

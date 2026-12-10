@@ -1,0 +1,138 @@
+{
+  "id": "malta-1565",
+  "name": "Great Siege of Malta",
+  "date": {
+    "start": "1565-05-18",
+    "end": "1565-09-11",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 35.89,
+    "lng": 14.52,
+    "place": "Birgu, Senglea and Fort St Elmo, Grand Harbour",
+    "modernCountry": "Malta",
+    "confidence": "high"
+  },
+  "war": "Ottoman–Hospitaller wars",
+  "warId": "ottoman-hospitaller-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The Knights of St John held Malta against a great Ottoman expedition, checking Ottoman expansion in the western Mediterranean.",
+  "belligerents": {
+    "a": {
+      "name": "Knights Hospitaller",
+      "parties": [
+        "Knights of St John",
+        "Maltese militia",
+        "Spanish relief force"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire",
+        "Barbary corsairs"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Jean Parisot de Valette"
+      },
+      {
+        "name": "García de Toledo"
+      }
+    ],
+    "b": [
+      {
+        "name": "Mustafa Pasha"
+      },
+      {
+        "name": "Piyale Pasha"
+      },
+      {
+        "name": "Dragut (Turgut Reis)",
+        "fate": "mortally wounded"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 6,000 defenders, including some 500 knights; uncertain."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Contemporary estimates range from about 22,000 to 48,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "Several thousand, including about 1,500 at Fort St Elmo."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Very heavy; estimates range up to 25,000–30,000, probably too high."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Hospitaller victory"
+  },
+  "cause": "Suleiman I sent a great fleet to take Malta, the Knights' base, which threatened Ottoman shipping and could open the western Mediterranean to the Ottomans.",
+  "summary": "A great Ottoman fleet and army besieged the Knights of St John in Malta for almost four months. Fort St Elmo fell after a month, but the harbour towns of Birgu and Senglea held until a Spanish relief force arrived and the Ottomans withdrew.",
+  "backstory": "Expelled from Rhodes in 1522, the Knights of St John settled in Malta in 1530 and resumed raiding Ottoman shipping. In 1565 Suleiman sent a fleet of about 200 ships. The Grand Master Jean de Valette concentrated his small force in the fortified harbour towns of Birgu and Senglea and the outlying Fort St Elmo.",
+  "phases": [
+    {
+      "title": "Fort St Elmo",
+      "time": "24 May–23 June",
+      "description": "The Ottomans spent a month and many men taking the small Fort St Elmo; Dragut was mortally wounded during the siege."
+    },
+    {
+      "title": "Assaults on Birgu and Senglea",
+      "time": "July–August",
+      "description": "Massive bombardments and repeated assaults on the two harbour towns were driven back, including a near-breakthrough on 18 August."
+    },
+    {
+      "title": "Relief",
+      "time": "7–11 September",
+      "description": "A Spanish relief force from Sicily landed. The Ottomans re-embarked after a last defeat at St Paul's Bay."
+    }
+  ],
+  "significance": "The Ottoman advance in the western Mediterranean was checked, six years before Lepanto. Valette founded the new capital Valletta, and the Knights ruled Malta until Napoleon in 1798. The defence was celebrated across Catholic Europe.",
+  "related": [
+    "rhodes-1522",
+    "lepanto-1571"
+  ],
+  "sources": [
+    {
+      "title": "The Siege of Malta, 1565",
+      "author": "Francisco Balbi di Correggio",
+      "type": "primary"
+    },
+    {
+      "title": "The Great Siege: Malta 1565",
+      "author": "Ernle Bradford",
+      "year": 1961,
+      "type": "secondary"
+    },
+    {
+      "title": "Empires of the Sea",
+      "author": "Roger Crowley",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Great Siege of Malta",
+      "url": "https://en.wikipedia.org/wiki/Great_Siege_of_Malta",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Great Siege of Malta"
+}

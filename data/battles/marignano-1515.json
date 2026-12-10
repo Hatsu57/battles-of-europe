@@ -1,0 +1,125 @@
+{
+  "id": "marignano-1515",
+  "name": "Battle of Marignano",
+  "date": {
+    "start": "1515-09-13",
+    "end": "1515-09-14",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.37,
+    "lng": 9.32,
+    "place": "Marignano (Melegnano), near Milan",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "War of the League of Cambrai",
+  "warId": "war-of-the-league-of-cambrai",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Francis I broke the Swiss pikemen and won Milan; the Swiss never again fought an expansionist war, the traditional start of Swiss neutrality.",
+  "belligerents": {
+    "a": {
+      "name": "France and Venice",
+      "parties": [
+        "Kingdom of France",
+        "Republic of Venice"
+      ]
+    },
+    "b": {
+      "name": "Old Swiss Confederacy",
+      "parties": [
+        "Swiss Confederacy",
+        "Duchy of Milan"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Francis I"
+      },
+      {
+        "name": "Gian Giacomo Trivulzio"
+      },
+      {
+        "name": "Bartolomeo d'Alviano"
+      }
+    ],
+    "b": [
+      {
+        "name": "Swiss captains"
+      },
+      {
+        "name": "Cardinal Matthäus Schiner"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; the French army was larger, with strong artillery."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "low",
+      "note": "Very heavy; several thousand Swiss and thousands of French and landsknechts are thought to have died."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "The new king Francis I invaded Italy to recover the Duchy of Milan, held by Massimiliano Sforza with Swiss protection.",
+  "summary": "The Swiss attacked Francis I's camp at Marignano and fought into the night. Next day French artillery and cavalry, and the arrival of the Venetians, forced them to withdraw after one of the bloodiest battles of the Italian Wars.",
+  "backstory": "The Swiss had driven the French out of Milan in 1512 and ruled it through Massimiliano Sforza. Francis I, crowned in January 1515, crossed the Alps by an unexpected route. Some Swiss cantons accepted French money and went home, but the rest, urged on by Cardinal Schiner, attacked the French camp at Marignano.",
+  "phases": [
+    {
+      "title": "Swiss attack",
+      "time": "13 September, afternoon",
+      "description": "The Swiss columns attacked the French camp and drove back the landsknechts. Fighting went on by moonlight until near midnight."
+    },
+    {
+      "title": "Night",
+      "description": "The armies lay close together; Francis is said to have spent the night on a gun carriage."
+    },
+    {
+      "title": "Venetians arrive",
+      "time": "14 September",
+      "description": "The fight resumed at dawn. French artillery and cavalry charges wore down the Swiss, and the arrival of Venetian troops under d'Alviano decided the battle. The Swiss withdrew in good order."
+    }
+  ],
+  "territorialChanges": "The Duchy of Milan passed to France.",
+  "significance": "France regained Milan. The 'Perpetual Peace' of Fribourg (1516) bound the Swiss to France as suppliers of mercenaries, and the Confederation stopped pursuing conquests of its own. Francis I's prestige soared; the old marshal Trivulzio called it a 'battle of giants'.",
+  "related": [
+    "pavia-1525"
+  ],
+  "sources": [
+    {
+      "title": "Renaissance Warrior and Patron: The Reign of Francis I",
+      "author": "R. J. Knecht",
+      "year": 1994,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Marignano",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Marignano",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Marignano",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Marignano"
+}

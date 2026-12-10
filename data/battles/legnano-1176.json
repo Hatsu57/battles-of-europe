@@ -1,0 +1,109 @@
+{
+  "id": "legnano-1176",
+  "name": "Battle of Legnano",
+  "date": {
+    "start": "1176-05-29",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.6,
+    "lng": 8.92,
+    "place": "Between Legnano and Borsano, near Milan",
+    "modernCountry": "Italy",
+    "confidence": "medium"
+  },
+  "war": "Wars of the Lombard League",
+  "warId": "lombard-league-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Lombard cities defeated Frederick Barbarossa and forced the Holy Roman Empire to accept their self-government.",
+  "belligerents": {
+    "a": {
+      "name": "Lombard League",
+      "parties": [
+        "Milan",
+        "Lombard League"
+      ]
+    },
+    "b": {
+      "name": "Holy Roman Empire",
+      "parties": [
+        "Holy Roman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Commanders of the Lombard League"
+      }
+    ],
+    "b": [
+      {
+        "name": "Frederick I Barbarossa"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Lombard League victory"
+  },
+  "cause": "Frederick Barbarossa was trying to impose imperial authority over the rich, self-governing cities of northern Italy.",
+  "summary": "The Lombard League's infantry held firm around the Milanese war-wagon against Frederick Barbarossa's knights until their cavalry returned to break the imperial army. The emperor himself was unhorsed and briefly thought dead.",
+  "backstory": "Barbarossa had destroyed Milan in 1162 and taxed the Lombard towns heavily. In 1167 the cities formed the Lombard League, backed by Pope Alexander III, and rebuilt Milan. In 1176 the emperor moved toward Pavia to join reinforcements from Germany.",
+  "phases": [
+    {
+      "title": "Cavalry clash",
+      "time": "29 May",
+      "description": "The imperial cavalry routed the League's advance guard and horsemen and drove on to the League's infantry around the carroccio, the war-wagon carrying Milan's banners."
+    },
+    {
+      "title": "The carroccio holds",
+      "description": "The Milanese infantry held their ground around the carroccio while the League cavalry regrouped."
+    },
+    {
+      "title": "Imperial rout",
+      "description": "The returning League cavalry struck the imperial flank. Barbarossa was unhorsed and for a time believed dead; his army broke and fled toward Pavia."
+    }
+  ],
+  "significance": "Barbarossa made peace with the pope at Venice in 1177 and, at the Peace of Constance in 1183, recognised the cities' right to govern themselves. It was an early demonstration that townsmen on foot could beat feudal cavalry, and became a symbol of Italian independence in the 19th century.",
+  "sources": [
+    {
+      "title": "Frederick Barbarossa: The Prince and the Myth",
+      "author": "John B. Freed",
+      "year": 2016,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Legnano",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Legnano",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Legnano",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Legnano"
+}

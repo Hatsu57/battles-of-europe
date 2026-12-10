@@ -1,0 +1,142 @@
+{
+  "id": "gravelotte-1870",
+  "name": "Battle of Gravelotte",
+  "altNames": [
+    "Battle of Gravelotte–St Privat"
+  ],
+  "date": {
+    "start": "1870-08-18",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.11,
+    "lng": 6.03,
+    "place": "Gravelotte and Saint-Privat, west of Metz",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Franco-Prussian War",
+  "warId": "franco-prussian-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest battle of the Franco-Prussian War; it drove Marshal Bazaine's Army of the Rhine into Metz, where it was besieged and surrendered.",
+  "belligerents": {
+    "a": {
+      "name": "German states",
+      "parties": [
+        "North German Confederation",
+        "Bavaria",
+        "Württemberg",
+        "Baden"
+      ]
+    },
+    "b": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Helmuth von Moltke"
+      },
+      {
+        "name": "Wilhelm I"
+      },
+      {
+        "name": "Prince Friedrich Karl"
+      },
+      {
+        "name": "Karl Friedrich von Steinmetz"
+      }
+    ],
+    "b": [
+      {
+        "name": "François Achille Bazaine"
+      },
+      {
+        "name": "François Certain de Canrobert"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 188,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 113,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 20,000 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 12,000 killed and wounded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "German victory"
+  },
+  "cause": "Bazaine's French army, falling back to Metz, was cut off from Paris by the German armies after the battle of Mars-la-Tour.",
+  "summary": "The German armies attacked Bazaine's French army on the ridges west of Metz. French rifle fire inflicted terrible losses, especially on the Prussian Guard at St Privat, but Saxon troops turned the French flank and Bazaine withdrew into Metz.",
+  "backstory": "France declared war on Prussia in July 1870. The German armies quickly won border battles and pushed Bazaine's army back toward the fortress of Metz. At Mars-la-Tour on 16 August German troops blocked its route west. On 18 August the Germans attacked the French, who held a strong ridge west of Metz.",
+  "phases": [
+    {
+      "title": "Mance ravine",
+      "time": "18 August",
+      "description": "Steinmetz's attacks across the Mance ravine at Gravelotte were shot to pieces by French rifles (the chassepot) and mitrailleuses."
+    },
+    {
+      "title": "The Guard at St Privat",
+      "time": "About 5 pm",
+      "description": "The Prussian Guard attacked uphill at St Privat and lost about 8,000 men in a short time."
+    },
+    {
+      "title": "Encirclement of the flank",
+      "time": "Evening",
+      "description": "Saxon troops turned the French right flank at Roncourt and St Privat fell. Bazaine, who had kept his reserves idle, withdrew into Metz."
+    }
+  ],
+  "significance": "The Army of the Rhine was trapped in Metz. Napoleon III and MacMahon's attempt to relieve it ended in disaster at Sedan two weeks later. Bazaine surrendered Metz and about 140,000–180,000 men on 27 October.",
+  "related": [
+    "sedan-1870",
+    "paris-1870"
+  ],
+  "sources": [
+    {
+      "title": "The Franco-Prussian War: The German Invasion of France, 1870–1871",
+      "author": "Michael Howard",
+      "year": 1961,
+      "type": "secondary"
+    },
+    {
+      "title": "The Franco-Prussian War: The German Conquest of France in 1870–1871",
+      "author": "Geoffrey Wawro",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Gravelotte",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Gravelotte",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gravelotte",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Gravelotte"
+}

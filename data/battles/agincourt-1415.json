@@ -1,0 +1,153 @@
+{
+  "id": "agincourt-1415",
+  "name": "Battle of Agincourt",
+  "altNames": [
+    "Battle of Azincourt"
+  ],
+  "date": {
+    "start": "1415-10-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.46,
+    "lng": 2.14,
+    "place": "Azincourt, Pas-de-Calais",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Hundred Years' War",
+  "warId": "hundred-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Henry V's victory destroyed much of the French nobility and opened the way to the English conquest of Normandy and the Treaty of Troyes.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Henry V"
+      },
+      {
+        "name": "Edward, Duke of York",
+        "fate": "killed"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles d'Albret",
+        "fate": "killed"
+      },
+      {
+        "name": "Jean Le Maingre, Boucicaut",
+        "fate": "captured"
+      },
+      {
+        "name": "Charles of Orléans",
+        "fate": "captured"
+      },
+      {
+        "name": "John of Alençon",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 6000,
+      "high": 9000,
+      "kind": "troops",
+      "note": "Most modern estimates; Anne Curry argues for about 8,700 from the pay records.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 12000,
+      "high": 30000,
+      "kind": "troops",
+      "note": "Modern estimates range from Anne Curry's 12,000 to 30,000 or more.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "Contemporary English sources claim very few; probably a few hundred at most, including the Duke of York and the Earl of Suffolk."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Several thousand killed, including three dukes and many great lords; many prisoners were killed on Henry's orders during the battle."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive English victory"
+  },
+  "cause": "Henry V renewed the English claim to the French throne, took Harfleur, and was intercepted by a French army while marching to Calais.",
+  "summary": "Henry V's tired, outnumbered army held a narrow, muddy field between two woods. The French cavalry failed against the archers' stakes, and the dismounted men-at-arms who followed were packed together and cut down in the mud.",
+  "backstory": "France was weakened by the madness of Charles VI and civil war between the Armagnac and Burgundian factions. Henry V invaded in August 1415 and took Harfleur after a costly siege; dysentery reduced his army. He marched for Calais, but the French blocked the Somme crossings and caught him near Agincourt.",
+  "phases": [
+    {
+      "title": "Between the woods",
+      "time": "25 October, morning",
+      "description": "The English formed up across a narrow field of newly ploughed, rain-soaked ground between two woods, archers on the flanks behind sharpened stakes."
+    },
+    {
+      "title": "Henry advances",
+      "description": "After hours of waiting Henry moved his line forward into bowshot. The French cavalry charge on the wings failed against the stakes and arrows."
+    },
+    {
+      "title": "Crush in the mud",
+      "description": "The dismounted French men-at-arms advanced through the mud under arrow fire, crowding together so tightly that many could not use their weapons. The English men-at-arms and archers cut them down."
+    },
+    {
+      "title": "The killing of prisoners",
+      "description": "Fearing a renewed attack and a raid on his baggage, Henry ordered many prisoners to be killed."
+    }
+  ],
+  "significance": "Many French lords and officials died or were captured, deepening France's divisions. Henry conquered Normandy from 1417, and by the Treaty of Troyes (1420) was recognised as heir to the French throne. The battle became central to English national legend, not least through Shakespeare's Henry V.",
+  "related": [
+    "crecy-1346",
+    "poitiers-1356",
+    "orleans-1428"
+  ],
+  "sources": [
+    {
+      "title": "Gesta Henrici Quinti",
+      "type": "primary"
+    },
+    {
+      "title": "Agincourt: A New History",
+      "author": "Anne Curry",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Agincourt: The King, the Campaign, the Battle",
+      "author": "Juliet Barker",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Agincourt",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed",
+    "note": "Army sizes are among the most debated in medieval history."
+  },
+  "wikipedia": "Battle of Agincourt"
+}

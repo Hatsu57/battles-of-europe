@@ -1,0 +1,139 @@
+{
+  "id": "pavia-1525",
+  "name": "Battle of Pavia",
+  "date": {
+    "start": "1525-02-24",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.21,
+    "lng": 9.15,
+    "place": "Park of Mirabello, Pavia",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "Italian War of 1521–1526",
+  "warId": "italian-war-1521-1526",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Habsburg army captured King Francis I and confirmed Spanish-Habsburg dominance in Italy; firearms decided the day.",
+  "belligerents": {
+    "a": {
+      "name": "Habsburg Empire",
+      "parties": [
+        "Spain",
+        "Holy Roman Empire",
+        "Landsknechts"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of France",
+      "parties": [
+        "France",
+        "Swiss and landsknecht mercenaries"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Charles de Lannoy"
+      },
+      {
+        "name": "Fernando d'Ávalos, Marquis of Pescara"
+      },
+      {
+        "name": "Charles of Bourbon"
+      },
+      {
+        "name": "Georg von Frundsberg"
+      }
+    ],
+    "b": [
+      {
+        "name": "Francis I",
+        "fate": "captured"
+      },
+      {
+        "name": "Guillaume Gouffier de Bonnivet",
+        "fate": "killed"
+      },
+      {
+        "name": "Jacques de La Palice",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates generally put the two armies at roughly similar size."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Very heavy among the French nobility and the mercenaries; several thousand."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Habsburg victory"
+  },
+  "cause": "Francis I invaded Italy again to retake Milan and besieged Pavia, held by an imperial garrison.",
+  "summary": "The imperial army broke into the walled park where the French were camped. Francis I's cavalry charge was shot to pieces by massed Spanish arquebusiers, his army collapsed, and the king himself was captured.",
+  "backstory": "Charles V's armies had driven the French from Milan in 1521–1522. Francis led a new army over the Alps in late 1524 and besieged Pavia. An imperial relief army arrived and camped opposite the French, who were entrenched in the walled hunting park of Mirabello.",
+  "phases": [
+    {
+      "title": "Through the wall",
+      "time": "24 February, before dawn",
+      "description": "Imperial sappers broke through the park wall, and the army marched into the park in the dark."
+    },
+    {
+      "title": "The king's charge",
+      "time": "Morning",
+      "description": "Francis charged with his heavy cavalry, masking his own artillery. The charge broke up among woods, and Spanish arquebusiers shot down the gendarmes."
+    },
+    {
+      "title": "Collapse",
+      "description": "The Swiss and the French landsknechts were overwhelmed, and the garrison sallied from Pavia. Francis was unhorsed and captured."
+    }
+  ],
+  "significance": "Francis was taken to Madrid and forced to renounce his Italian claims, though he repudiated the treaty on release. Habsburg power in Italy was established for two centuries. Pavia showed the dominance of firearms over heavy cavalry.",
+  "related": [
+    "marignano-1515"
+  ],
+  "sources": [
+    {
+      "title": "Pavia 1525: The Climax of the Italian Wars",
+      "author": "Angus Konstam",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "Renaissance Warrior and Patron: The Reign of Francis I",
+      "author": "R. J. Knecht",
+      "year": 1994,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Pavia",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Pavia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pavia",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Pavia"
+}

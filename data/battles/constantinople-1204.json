@@ -1,0 +1,131 @@
+{
+  "id": "constantinople-1204",
+  "name": "Sack of Constantinople (1204)",
+  "altNames": [
+    "Siege of Constantinople (1204)"
+  ],
+  "date": {
+    "start": "1204-04-09",
+    "end": "1204-04-13",
+    "precision": "day",
+    "note": "First assault 9 April; the walls were breached on 12 April and the city sacked from 13 April."
+  },
+  "location": {
+    "lat": 41.02,
+    "lng": 28.96,
+    "place": "Constantinople",
+    "modernCountry": "Turkey",
+    "confidence": "high"
+  },
+  "war": "Fourth Crusade",
+  "warId": "fourth-crusade",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The crusaders' capture and sack of Christian Constantinople broke up the Byzantine Empire and deepened the split between the Catholic and Orthodox Churches.",
+  "belligerents": {
+    "a": {
+      "name": "Crusaders and Venice",
+      "parties": [
+        "Fourth Crusade",
+        "Republic of Venice"
+      ]
+    },
+    "b": {
+      "name": "Byzantine Empire",
+      "parties": [
+        "Byzantine Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Boniface of Montferrat"
+      },
+      {
+        "name": "Enrico Dandolo"
+      },
+      {
+        "name": "Baldwin of Flanders"
+      }
+    ],
+    "b": [
+      {
+        "name": "Alexios V Doukas"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; no reliable figure."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Large numbers of civilians were killed; no reliable count."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive crusader victory"
+  },
+  "cause": "The crusade, deep in debt to Venice, had installed Alexios IV in Constantinople for promised payment; after he was murdered the crusaders attacked the city.",
+  "summary": "Crusaders and Venetians stormed Constantinople from the sea and plundered it for three days. One of the richest cities in the world was looted by a Christian army, and its treasures were carried to Venice and the West.",
+  "backstory": "The Fourth Crusade could not pay Venice for its fleet. It first took the Christian city of Zara for Venice, then agreed to restore the deposed Byzantine prince Alexios Angelos in return for money and troops. They captured Constantinople in 1203 and made him co-emperor, but he could not pay. In January 1204 he was overthrown and strangled by Alexios V Doukas, and the crusaders resolved to take the city for themselves.",
+  "phases": [
+    {
+      "title": "First assault fails",
+      "time": "9 April 1204",
+      "description": "Attacks from the ships on the sea walls of the Golden Horn were driven off."
+    },
+    {
+      "title": "Breach",
+      "time": "12 April",
+      "description": "Ships lashed together carried flying bridges to the towers; crusaders got onto the walls and broke through a gate. Alexios V fled."
+    },
+    {
+      "title": "The sack",
+      "time": "13–15 April",
+      "description": "For three days the city was plundered; churches were stripped and many relics and works of art carried off to the West, among them the bronze horses of St Mark's in Venice."
+    }
+  ],
+  "territorialChanges": "Partition of Byzantium: the Latin Empire of Constantinople, Venetian islands and ports, the Kingdom of Thessalonica, and Greek states in Nicaea, Epirus and Trebizond.",
+  "significance": "The Byzantine Empire broke into a Latin Empire, Venetian possessions and Greek successor states at Nicaea, Epirus and Trebizond. Constantinople was retaken in 1261 but the empire never recovered its strength. The sack embittered relations between Latin and Orthodox Christians for centuries.",
+  "related": [
+    "constantinople-1453"
+  ],
+  "sources": [
+    {
+      "title": "The Conquest of Constantinople",
+      "author": "Geoffrey of Villehardouin",
+      "type": "primary"
+    },
+    {
+      "title": "History (O City of Byzantium)",
+      "author": "Niketas Choniates",
+      "type": "primary"
+    },
+    {
+      "title": "The Fourth Crusade and the Sack of Constantinople",
+      "author": "Jonathan Phillips",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Sack of Constantinople",
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Sack of Constantinople"
+}

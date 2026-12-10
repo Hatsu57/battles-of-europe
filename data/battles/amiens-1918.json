@@ -1,0 +1,138 @@
+{
+  "id": "amiens-1918",
+  "name": "Battle of Amiens (1918)",
+  "date": {
+    "start": "1918-08-08",
+    "end": "1918-08-12",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.85,
+    "lng": 2.6,
+    "place": "East of Amiens, Picardy",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Opened the Allies' Hundred Days Offensive; Ludendorff called 8 August 'the black day of the German Army'.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "British Empire",
+        "Australia",
+        "Canada",
+        "France",
+        "United States"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Henry Rawlinson"
+      },
+      {
+        "name": "John Monash"
+      },
+      {
+        "name": "Arthur Currie"
+      },
+      {
+        "name": "Marie-Eugène Debeney"
+      },
+      {
+        "name": "Ferdinand Foch"
+      }
+    ],
+    "b": [
+      {
+        "name": "Georg von der Marwitz"
+      },
+      {
+        "name": "Oskar von Hutier"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Over 500 tanks and large Australian, Canadian, British and French forces."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "The German Second Army and part of the Eighteenth."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 22,000 on the first days; figures vary."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Heavy, with unusually large numbers of German soldiers surrendering; figures vary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Allied victory"
+  },
+  "cause": "Foch ordered counter-offensives to push the Germans back from Amiens after their spring offensives had failed.",
+  "summary": "A surprise attack by Australian, Canadian, British and French troops with over 500 tanks broke through the German line east of Amiens in fog. Thousands of Germans surrendered, and Ludendorff called it the black day of the German Army.",
+  "backstory": "After stopping the German spring offensives, the Allies prepared a surprise attack east of Amiens. Canadian troops were secretly moved south. The attack combined tanks, aircraft, infantry and carefully planned artillery fire without a preliminary bombardment.",
+  "phases": [
+    {
+      "title": "Surprise attack",
+      "time": "8 August, 4:20 am",
+      "description": "In fog, Australian and Canadian troops with tanks broke through the German line and advanced about 11 km on the first day."
+    },
+    {
+      "title": "German collapse",
+      "time": "8 August",
+      "description": "Whole German units surrendered; Ludendorff was shaken by reports of troops greeting reserves as 'strike-breakers'."
+    },
+    {
+      "title": "Slowing down",
+      "time": "9–12 August",
+      "description": "Resistance stiffened and many tanks were knocked out; Haig halted the attack and shifted it elsewhere."
+    }
+  ],
+  "significance": "The Allies began the Hundred Days Offensive, a series of attacks that drove the Germans back to and through the Hindenburg Line. Ludendorff told the Kaiser the war must be ended. Germany sought an armistice within three months.",
+  "related": [
+    "operation-michael-1918",
+    "meuse-argonne-1918"
+  ],
+  "sources": [
+    {
+      "title": "Hundred Days: The End of the Great War",
+      "author": "Nick Lloyd",
+      "year": 2013,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Amiens",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Amiens (1918)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Amiens_(1918)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Amiens (1918)"
+}

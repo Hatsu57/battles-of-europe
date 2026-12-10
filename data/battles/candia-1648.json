@@ -1,0 +1,127 @@
+{
+  "id": "candia-1648",
+  "name": "Siege of Candia",
+  "date": {
+    "start": "1648-05-01",
+    "end": "1669-09-27",
+    "precision": "month",
+    "note": "The siege began in May 1648; the city surrendered in September 1669."
+  },
+  "location": {
+    "lat": 35.34,
+    "lng": 25.13,
+    "place": "Candia (Heraklion), Crete",
+    "modernCountry": "Greece",
+    "confidence": "high"
+  },
+  "war": "Cretan War (1645–1669)",
+  "warId": "cretan-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "One of the longest sieges in history; its fall completed the Ottoman conquest of Crete from Venice.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    },
+    "b": {
+      "name": "Republic of Venice",
+      "parties": [
+        "Venice",
+        "Knights of Malta",
+        "French and other volunteers"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Köprülü Fazıl Ahmed Pasha"
+      },
+      {
+        "name": "Deli Hüseyin Pasha"
+      }
+    ],
+    "b": [
+      {
+        "name": "Francesco Morosini"
+      },
+      {
+        "name": "Duke of Beaufort",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied greatly over 21 years."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Varied greatly over 21 years."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Contemporary estimates run to more than 100,000 dead on both sides; the figures are not reliable."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Ottoman victory; Venice surrendered Crete by treaty"
+  },
+  "cause": "The Ottomans invaded Venetian Crete in 1645, quickly took most of the island, and laid siege to its capital, Candia.",
+  "summary": "The Ottomans besieged Candia, capital of Venetian Crete, for over twenty years. Volunteers from across Christian Europe came to defend it, but after the final Ottoman offensive under Köprülü Fazıl Ahmed Pasha, Francesco Morosini surrendered the city on terms.",
+  "backstory": "Venice had ruled Crete since 1211. In 1645, after Maltese corsairs seized an Ottoman ship and put in at Crete, the Ottomans invaded and soon took Chania and Rethymno. Candia, with modern fortifications, held out. For years Venice fought mainly at sea, blockading the Dardanelles, while the siege continued at a low level.",
+  "phases": [
+    {
+      "title": "Long blockade",
+      "time": "1648–1666",
+      "description": "The Ottomans besieged Candia intermittently, distracted by naval defeats and political crises in Constantinople."
+    },
+    {
+      "title": "Köprülü's offensive",
+      "time": "1667–1669",
+      "description": "Grand Vizier Köprülü Fazıl Ahmed Pasha arrived and pressed the siege with mines and assaults."
+    },
+    {
+      "title": "French expedition fails",
+      "time": "June 1669",
+      "description": "A French relief force landed but its sortie failed and the Duke of Beaufort was killed; the French left."
+    },
+    {
+      "title": "Surrender",
+      "time": "September 1669",
+      "description": "Morosini negotiated an honourable surrender and the remaining defenders and inhabitants left with their goods."
+    }
+  ],
+  "territorialChanges": "Crete, except three fortified islets, ceded to the Ottoman Empire.",
+  "significance": "Crete became Ottoman, the last major Ottoman territorial gain in the Mediterranean, and remained so until 1898. Venice kept only a few island fortresses. Morosini later took his revenge by conquering the Peloponnese in the 1680s.",
+  "sources": [
+    {
+      "title": "Venice, Austria, and the Turks in the Seventeenth Century",
+      "author": "Kenneth M. Setton",
+      "year": 1991,
+      "type": "secondary"
+    },
+    {
+      "title": "Cretan War",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Candia",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Candia",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Siege of Candia"
+}

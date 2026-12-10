@@ -1,0 +1,132 @@
+{
+  "id": "smolensk-1941",
+  "name": "Battle of Smolensk (1941)",
+  "date": {
+    "start": "1941-07-10",
+    "end": "1941-09-10",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 54.78,
+    "lng": 32.05,
+    "place": "Smolensk and the Yelnya salient",
+    "modernCountry": "Russia",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "German armies encircled huge Soviet forces around Smolensk, but two months of fighting slowed the drive on Moscow and wore down the panzer groups.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    },
+    "b": {
+      "name": "Soviet Union",
+      "parties": [
+        "Soviet Union"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Fedor von Bock"
+      },
+      {
+        "name": "Heinz Guderian"
+      },
+      {
+        "name": "Hermann Hoth"
+      }
+    ],
+    "b": [
+      {
+        "name": "Semyon Timoshenko"
+      },
+      {
+        "name": "Georgy Zhukov"
+      },
+      {
+        "name": "Andrey Yeryomenko"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Army Group Centre with two panzer groups."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Several Soviet fronts committed in succession."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 100,000 or more casualties."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Very heavy: estimates of about 750,000 casualties, including some 300,000 captured."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "German victory; the advance on Moscow delayed"
+  },
+  "cause": "Army Group Centre's panzers drove on Smolensk, the gateway to Moscow, after destroying the Soviet armies in the Białystok–Minsk pocket.",
+  "summary": "German panzer groups encircled several Soviet armies around Smolensk. Repeated Soviet counter-attacks, including the recapture of Yelnya, kept the Germans fighting for two months before they could resume the advance on Moscow.",
+  "backstory": "Germany invaded the Soviet Union on 22 June 1941. Army Group Centre destroyed a large Soviet force around Minsk and pressed on to the Dnieper. The Soviet high command threw new armies against it to hold Smolensk.",
+  "phases": [
+    {
+      "title": "Encirclement",
+      "time": "10–27 July",
+      "description": "Panzer pincers closed around Soviet armies near Smolensk."
+    },
+    {
+      "title": "Soviet counter-attacks",
+      "time": "July–August",
+      "description": "Repeated Soviet attacks tried to relieve the pocket and held the Germans on the Desna."
+    },
+    {
+      "title": "Yelnya",
+      "time": "30 August–8 September",
+      "description": "Zhukov's counter-offensive retook the Yelnya salient, one of the first German retreats of the war."
+    }
+  ],
+  "significance": "The Soviets lost enormous numbers of men, but German losses and fatigue were rising. Hitler turned Guderian's panzers south to Kiev before Moscow; when the drive on Moscow resumed in October it ran into autumn mud and winter.",
+  "related": [
+    "kiev-1941",
+    "moscow-1941"
+  ],
+  "sources": [
+    {
+      "title": "Operation Barbarossa and Germany's Defeat in the East",
+      "author": "David Stahel",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Barbarossa Derailed: The Battle for Smolensk",
+      "author": "David M. Glantz",
+      "year": 2010,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Smolensk (1941)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Smolensk (1941)"
+}

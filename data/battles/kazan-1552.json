@@ -1,0 +1,123 @@
+{
+  "id": "kazan-1552",
+  "name": "Siege of Kazan (1552)",
+  "date": {
+    "start": "1552-08-30",
+    "end": "1552-10-02",
+    "precision": "approx",
+    "note": "Old Style dates; the final assault was on 2 October 1552 (Julian)."
+  },
+  "location": {
+    "lat": 55.796,
+    "lng": 49.106,
+    "place": "Kazan",
+    "modernCountry": "Russia",
+    "confidence": "high"
+  },
+  "war": "Russo-Kazan Wars",
+  "warId": "russo-kazan-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Ivan IV's conquest of Kazan destroyed the Kazan Khanate and opened the Volga and the east to Russian expansion.",
+  "belligerents": {
+    "a": {
+      "name": "Tsardom of Russia",
+      "parties": [
+        "Tsardom of Russia"
+      ]
+    },
+    "b": {
+      "name": "Khanate of Kazan",
+      "parties": [
+        "Khanate of Kazan"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Ivan IV"
+      },
+      {
+        "name": "Alexander Gorbaty-Shuisky"
+      },
+      {
+        "name": "Mikhail Vorotynsky"
+      }
+    ],
+    "b": [
+      {
+        "name": "Yadegar Mokhammad",
+        "fate": "captured"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Very large; modern estimates usually about 150,000, uncertain."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Most of the male defenders were killed in the storming."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Russian victory"
+  },
+  "cause": "Ivan IV set out to end the Kazan Khanate's raids and control the Volga trade route.",
+  "summary": "Ivan IV besieged Kazan with a huge army, siege towers and mines. After cutting the city's water supply, the Russians blew breaches in the walls and took the city by storm.",
+  "backstory": "Kazan, a successor state of the Golden Horde, had long raided Russian lands and taken captives for the slave trade. Earlier Russian campaigns failed. In 1551 Ivan built the fortress of Sviyazhsk nearby, and in 1552 led a very large army with siege artillery and engineers against the city.",
+  "phases": [
+    {
+      "title": "Investment",
+      "time": "Late August",
+      "description": "The Russians encircled Kazan and built a line of gabions and siege towers, while Tatar forces outside harassed them."
+    },
+    {
+      "title": "Mining the springs",
+      "time": "September",
+      "description": "Engineers blew up the tunnel to the city's water supply and dug mines under the walls."
+    },
+    {
+      "title": "Storm",
+      "time": "2 October",
+      "description": "Great mines breached the walls and the Russians stormed the city in fierce street fighting. The khan was captured."
+    }
+  ],
+  "territorialChanges": "The Khanate of Kazan was annexed to Russia.",
+  "significance": "The Khanate of Kazan was annexed, followed by Astrakhan in 1556, giving Russia the whole Volga. It was Russia's first conquest of a non-Russian state and opened the way to the Urals and Siberia. St Basil's Cathedral in Moscow was built to celebrate it.",
+  "related": [
+    "molodi-1572"
+  ],
+  "sources": [
+    {
+      "title": "Ivan the Terrible",
+      "author": "Isabel de Madariaga",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Kazan",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Kazan",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Kazan",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Kazan"
+}

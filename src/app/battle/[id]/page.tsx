@@ -185,7 +185,7 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
 
         {/* ── Related ── */}
         {rich && related.length > 0 && (
-          <Section title={related.every((r) => r.warId === b.warId) ? `More from the ${b.war}` : "Related battles"}>
+          <Section title={related.every((r) => r.warId === b.warId) ? `More from ${/^World War/.test(b.war) ? "" : "the "}${b.war}` : "Related battles"}>
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => (
                 <li key={r.id}>
@@ -227,7 +227,7 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
           <Link href={`/?focus=${b.id}`} className="transition hover:text-gold">
             ← Back to the atlas
           </Link>
-          <span>Figures are estimates from the cited sources; none are invented.</span>
+          <span>Figures follow the cited sources. Where they disagree, ranges are shown and marked.</span>
         </footer>
       </main>
     </div>
@@ -313,6 +313,10 @@ function Badge({ f }: { f: Figure }) {
 const KIND_SUFFIX: Record<string, string> = { killed: " killed", "killed-wounded": " killed & wounded", ships: " ships" };
 
 function FigureInline({ f }: { f: Figure }) {
+  // No number but a sourced description ("several thousand…"): show the words, not "Unknown".
+  if (f.low == null && f.high == null && f.note) {
+    return <span className="block text-[0.95rem] leading-snug text-parchment">{f.note}</span>;
+  }
   return (
     <>
       <span className="font-display text-xl text-ivory tabular-nums">{formatFigure(f)}</span>

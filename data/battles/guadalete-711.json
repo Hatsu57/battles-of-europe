@@ -1,0 +1,115 @@
+{
+  "id": "guadalete-711",
+  "name": "Battle of Guadalete",
+  "date": {
+    "start": "0711-07-19",
+    "precision": "approx",
+    "note": "Traditional date; some sources give 23 July or late July 711."
+  },
+  "location": {
+    "lat": 36.6,
+    "lng": -5.9,
+    "place": "Near the Guadalete river (or the Laguna de la Janda), Andalusia",
+    "modernCountry": "Spain",
+    "confidence": "low",
+    "note": "The exact site is disputed."
+  },
+  "war": "Umayyad conquest of Hispania",
+  "warId": "umayyad-conquest-hispania",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed the Visigothic kingdom and opened the Iberian Peninsula to Muslim rule for nearly 800 years.",
+  "belligerents": {
+    "a": {
+      "name": "Umayyad Caliphate",
+      "parties": [
+        "Umayyad Caliphate",
+        "Berbers"
+      ]
+    },
+    "b": {
+      "name": "Visigothic Kingdom",
+      "parties": [
+        "Visigothic Kingdom"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Tariq ibn Ziyad"
+      }
+    ],
+    "b": [
+      {
+        "name": "Roderic",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 7000,
+      "high": 12000,
+      "kind": "troops",
+      "note": "Arab sources: about 7,000 men, reinforced by 5,000.",
+      "confidence": "low"
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Larger, by all accounts, but no reliable figure."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Umayyad victory"
+  },
+  "cause": "A largely Berber army under Tariq crossed from North Africa into a Visigothic kingdom divided by civil war after King Roderic took the throne.",
+  "summary": "Tariq ibn Ziyad's small Berber-Arab army met King Roderic's Visigothic host in the south of Spain. Weakened by desertions, the Visigoths were routed and Roderic was killed. Toledo fell within months.",
+  "backstory": "The Visigothic kingdom of Toledo was rich but split by succession disputes; King Roderic had seized power in 710 against the family of his predecessor. Across the straits, the Umayyad governor Musa ibn Nusayr had just finished conquering North Africa. In 711 his Berber freedman Tariq ibn Ziyad landed at Gibraltar, which still bears his name (Jabal Tariq). Roderic, campaigning in the north against the Basques, hurried south.",
+  "phases": [
+    {
+      "title": "Landing",
+      "time": "Spring 711",
+      "description": "Tariq's army crossed the Strait of Gibraltar and established itself in the south."
+    },
+    {
+      "title": "Desertion",
+      "time": "July 711",
+      "description": "In the battle, part of Roderic's army, perhaps led by supporters of the previous king, withdrew or changed sides."
+    },
+    {
+      "title": "Rout",
+      "description": "The Visigothic army was destroyed and Roderic disappeared, presumed killed."
+    }
+  ],
+  "significance": "The Visigothic state collapsed. Within about seven years almost the whole peninsula was under Umayyad rule as al-Andalus, which became one of the great centres of Islamic civilisation. Christian rule survived only in the northern mountains, where the long Reconquista began.",
+  "sources": [
+    {
+      "title": "Chronicle of 754 (Mozarabic Chronicle)",
+      "type": "primary"
+    },
+    {
+      "title": "The Arab Conquest of Spain, 710–797",
+      "author": "Roger Collins",
+      "year": 1989,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Guadalete",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Guadalete",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Guadalete"
+}

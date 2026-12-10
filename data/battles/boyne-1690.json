@@ -1,0 +1,124 @@
+{
+  "id": "boyne-1690",
+  "name": "Battle of the Boyne",
+  "date": {
+    "start": "1690-07-11",
+    "precision": "day",
+    "note": "1 July 1690 in the Julian calendar then used in Britain and Ireland; commemorated on 12 July."
+  },
+  "location": {
+    "lat": 53.72,
+    "lng": -6.42,
+    "place": "River Boyne, near Drogheda",
+    "modernCountry": "Ireland",
+    "confidence": "high"
+  },
+  "war": "Williamite War in Ireland",
+  "warId": "williamite-war-ireland",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "William III's victory over James II secured the Glorious Revolution and Protestant rule in Ireland.",
+  "belligerents": {
+    "a": {
+      "name": "Williamites",
+      "parties": [
+        "England",
+        "Dutch Republic",
+        "Denmark",
+        "Huguenot regiments"
+      ]
+    },
+    "b": {
+      "name": "Jacobites",
+      "parties": [
+        "Irish Jacobites",
+        "France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "William III"
+      },
+      {
+        "name": "Duke of Schomberg",
+        "fate": "killed"
+      }
+    ],
+    "b": [
+      {
+        "name": "James II"
+      },
+      {
+        "name": "Richard Talbot, Earl of Tyrconnell"
+      },
+      {
+        "name": "Comte de Lauzun"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 36,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 23,500."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "low",
+      "note": "Relatively light: perhaps 500–750 Williamite and 1,000–1,500 Jacobite dead."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Williamite victory"
+  },
+  "cause": "James II, deposed in England in 1688, landed in Ireland with French support to regain his thrones; William III came to Ireland to defeat him.",
+  "summary": "William III forced a crossing of the River Boyne against James II's Irish and French army. While a flanking force drew off part of James's army, the main Williamite army forded the river at Oldbridge, and the Jacobites withdrew.",
+  "backstory": "The Glorious Revolution put the Protestant William of Orange and Mary on the English throne in 1689. The Catholic James II fled to France, then landed in Ireland, where most of the country supported him. Louis XIV, at war with William, sent troops. William landed at Carrickfergus in June 1690 and marched south toward Dublin.",
+  "phases": [
+    {
+      "title": "Feint upriver",
+      "time": "1 July (OS), morning",
+      "description": "William sent part of his army to cross the Boyne upriver at Rosnaree; James moved much of his army, including the French, to meet it."
+    },
+    {
+      "title": "Crossing at Oldbridge",
+      "description": "The main Williamite force, led by the Dutch Blue Guards, forded the river at Oldbridge against fierce Jacobite cavalry counter-attacks. Schomberg was killed."
+    },
+    {
+      "title": "Withdrawal",
+      "time": "Afternoon",
+      "description": "Outflanked and outnumbered, the Jacobite army withdrew in fairly good order. James fled to Dublin and then to France."
+    }
+  ],
+  "significance": "James left Ireland for good. The war ended with the Treaty of Limerick in 1691, followed by the Penal Laws, which excluded Catholics from power in Ireland for over a century. The battle remains a powerful symbol in Northern Ireland, commemorated by the Orange Order every 12 July.",
+  "sources": [
+    {
+      "title": "The Williamite Wars in Ireland, 1688–1691",
+      "author": "John Childs",
+      "year": 2007,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Boyne",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Boyne",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Boyne",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of the Boyne"
+}

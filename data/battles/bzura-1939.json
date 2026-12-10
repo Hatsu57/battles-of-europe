@@ -1,0 +1,120 @@
+{
+  "id": "bzura-1939",
+  "name": "Battle of the Bzura",
+  "date": {
+    "start": "1939-09-09",
+    "end": "1939-09-22",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 52.2,
+    "lng": 19.6,
+    "place": "Bzura river, west of Warsaw",
+    "modernCountry": "Poland",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest battle of the German invasion of Poland: a Polish counter-offensive that briefly checked the Germans before two armies were encircled and destroyed.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    },
+    "b": {
+      "name": "Poland",
+      "parties": [
+        "Poland"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Gerd von Rundstedt"
+      },
+      {
+        "name": "Johannes Blaskowitz"
+      },
+      {
+        "name": "Walther von Reichenau"
+      }
+    ],
+    "b": [
+      {
+        "name": "Tadeusz Kutrzeba"
+      },
+      {
+        "name": "Władysław Bortnowski"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Several German armies and corps were drawn in."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 225,000 in the Poznań and Pomorze armies; uncertain."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "About 120,000 or more captured, with heavy killed and wounded; uncertain."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive German victory"
+  },
+  "cause": "Two Polish armies retreating toward Warsaw attacked the flank of the German Eighth Army, which was advancing on the capital.",
+  "summary": "Two Polish armies struck south across the Bzura into the flank of the German advance on Warsaw. After early success they were encircled by German armour and air power and largely destroyed, though some troops reached the capital.",
+  "backstory": "Germany invaded Poland on 1 September 1939. The Polish Poznań and Pomorze armies were left behind in the west as German armies drove on Warsaw. General Kutrzeba won permission to strike south across the Bzura into the flank of the German Eighth Army.",
+  "phases": [
+    {
+      "title": "Polish attack",
+      "time": "9–12 September",
+      "description": "The Poles attacked across the Bzura and pushed back German divisions, forcing the Germans to redirect forces from Warsaw."
+    },
+    {
+      "title": "German encirclement",
+      "time": "13–16 September",
+      "description": "German armour and infantry closed around the Polish armies from all sides, supported by heavy air attack."
+    },
+    {
+      "title": "Destruction",
+      "time": "17–22 September",
+      "description": "Polish attempts to break out to Warsaw failed; some units reached the capital, but most were destroyed or captured. The Soviet invasion on 17 September sealed Poland's fate."
+    }
+  ],
+  "significance": "The battle delayed the fall of Warsaw but could not save Poland, which the Soviet Union also invaded on 17 September. Warsaw surrendered on 28 September, and Poland was partitioned between Germany and the Soviet Union.",
+  "sources": [
+    {
+      "title": "Poland 1939: The Birth of Blitzkrieg",
+      "author": "Steven J. Zaloga",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Invasion of Poland",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Bzura",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bzura",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of the Bzura"
+}

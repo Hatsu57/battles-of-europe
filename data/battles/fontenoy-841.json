@@ -1,0 +1,120 @@
+{
+  "id": "fontenoy-841",
+  "name": "Battle of Fontenoy (841)",
+  "altNames": [
+    "Battle of Fontenay"
+  ],
+  "date": {
+    "start": "0841-06-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 47.64,
+    "lng": 3.29,
+    "place": "Fontenoy-en-Puisaye, near Auxerre",
+    "modernCountry": "France",
+    "confidence": "medium"
+  },
+  "war": "Carolingian civil war",
+  "warId": "carolingian-civil-war-840-843",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Decided the war between Louis the Pious' sons and led to the Treaty of Verdun (843), which split the Carolingian Empire into the cores of France and Germany.",
+  "belligerents": {
+    "a": {
+      "name": "Charles the Bald and Louis the German",
+      "parties": [
+        "West Francia",
+        "East Francia"
+      ]
+    },
+    "b": {
+      "name": "Lothair I and Pepin II",
+      "parties": [
+        "Middle Francia",
+        "Aquitaine"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Charles the Bald"
+      },
+      {
+        "name": "Louis the German"
+      }
+    ],
+    "b": [
+      {
+        "name": "Lothair I"
+      },
+      {
+        "name": "Pepin II of Aquitaine"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Contemporaries describe exceptionally heavy losses among the Frankish nobility; no reliable figure."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Victory of Charles and Louis"
+  },
+  "cause": "After Louis the Pious died in 840, his eldest son Lothair claimed authority over the whole empire; his brothers Charles and Louis allied against him.",
+  "summary": "The grandsons of Charlemagne fought for his empire near Auxerre. Charles the Bald and Louis the German defeated their brother Lothair in a bloody battle that contemporaries remembered with horror.",
+  "backstory": "Louis the Pious had repeatedly redivided the empire among his sons, provoking rebellions. At his death in 840 Lothair, already crowned co-emperor, tried to impose his supremacy. Charles the Bald and Louis the German joined forces, and the armies met near Auxerre. The historian Nithard, a grandson of Charlemagne, fought in the battle for Charles and wrote its account.",
+  "phases": [
+    {
+      "title": "Negotiations fail",
+      "time": "June 841",
+      "description": "Both sides exchanged envoys for several days before agreeing to settle the matter by battle on 25 June."
+    },
+    {
+      "title": "Battle on three fronts",
+      "time": "25 June, morning",
+      "description": "The two allied kings and their nobles attacked Lothair's army at several points; the fighting was hard, but Lothair's forces broke by midday."
+    },
+    {
+      "title": "Aftermath",
+      "description": "Lothair withdrew to Aachen. The bloodshed shocked contemporaries; the bishops declared it a judgment of God."
+    }
+  ],
+  "territorialChanges": "Treaty of Verdun, 843: West Francia to Charles, East Francia to Louis, and a middle kingdom from Frisia to Italy to Lothair.",
+  "significance": "Lothair was forced to negotiate. The Strasbourg Oaths (842) sealed the alliance of his brothers, and the Treaty of Verdun (843) divided the empire into three kingdoms. The western and eastern kingdoms grew into France and Germany.",
+  "sources": [
+    {
+      "title": "Histories, II–III",
+      "author": "Nithard",
+      "type": "primary"
+    },
+    {
+      "title": "Treaty of Verdun",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Fontenoy (841)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fontenoy_(841)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Fontenoy (841)"
+}

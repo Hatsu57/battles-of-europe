@@ -1,0 +1,120 @@
+{
+  "id": "granada-1491",
+  "name": "Fall of Granada",
+  "altNames": [
+    "Siege of Granada"
+  ],
+  "date": {
+    "start": "1491-04",
+    "end": "1492-01-02",
+    "precision": "month",
+    "note": "The siege began in April 1491; the city was handed over on 2 January 1492."
+  },
+  "location": {
+    "lat": 37.18,
+    "lng": -3.59,
+    "place": "Granada",
+    "modernCountry": "Spain",
+    "confidence": "high"
+  },
+  "war": "Reconquista (Granada War)",
+  "warId": "reconquista",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Ended the last Muslim state in western Europe, completing the Reconquista after almost 800 years.",
+  "belligerents": {
+    "a": {
+      "name": "Crown of Castile and Aragon",
+      "parties": [
+        "Castile",
+        "Aragon"
+      ]
+    },
+    "b": {
+      "name": "Emirate of Granada",
+      "parties": [
+        "Emirate of Granada"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Ferdinand II of Aragon"
+      },
+      {
+        "name": "Isabella I of Castile"
+      }
+    ],
+    "b": [
+      {
+        "name": "Muhammad XII (Boabdil)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Castilian–Aragonese victory; Granada surrendered by treaty"
+  },
+  "cause": "Ferdinand and Isabella set out to conquer the Nasrid Emirate of Granada, the last Muslim state in Iberia, after a decade of war.",
+  "summary": "Ferdinand and Isabella blockaded Granada from their siege town of Santa Fe. The isolated emir Boabdil negotiated surrender, and on 2 January 1492 he handed over the city and the Alhambra.",
+  "backstory": "From 1482 the Catholic Monarchs waged a methodical war on Granada, exploiting civil war among the Nasrids, taking Ronda, Málaga and Baza one after another. By 1491 only the city of Granada remained. The royal army built the fortified camp-town of Santa Fe beside it.",
+  "phases": [
+    {
+      "title": "Blockade",
+      "time": "April 1491",
+      "description": "The Christian army devastated the Vega around Granada and built Santa Fe as a permanent siege camp."
+    },
+    {
+      "title": "Secret talks",
+      "time": "Autumn 1491",
+      "description": "Boabdil, cut off and short of food, negotiated terms; the Treaty of Granada was signed on 25 November 1491."
+    },
+    {
+      "title": "Surrender",
+      "time": "2 January 1492",
+      "description": "Boabdil handed over the keys of the city; Ferdinand and Isabella entered the Alhambra."
+    }
+  ],
+  "territorialChanges": "The Emirate of Granada was annexed to the Crown of Castile.",
+  "significance": "The end of Muslim political rule in Iberia. The treaty promised Muslims freedom of religion, but it was broken within a decade with forced conversions. In the same year the Jews were expelled from Spain and Columbus, whose voyage Isabella agreed to at Santa Fe, sailed west.",
+  "sources": [
+    {
+      "title": "Islamic Spain, 1250 to 1500",
+      "author": "L. P. Harvey",
+      "year": 1990,
+      "type": "secondary"
+    },
+    {
+      "title": "Granada War",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Fall of Granada",
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Granada",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Fall of Granada"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "ypres-1914",
+  "name": "First Battle of Ypres",
+  "date": {
+    "start": "1914-10-19",
+    "end": "1914-11-22",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.85,
+    "lng": 2.88,
+    "place": "Ypres (Ieper), Flanders",
+    "modernCountry": "Belgium",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Ended the war of movement in the west; the British regular army was destroyed holding Ypres and the trench line was fixed for four years.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "United Kingdom",
+        "France",
+        "Belgium"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Sir John French"
+      },
+      {
+        "name": "Douglas Haig"
+      },
+      {
+        "name": "Ferdinand Foch"
+      },
+      {
+        "name": "Victor d'Urbal"
+      }
+    ],
+    "b": [
+      {
+        "name": "Erich von Falkenhayn"
+      },
+      {
+        "name": "Duke Albrecht of Württemberg"
+      },
+      {
+        "name": "Crown Prince Rupprecht of Bavaria"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied through the battle."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Varied through the battle."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 58,000 British and roughly 50,000–85,000 French casualties."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 130,000 or more casualties."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Allied defensive victory"
+  },
+  "cause": "In the 'race to the sea', both sides tried to outflank each other in Flanders; the Germans tried to break through at Ypres to reach the Channel ports.",
+  "summary": "German armies, including many young volunteers, attacked the British, French and Belgian line around Ypres for a month. The Allies held, but the old British regular army was largely destroyed.",
+  "backstory": "After the Marne, each side tried to turn the other's northern flank. By October the British Expeditionary Force had moved to Flanders. Falkenhayn sent fresh German armies, including newly raised reserve corps full of student volunteers, to break through to the Channel.",
+  "phases": [
+    {
+      "title": "Langemarck",
+      "time": "October",
+      "description": "German reserve corps attacked repeatedly and lost very heavily; the Germans later called it the 'massacre of the innocents'."
+    },
+    {
+      "title": "Gheluvelt",
+      "time": "31 October",
+      "description": "The Germans broke through at Gheluvelt; a counter-attack by the 2nd Worcestershires restored the line."
+    },
+    {
+      "title": "Nonne Bosschen",
+      "time": "11 November",
+      "description": "The Prussian Guard broke into the line but was driven back by scratch British units."
+    }
+  ],
+  "significance": "The front froze into trenches from the North Sea to Switzerland, and the war of movement in the west was over until 1918. The Ypres salient became one of the deadliest places on the Western Front.",
+  "related": [
+    "marne-1914",
+    "passchendaele-1917"
+  ],
+  "sources": [
+    {
+      "title": "Ypres: The First Battle, 1914",
+      "author": "Ian F. W. Beckett",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "First Battle of Ypres",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "First Battle of Ypres",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Ypres",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "First Battle of Ypres"
+}

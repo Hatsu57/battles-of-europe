@@ -1,0 +1,121 @@
+{
+  "id": "flodden-1513",
+  "name": "Battle of Flodden",
+  "date": {
+    "start": "1513-09-09",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 55.63,
+    "lng": -2.17,
+    "place": "Branxton, Northumberland",
+    "modernCountry": "United Kingdom",
+    "confidence": "high"
+  },
+  "war": "War of the League of Cambrai",
+  "warId": "war-of-the-league-of-cambrai",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed King James IV and much of the Scottish nobility, the heaviest defeat in Scotland's history.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of Scotland",
+      "parties": [
+        "Kingdom of Scotland"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Thomas Howard, Earl of Surrey"
+      },
+      {
+        "name": "Lord Thomas Howard"
+      },
+      {
+        "name": "Sir Edward Stanley"
+      }
+    ],
+    "b": [
+      {
+        "name": "James IV",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; usually somewhat smaller than the Scottish army."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Commonly put at about 10,000, including the king, an archbishop, many earls and lords; uncertain."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive English victory"
+  },
+  "cause": "Honouring the Auld Alliance with France, James IV invaded England while Henry VIII was campaigning in France.",
+  "summary": "James IV invaded England in support of France and was outmanoeuvred by the Earl of Surrey. The Scottish pike columns lost order on the wet slope and were cut apart by English bills. The king and a large part of the Scottish nobility were killed.",
+  "backstory": "Henry VIII had joined the Holy League against France and invaded in 1513. Louis XII appealed to Scotland. James IV, Henry's brother-in-law, sent an ultimatum and crossed the border in August with a large army and strong artillery, taking Norham Castle. The elderly Earl of Surrey raised the northern levies against him.",
+  "phases": [
+    {
+      "title": "Surrey outflanks",
+      "time": "8–9 September",
+      "description": "Surrey marched round the strong Scottish position on Flodden Hill and came at it from the north, forcing James to turn and move to Branxton Hill."
+    },
+    {
+      "title": "Pikes against bills",
+      "time": "9 September, afternoon",
+      "description": "The Scots advanced downhill in pike columns, newly adopted from the Continent. On broken, wet ground the formations lost cohesion, and the English billmen hacked at them."
+    },
+    {
+      "title": "Death of the king",
+      "time": "Evening",
+      "description": "James IV was killed within a spear's length of Surrey, and the Scottish centre was destroyed. Stanley's men routed the Scottish left."
+    }
+  ],
+  "significance": "Scotland was left with an infant king, James V, and a long regency. The catastrophe was mourned in the lament 'The Flowers of the Forest'. It was the last battle in Britain in which a reigning monarch was killed.",
+  "sources": [
+    {
+      "title": "Letters and Papers, Foreign and Domestic, Henry VIII, vol. 1",
+      "type": "primary"
+    },
+    {
+      "title": "Fatal Rivalry: Flodden 1513",
+      "author": "George Goodwin",
+      "year": 2013,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Flodden",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Flodden",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Flodden",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Flodden"
+}

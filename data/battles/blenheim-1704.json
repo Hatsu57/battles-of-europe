@@ -1,0 +1,145 @@
+{
+  "id": "blenheim-1704",
+  "name": "Battle of Blenheim",
+  "altNames": [
+    "Battle of Höchstädt (1704)"
+  ],
+  "date": {
+    "start": "1704-08-13",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.64,
+    "lng": 10.6,
+    "place": "Blindheim (Blenheim), on the Danube, Bavaria",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "War of the Spanish Succession",
+  "warId": "war-of-the-spanish-succession",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Marlborough and Eugene destroyed a Franco-Bavarian army, saved Vienna and knocked Bavaria out of the war: France's first great defeat in half a century.",
+  "belligerents": {
+    "a": {
+      "name": "Grand Alliance",
+      "parties": [
+        "England",
+        "Holy Roman Empire",
+        "Dutch Republic",
+        "Prussia",
+        "Denmark and German states"
+      ]
+    },
+    "b": {
+      "name": "France and Bavaria",
+      "parties": [
+        "Kingdom of France",
+        "Electorate of Bavaria"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "John Churchill, Duke of Marlborough"
+      },
+      {
+        "name": "Prince Eugene of Savoy"
+      }
+    ],
+    "b": [
+      {
+        "name": "Camille d'Hostun, Duke of Tallard",
+        "fate": "captured"
+      },
+      {
+        "name": "Ferdinand de Marsin"
+      },
+      {
+        "name": "Maximilian II Emanuel of Bavaria"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 52,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 56,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 12,000–13,000 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 30,000 killed, wounded or captured, including some 13,000 prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive allied victory"
+  },
+  "cause": "France and Bavaria threatened to take Vienna and knock Austria out of the war; Marlborough marched his army from the Low Countries to the Danube to stop them.",
+  "summary": "After a secret march from the Low Countries, Marlborough and Prince Eugene attacked the Franco-Bavarian army on the Danube. Holding attacks pinned the enemy in the villages, then Marlborough broke the French centre with massed cavalry, capturing Marshal Tallard. Thousands of French infantry trapped in Blindheim surrendered.",
+  "backstory": "The War of the Spanish Succession pitted France and Bavaria against Austria, Britain, the Dutch and their allies. By 1704 French and Bavarian armies were poised to strike at Vienna. Marlborough secretly marched about 400 km from the Netherlands to the Danube, joined Prince Eugene, and attacked the Franco-Bavarian army camped behind the Nebel stream.",
+  "phases": [
+    {
+      "title": "Holding attacks",
+      "time": "13 August, afternoon",
+      "description": "Attacks on the villages of Blindheim and Oberglauheim drew in French reserves; Tallard packed many battalions into Blindheim."
+    },
+    {
+      "title": "Eugene on the right",
+      "description": "Eugene's troops fought hard against the Elector and Marsin, keeping them from helping Tallard."
+    },
+    {
+      "title": "Breakthrough in the centre",
+      "time": "About 5:30 pm",
+      "description": "Marlborough crossed the Nebel and broke Tallard's thin centre with massed cavalry. Tallard was captured; many fleeing horsemen drowned in the Danube."
+    },
+    {
+      "title": "Blindheim surrenders",
+      "time": "Evening",
+      "description": "The French infantry trapped in Blindheim, some 27 battalions and 12 squadrons of dragoons, surrendered."
+    }
+  ],
+  "significance": "Vienna was saved, Bavaria was occupied and taken out of the war, and the Grand Alliance held together. The myth of French invincibility under Louis XIV was broken. A grateful nation built Blenheim Palace for Marlborough.",
+  "related": [
+    "malplaquet-1709"
+  ],
+  "sources": [
+    {
+      "title": "Marlborough as Military Commander",
+      "author": "David Chandler",
+      "year": 1973,
+      "type": "secondary"
+    },
+    {
+      "title": "Marlborough: His Life and Times",
+      "author": "Winston S. Churchill",
+      "year": 1933,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Blenheim",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Blenheim",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Blenheim",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Blenheim"
+}

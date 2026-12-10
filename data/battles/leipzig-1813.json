@@ -1,0 +1,152 @@
+{
+  "id": "leipzig-1813",
+  "name": "Battle of Leipzig",
+  "altNames": [
+    "Battle of the Nations"
+  ],
+  "date": {
+    "start": "1813-10-16",
+    "end": "1813-10-19",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.31,
+    "lng": 12.42,
+    "place": "Leipzig, Saxony",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "War of the Sixth Coalition",
+  "warId": "war-of-the-sixth-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest battle in Europe before the First World War; Napoleon's defeat ended French power in Germany.",
+  "belligerents": {
+    "a": {
+      "name": "Sixth Coalition",
+      "parties": [
+        "Russian Empire",
+        "Kingdom of Prussia",
+        "Austrian Empire",
+        "Sweden"
+      ]
+    },
+    "b": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire",
+        "Duchy of Warsaw",
+        "Kingdom of Saxony",
+        "Confederation of the Rhine"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Karl Philipp zu Schwarzenberg"
+      },
+      {
+        "name": "Gebhard Leberecht von Blücher"
+      },
+      {
+        "name": "Jean-Baptiste Bernadotte"
+      },
+      {
+        "name": "Levin August von Bennigsen"
+      }
+    ],
+    "b": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Józef Poniatowski",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 300,000–380,000 by the end of the battle."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 190,000–225,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 50,000–55,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 70,000 or more killed, wounded and captured, including some 30,000 prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive coalition victory"
+  },
+  "cause": "After the Russian disaster, Prussia, Austria and Sweden joined Russia against Napoleon; their armies converged on him at Leipzig.",
+  "summary": "Over four days the armies of Russia, Prussia, Austria and Sweden closed in on Napoleon at Leipzig. After a narrow escape on the first day, he was nearly surrounded and retreated; the premature destruction of the only bridge trapped his rearguard.",
+  "backstory": "In 1813 Napoleon rebuilt an army and won battles at Lützen, Bautzen and Dresden, but the coalition avoided fighting him directly and defeated his marshals. In October three coalition armies closed in on Leipzig from north, east and south.",
+  "phases": [
+    {
+      "title": "Day one",
+      "time": "16 October",
+      "description": "Napoleon attacked the southern coalition army at Wachau and nearly broke through; Blücher pressed hard from the north at Möckern."
+    },
+    {
+      "title": "Pause",
+      "time": "17 October",
+      "description": "Both sides rested; coalition reinforcements under Bernadotte and Bennigsen arrived, while Napoleon got none."
+    },
+    {
+      "title": "Encirclement",
+      "time": "18 October",
+      "description": "The coalition attacked from all sides. Saxon troops changed sides in the battle. Napoleon began to retreat."
+    },
+    {
+      "title": "The bridge",
+      "time": "19 October",
+      "description": "French rearguards fought in Leipzig as the army crossed the Elster. The only bridge was blown up too early, trapping tens of thousands; Marshal Poniatowski drowned."
+    }
+  ],
+  "significance": "The Confederation of the Rhine collapsed and Napoleon's German allies changed sides. Napoleon fell back to France, which the coalition invaded in early 1814; he abdicated in April. The battle became a symbol of German national awakening, commemorated by the Völkerschlachtdenkmal in 1913.",
+  "related": [
+    "vitoria-1813",
+    "waterloo-1815"
+  ],
+  "sources": [
+    {
+      "title": "Napoleon and the Struggle for Germany",
+      "author": "Michael V. Leggiere",
+      "year": 2015,
+      "type": "secondary"
+    },
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Leipzig",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Leipzig",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Leipzig"
+}

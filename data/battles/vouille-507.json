@@ -1,0 +1,115 @@
+{
+  "id": "vouille-507",
+  "name": "Battle of Vouillé",
+  "altNames": [
+    "Battle of Campus Vogladensis"
+  ],
+  "date": {
+    "start": "0507",
+    "precision": "approx",
+    "note": "Spring or summer 507."
+  },
+  "location": {
+    "lat": 46.64,
+    "lng": 0.17,
+    "place": "Campus Vogladensis, near Poitiers",
+    "modernCountry": "France",
+    "confidence": "low",
+    "note": "Traditionally Vouillé; Voulon and other sites have been proposed."
+  },
+  "war": "Frankish–Visigothic war",
+  "warId": "frankish-visigothic-war-507",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Drove the Visigoths out of most of Gaul and made the Franks under Clovis the dominant power north of the Pyrenees.",
+  "belligerents": {
+    "a": {
+      "name": "Franks",
+      "parties": [
+        "Franks"
+      ]
+    },
+    "b": {
+      "name": "Visigoths",
+      "parties": [
+        "Visigothic Kingdom"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Clovis I"
+      }
+    ],
+    "b": [
+      {
+        "name": "Alaric II",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Frankish victory"
+  },
+  "cause": "Clovis, recently converted to Catholic Christianity, attacked the Arian Visigothic kingdom of Toulouse to seize its lands in Gaul.",
+  "summary": "Clovis' Franks invaded the Visigothic kingdom and met Alaric II near Poitiers. The Visigoths were routed and Alaric was killed, reportedly by Clovis himself. Within a year the Franks held almost all of Aquitaine.",
+  "backstory": "By 500 Clovis had united most Frankish groups and defeated the Alamanni. His conversion to Catholic Christianity, rather than the Arian faith of the other Germanic kings, won him the support of the Gallo-Roman bishops. The Visigothic king Alaric II ruled a wealthy kingdom from Toulouse stretching from the Loire to southern Spain. Despite efforts by the Ostrogothic king Theodoric to keep the peace, Clovis invaded in 507.",
+  "phases": [
+    {
+      "title": "Advance to the Loire",
+      "time": "507",
+      "description": "Clovis crossed the Loire and marched south toward Poitiers."
+    },
+    {
+      "title": "The battle",
+      "description": "On the plain near Poitiers the Franks routed the Visigothic army. Gregory of Tours says Clovis killed Alaric with his own hand."
+    },
+    {
+      "title": "Conquest of Aquitaine",
+      "time": "507–508",
+      "description": "The Franks took Toulouse and the Visigothic treasure. Theodoric's Ostrogoths intervened to save Septimania and Provence for the Goths."
+    }
+  ],
+  "territorialChanges": "Aquitaine, from the Loire to the Pyrenees, passed from the Visigoths to the Franks.",
+  "significance": "The Visigoths were confined to Spain and a strip of the Mediterranean coast (Septimania), and their kingdom's centre moved to Toledo. The Franks became the leading power in Gaul, the basis of the Merovingian kingdom and, in time, of France.",
+  "sources": [
+    {
+      "title": "History of the Franks, II.37",
+      "author": "Gregory of Tours",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Vouillé",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Vouillé",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vouill%C3%A9",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Vouillé"
+}

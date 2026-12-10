@@ -1,0 +1,128 @@
+{
+  "id": "vittorio-veneto-1918",
+  "name": "Battle of Vittorio Veneto",
+  "date": {
+    "start": "1918-10-24",
+    "end": "1918-11-04",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.98,
+    "lng": 12.3,
+    "place": "Vittorio Veneto and the Piave front",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The final Italian offensive broke the Austro-Hungarian army as the empire dissolved, ending the war on the Italian front.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "Kingdom of Italy",
+        "United Kingdom",
+        "France",
+        "United States",
+        "Czechoslovak Legion"
+      ]
+    },
+    "b": {
+      "name": "Austria-Hungary",
+      "parties": [
+        "Austria-Hungary"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Armando Diaz"
+      },
+      {
+        "name": "Earl of Cavan"
+      }
+    ],
+    "b": [
+      {
+        "name": "Svetozar Boroević"
+      },
+      {
+        "name": "Archduke Joseph August"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "About 57 divisions, including British and French."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 58 divisions, many badly under strength."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 37,000–40,000."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Several hundred thousand prisoners; Italian sources claim up to about 400,000–500,000. Many surrendered during or after the armistice."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Allied victory"
+  },
+  "cause": "With Austria-Hungary falling apart, Italy launched an offensive across the Piave to win before the war ended.",
+  "summary": "On the anniversary of Caporetto, Italian and Allied troops forced the Piave and broke through at Vittorio Veneto. The Austro-Hungarian army, its empire already dissolving, collapsed and hundreds of thousands surrendered.",
+  "backstory": "In June 1918 an Austro-Hungarian attack across the Piave failed. By October the empire was disintegrating: Czechs, South Slavs and Hungarians were declaring independence, and the army was short of food. Diaz attacked on the anniversary of Caporetto.",
+  "phases": [
+    {
+      "title": "Monte Grappa and the Piave",
+      "time": "24–27 October",
+      "description": "Attacks on Monte Grappa were repulsed, but Italian and British troops forced crossings of the flooded Piave."
+    },
+    {
+      "title": "Breakthrough",
+      "time": "28–30 October",
+      "description": "Austro-Hungarian units, some refusing to fight, gave way; Italian troops entered Vittorio Veneto on 30 October."
+    },
+    {
+      "title": "Collapse",
+      "time": "31 October–4 November",
+      "description": "The Austro-Hungarian army disintegrated. The armistice of Villa Giusti was signed on 3 November and took effect on 4 November."
+    }
+  ],
+  "significance": "Austria-Hungary signed an armistice and ceased to exist as successor states took its place. Italy gained Trentino, South Tyrol, Trieste and Istria in the peace treaties, though Italian nationalists complained of a 'mutilated victory', which fed the rise of Fascism.",
+  "related": [
+    "caporetto-1917"
+  ],
+  "sources": [
+    {
+      "title": "The White War: Life and Death on the Italian Front, 1915–1919",
+      "author": "Mark Thompson",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Vittorio Veneto",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Vittorio Veneto",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vittorio_Veneto",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Vittorio Veneto"
+}

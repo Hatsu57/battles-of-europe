@@ -1,39 +1,151 @@
 {
   "id": "austerlitz-1805",
   "name": "Battle of Austerlitz",
-  "altNames": ["Battle of the Three Emperors"],
-  "date": { "start": "1805-12-02", "precision": "day" },
-  "location": { "lat": 49.128, "lng": 16.762, "place": "Pratzen Heights, near Austerlitz (Slavkov u Brna), Moravia", "modernCountry": "Czech Republic", "confidence": "high" },
+  "altNames": [
+    "Battle of the Three Emperors"
+  ],
+  "date": {
+    "start": "1805-12-02",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.128,
+    "lng": 16.762,
+    "place": "Pratzen Heights, near Austerlitz (Slavkov u Brna), Moravia",
+    "modernCountry": "Czech Republic",
+    "confidence": "high"
+  },
   "war": "War of the Third Coalition",
   "warId": "war-of-the-third-coalition",
   "type": "land",
   "tier": 1,
   "tierReason": "Destroyed the Third Coalition and led to the dissolution of the Holy Roman Empire in 1806.",
   "belligerents": {
-    "a": { "name": "French Empire", "parties": ["French Empire"] },
-    "b": { "name": "Russia and Austria", "parties": ["Russian Empire", "Austrian Empire"] }
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    },
+    "b": {
+      "name": "Russia and Austria",
+      "parties": [
+        "Russian Empire",
+        "Austrian Empire"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "Napoleon I" }, { "name": "Jean-de-Dieu Soult" }, { "name": "Louis-Nicolas Davout" }, { "name": "Jean Lannes" }, { "name": "Joachim Murat" }, { "name": "Jean-Baptiste Bernadotte" }],
-    "b": [{ "name": "Alexander I" }, { "name": "Mikhail Kutuzov", "fate": "wounded" }, { "name": "Francis II" }, { "name": "Franz von Weyrother" }]
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Jean-de-Dieu Soult"
+      },
+      {
+        "name": "Louis-Nicolas Davout"
+      },
+      {
+        "name": "Jean Lannes"
+      },
+      {
+        "name": "Joachim Murat"
+      },
+      {
+        "name": "Jean-Baptiste Bernadotte"
+      }
+    ],
+    "b": [
+      {
+        "name": "Alexander I"
+      },
+      {
+        "name": "Mikhail Kutuzov",
+        "fate": "wounded"
+      },
+      {
+        "name": "Francis II"
+      },
+      {
+        "name": "Franz von Weyrother"
+      }
+    ]
   },
   "strength": {
-    "a": { "low": 65000, "high": 75000, "kind": "troops", "confidence": "medium" },
-    "b": { "low": 84000, "high": 95000, "kind": "troops", "confidence": "medium" }
+    "a": {
+      "low": 65000,
+      "high": 75000,
+      "kind": "troops",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 84000,
+      "high": 95000,
+      "kind": "troops",
+      "confidence": "medium"
+    }
   },
   "casualties": {
-    "a": { "low": 8000, "high": 9000, "confidence": "medium", "note": "About 1,300 killed, 6,900 wounded and 570 captured." },
-    "b": { "low": 27000, "high": 36000, "confidence": "disputed", "note": "About 16,000 killed and wounded and 11,000–20,000 captured." }
+    "a": {
+      "low": 8000,
+      "high": 9000,
+      "confidence": "medium",
+      "note": "About 1,300 killed, 6,900 wounded and 570 captured."
+    },
+    "b": {
+      "low": 27000,
+      "high": 36000,
+      "confidence": "disputed",
+      "note": "About 16,000 killed and wounded and 11,000–20,000 captured."
+    }
   },
-  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive French victory" },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
   "cause": "Britain, Austria and Russia formed the Third Coalition against Napoleon; after capturing an Austrian army at Ulm, he pursued the allies into Moravia.",
   "summary": "Napoleon deliberately weakened his right and gave up the Pratzen Heights to tempt the allies into attacking his southern flank. As the allied columns came down from the heights to strike Davout's corps, Soult's divisions attacked out of the morning mist, took the plateau and split the allied army in two. The allied left was then crushed against frozen ponds and marshes.",
+  "backstory": "After capturing Mack's army at Ulm and entering Vienna, Napoleon was far from home, facing the combined Russian and Austrian armies in Moravia with Prussia threatening to join them. He deliberately appeared weak, abandoning the Pratzen Heights and leaving his right flank thin to tempt the allies into attacking.",
+  "phases": [
+    {
+      "title": "The bait",
+      "time": "2 December, dawn",
+      "description": "Allied columns came down from the Pratzen to attack the weak French right, where Davout's corps, arriving after a forced march, held them."
+    },
+    {
+      "title": "Sun of Austerlitz",
+      "time": "About 9 am",
+      "description": "As the sun broke through the fog, Soult's corps stormed up the now-weakened Pratzen Heights and split the allied army."
+    },
+    {
+      "title": "Collapse",
+      "time": "Afternoon",
+      "description": "The French turned on the allied left, trapping it against frozen ponds; Lannes and Murat held the north."
+    }
+  ],
   "significance": "Austria made peace at Pressburg within the month and gave up Venetia, Tyrol and other lands. Napoleon created the Confederation of the Rhine and Francis II dissolved the Holy Roman Empire in 1806. The battle is regarded as Napoleon's tactical masterpiece.",
   "territorialChanges": "Treaty of Pressburg (1805): Austria ceded Venetia to the Kingdom of Italy and Tyrol and Vorarlberg to Bavaria, among other losses.",
   "sources": [
-    { "title": "The Campaigns of Napoleon", "author": "David G. Chandler", "year": 1966, "type": "secondary" },
-    { "title": "Battle of Austerlitz", "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz", "type": "reference" }
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Austerlitz",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "medium" },
-  "wikipedia": "Battle of Austerlitz"
+  "confidence": {
+    "figures": "medium"
+  },
+  "wikipedia": "Battle of Austerlitz",
+  "related": [
+    "ulm-1805",
+    "trafalgar-1805"
+  ]
 }

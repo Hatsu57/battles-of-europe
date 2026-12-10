@@ -1,0 +1,127 @@
+{
+  "id": "legnica-1241",
+  "name": "Battle of Legnica",
+  "altNames": [
+    "Battle of Liegnitz",
+    "Battle of Wahlstatt"
+  ],
+  "date": {
+    "start": "1241-04-09",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.14,
+    "lng": 16.24,
+    "place": "Legnickie Pole, near Legnica, Silesia",
+    "modernCountry": "Poland",
+    "confidence": "medium"
+  },
+  "war": "Mongol invasion of Europe",
+  "warId": "mongol-invasion-europe",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Mongols destroyed the army of Duke Henry II of Silesia, the leading Polish prince, and killed him, devastating southern Poland.",
+  "belligerents": {
+    "a": {
+      "name": "Mongol Empire",
+      "parties": [
+        "Mongol Empire"
+      ]
+    },
+    "b": {
+      "name": "Poles and allies",
+      "parties": [
+        "Silesia",
+        "Greater Poland",
+        "Knights Templar",
+        "Teutonic Order"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Baidar"
+      },
+      {
+        "name": "Kadan"
+      },
+      {
+        "name": "Orda"
+      }
+    ],
+    "b": [
+      {
+        "name": "Henry II the Pious",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Most of Henry's army was killed; later chronicle figures are not reliable."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Mongol victory"
+  },
+  "cause": "A Mongol force invaded Poland to protect the northern flank of Batu Khan's main invasion of Hungary.",
+  "summary": "A Mongol army drew Duke Henry II's knights into a pursuit, then surrounded and destroyed them. Henry was killed and beheaded. The Mongols then turned south to join the main army in Hungary.",
+  "backstory": "While Batu and Subutai invaded Hungary, a smaller Mongol army swept through Poland, defeating the Poles at Chmielnik and burning Kraków. Henry II of Silesia gathered an army of Silesian and Polish knights, miners and military-order contingents at Legnica, while King Wenceslaus of Bohemia marched to join him.",
+  "phases": [
+    {
+      "title": "Before the Bohemians",
+      "time": "9 April",
+      "description": "Henry gave battle a day or two before the Bohemian army could arrive."
+    },
+    {
+      "title": "Feigned flight",
+      "description": "Polish cavalry charged and the Mongols fell back, drawing the knights away from the foot, then encircled them; chroniclers mention smoke screens."
+    },
+    {
+      "title": "Death of Henry",
+      "description": "The army was destroyed; Henry was killed and his head paraded on a spear before the walls of Legnica."
+    }
+  ],
+  "significance": "Silesia was devastated and, with its duke dead, the Polish principalities fragmented further. The battle is remembered in Poland as a heroic defence of Christendom, though the Mongols withdrew from Europe the following year for reasons of their own.",
+  "related": [
+    "mohi-1241",
+    "kiev-1240"
+  ],
+  "sources": [
+    {
+      "title": "Annales seu cronicae incliti Regni Poloniae",
+      "author": "Jan Długosz",
+      "type": "primary"
+    },
+    {
+      "title": "The Mongols and the West, 1221–1410",
+      "author": "Peter Jackson",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Legnica",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Legnica",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown",
+    "note": "The best-known account is by Jan Długosz, writing more than two centuries later."
+  },
+  "wikipedia": "Battle of Legnica"
+}

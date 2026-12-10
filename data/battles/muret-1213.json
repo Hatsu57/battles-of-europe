@@ -1,0 +1,120 @@
+{
+  "id": "muret-1213",
+  "name": "Battle of Muret",
+  "date": {
+    "start": "1213-09-12",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 43.46,
+    "lng": 1.33,
+    "place": "Muret, near Toulouse",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Albigensian Crusade",
+  "warId": "albigensian-crusade",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed King Peter II of Aragon and ended Aragonese ambitions north of the Pyrenees, opening Languedoc to the French crown.",
+  "belligerents": {
+    "a": {
+      "name": "Crusaders",
+      "parties": [
+        "Albigensian Crusade"
+      ]
+    },
+    "b": {
+      "name": "Aragon and Toulouse",
+      "parties": [
+        "Crown of Aragon",
+        "County of Toulouse",
+        "Foix",
+        "Comminges"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Simon de Montfort"
+      }
+    ],
+    "b": [
+      {
+        "name": "Peter II of Aragon",
+        "fate": "killed"
+      },
+      {
+        "name": "Raymond VI of Toulouse"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "A small force; the chroniclers stress that Montfort was heavily outnumbered."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Much larger; no reliable figure."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Heavy, especially among the Toulousain infantry driven into the Garonne."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive crusader victory"
+  },
+  "cause": "Peter II of Aragon came to defend his vassals and kinsmen in Languedoc against Simon de Montfort's crusade against the Cathars.",
+  "summary": "Simon de Montfort's outnumbered crusader cavalry charged out of besieged Muret and broke the army of Aragon and Toulouse. King Peter II was killed in the first clash and his army fled.",
+  "backstory": "In 1209 Pope Innocent III launched a crusade against the Cathar heretics of Languedoc. Its leader Simon de Montfort conquered much of the region from its lords, including the count of Toulouse. Peter II of Aragon, overlord of several of them and fresh from victory at Las Navas de Tolosa, crossed the Pyrenees and joined Raymond of Toulouse to besiege Muret.",
+  "phases": [
+    {
+      "title": "Montfort enters Muret",
+      "time": "11 September",
+      "description": "Montfort's small mounted force reached the besieged town."
+    },
+    {
+      "title": "The sortie",
+      "time": "12 September",
+      "description": "Montfort rode out in three squadrons and charged the allied cavalry. Peter II, fighting in the front line in borrowed armour, was killed."
+    },
+    {
+      "title": "Rout",
+      "description": "The allied cavalry fled at the news of the king's death; the Toulousain foot were cut down or drowned in the Garonne."
+    }
+  ],
+  "significance": "Aragon's influence in southern France ended, and the Crown of Aragon turned instead to the Mediterranean and Valencia. Languedoc was drawn under the French crown, formally by the Treaty of Paris in 1229.",
+  "sources": [
+    {
+      "title": "Historia Albigensis",
+      "author": "Peter of les Vaux-de-Cernay",
+      "type": "primary"
+    },
+    {
+      "title": "Song of the Cathar Wars (Canso de la Crotzada)",
+      "type": "primary"
+    },
+    {
+      "title": "The Albigensian Crusade",
+      "author": "Jonathan Sumption",
+      "year": 1978,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Muret",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Muret",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Muret"
+}

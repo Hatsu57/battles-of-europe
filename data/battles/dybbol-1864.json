@@ -1,0 +1,118 @@
+{
+  "id": "dybbol-1864",
+  "name": "Battle of Dybbøl",
+  "date": {
+    "start": "1864-04-18",
+    "precision": "day",
+    "note": "The siege began on 7 April; the storming took place on 18 April."
+  },
+  "location": {
+    "lat": 54.91,
+    "lng": 9.75,
+    "place": "Dybbøl, near Sønderborg, Schleswig",
+    "modernCountry": "Denmark",
+    "confidence": "high"
+  },
+  "war": "Second Schleswig War",
+  "warId": "second-schleswig-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Prussian storming of the Dybbøl redoubts decided the Second Schleswig War, Bismarck's first step toward German unification.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Prussia",
+      "parties": [
+        "Kingdom of Prussia"
+      ]
+    },
+    "b": {
+      "name": "Denmark",
+      "parties": [
+        "Denmark"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Prince Friedrich Karl of Prussia"
+      }
+    ],
+    "b": [
+      {
+        "name": "George Daniel Gerlach"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 37,000 in the besieging army; about 11,000 in the assault."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 11,000 at Dybbøl, about 5,000 in the line on the day."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 1,200 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 1,700 killed and wounded and about 3,500 captured; uncertain."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Prussian victory"
+  },
+  "cause": "Denmark's new constitution tied Schleswig more closely to the Danish crown; Prussia and Austria went to war to separate the duchies from Denmark.",
+  "summary": "After a heavy bombardment, Prussian storming columns took the Danish redoubts at Dybbøl in minutes. A Danish counter-attack failed, and the survivors withdrew to the island of Als.",
+  "backstory": "The duchies of Schleswig and Holstein, ruled by the Danish king but with large German populations, were contested between Danish and German nationalists. In 1864 Prussia and Austria invaded. The Danes abandoned the old Danevirke line and fell back to the fortified position at Dybbøl, which the Prussians besieged with heavy artillery.",
+  "phases": [
+    {
+      "title": "Bombardment",
+      "time": "April 1864",
+      "description": "For about ten days Prussian rifled guns pounded the Danish redoubts, killing and wearing down the defenders."
+    },
+    {
+      "title": "Storm",
+      "time": "18 April, 10 am",
+      "description": "After a final bombardment, Prussian storming columns rushed the six redoubts and took them within minutes."
+    },
+    {
+      "title": "Counter-attack",
+      "description": "A Danish brigade's counter-attack was beaten back; the survivors withdrew to the island of Als."
+    }
+  ],
+  "territorialChanges": "Treaty of Vienna, 1864: Schleswig, Holstein and Lauenburg ceded by Denmark to Prussia and Austria jointly.",
+  "significance": "Denmark lost Schleswig, Holstein and Lauenburg in the Treaty of Vienna (1864), about two-fifths of its territory, a national trauma. The quarrel over the duchies led directly to the Austro-Prussian War of 1866. Northern Schleswig returned to Denmark after a plebiscite in 1920.",
+  "related": [
+    "koniggratz-1866"
+  ],
+  "sources": [
+    {
+      "title": "Bismarck's First War: The Campaign of Schleswig and Jutland 1864",
+      "author": "Michael Embree",
+      "year": 2006,
+      "type": "secondary"
+    },
+    {
+      "title": "Schleswig-Holstein question",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Dybbøl",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dybb%C3%B8l",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Dybbøl"
+}

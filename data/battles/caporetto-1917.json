@@ -1,0 +1,132 @@
+{
+  "id": "caporetto-1917",
+  "name": "Battle of Caporetto",
+  "altNames": [
+    "Twelfth Battle of the Isonzo",
+    "Battle of Kobarid"
+  ],
+  "date": {
+    "start": "1917-10-24",
+    "end": "1917-11-19",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 46.25,
+    "lng": 13.58,
+    "place": "Caporetto (Kobarid), upper Isonzo valley",
+    "modernCountry": "Slovenia",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "An Austro-German breakthrough routed the Italian army, which retreated over 100 km to the Piave; the worst defeat in Italian military history.",
+  "belligerents": {
+    "a": {
+      "name": "Central Powers",
+      "parties": [
+        "Austria-Hungary",
+        "German Empire"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of Italy",
+      "parties": [
+        "Kingdom of Italy"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Otto von Below"
+      },
+      {
+        "name": "Konrad Krafft von Dellmensingen"
+      },
+      {
+        "name": "Svetozar Boroević"
+      }
+    ],
+    "b": [
+      {
+        "name": "Luigi Cadorna"
+      },
+      {
+        "name": "Luigi Capello"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "About 350,000 in the attacking armies."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 850,000 in the Second and Third Armies."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 70,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 10,000–13,000 killed, 30,000 wounded and some 265,000–280,000 captured; hundreds of thousands more scattered."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Central Powers victory"
+  },
+  "cause": "Austria-Hungary, close to breaking on the Isonzo after eleven Italian offensives, asked Germany for help to strike back.",
+  "summary": "German and Austro-Hungarian troops used gas, short bombardments and infiltration tactics to break through at Caporetto. The Italian Second Army collapsed, and the army retreated more than 100 km to the Piave river, where it finally held.",
+  "backstory": "Since 1915 Cadorna had launched eleven offensives on the Isonzo river at enormous cost. In autumn 1917 Germany sent seven divisions, including mountain troops and experts in infiltration tactics. They attacked through the mountains at Caporetto, where the Italian line was weak.",
+  "phases": [
+    {
+      "title": "Gas and infiltration",
+      "time": "24 October",
+      "description": "After a gas and short artillery bombardment, German and Austrian troops pushed along the valleys, bypassing strongpoints. A young Erwin Rommel's company took Monte Matajur with thousands of prisoners."
+    },
+    {
+      "title": "Collapse",
+      "time": "25–31 October",
+      "description": "The Italian Second Army disintegrated, and Cadorna ordered a retreat to the Tagliamento."
+    },
+    {
+      "title": "The Piave line",
+      "time": "November",
+      "description": "The Italians withdrew to the Piave river, where, with British and French reinforcements, they finally held."
+    }
+  ],
+  "significance": "Cadorna was replaced by Armando Diaz, and the Allies created a Supreme War Council. Italy, now fighting for its own territory, held the Piave in 1918 and won at Vittorio Veneto. 'Caporetto' entered Italian as a word for disaster; Hemingway's 'A Farewell to Arms' depicts the retreat.",
+  "related": [
+    "vittorio-veneto-1918"
+  ],
+  "sources": [
+    {
+      "title": "The White War: Life and Death on the Italian Front, 1915–1919",
+      "author": "Mark Thompson",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Caporetto",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Caporetto",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Caporetto"
+}

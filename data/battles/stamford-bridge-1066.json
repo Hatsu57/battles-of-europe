@@ -1,0 +1,127 @@
+{
+  "id": "stamford-bridge-1066",
+  "name": "Battle of Stamford Bridge",
+  "date": {
+    "start": "1066-09-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 53.99,
+    "lng": -0.91,
+    "place": "Stamford Bridge, East Riding of Yorkshire",
+    "modernCountry": "United Kingdom",
+    "confidence": "high"
+  },
+  "war": "Norwegian invasion of England (1066)",
+  "warId": "norman-conquest",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed the Norwegian invasion and killed Harald Hardrada, often called the end of the Viking Age; it also left Harold's army worn out three weeks before Hastings.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England"
+      ]
+    },
+    "b": {
+      "name": "Norway and Tostig",
+      "parties": [
+        "Kingdom of Norway",
+        "Tostig Godwinson's followers"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Harold II"
+      }
+    ],
+    "b": [
+      {
+        "name": "Harald Hardrada",
+        "fate": "killed"
+      },
+      {
+        "name": "Tostig Godwinson",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "low": 300,
+      "high": 300,
+      "kind": "ships",
+      "note": "Anglo-Saxon Chronicle: the invaders came in about 300 ships.",
+      "confidence": "low"
+    }
+  },
+  "casualties": {
+    "b": {
+      "low": 24,
+      "high": 24,
+      "kind": "ships",
+      "note": "Anglo-Saxon Chronicle: the survivors needed only 24 ships to go home.",
+      "confidence": "low"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive English victory"
+  },
+  "cause": "Harald Hardrada of Norway claimed the English throne after Edward the Confessor's death and invaded with Harold's exiled brother Tostig.",
+  "summary": "Harold II marched north at speed and surprised Harald Hardrada's Norwegian army at Stamford Bridge. Hardrada and Tostig were killed and the invasion destroyed. Three days later William of Normandy landed in the south.",
+  "backstory": "Edward the Confessor died in January 1066 and Harold Godwinson took the crown. Harald Hardrada, the most famous warrior king of his day, claimed it too. He landed in Yorkshire in September with Tostig, defeated the northern earls at Fulford on 20 September and took the surrender of York. Harold marched north from London in about four days.",
+  "phases": [
+    {
+      "title": "Surprise",
+      "time": "25 September",
+      "description": "Harold's army caught the Norwegians at Stamford Bridge, many of them without their armour, which was left with the ships at Riccall."
+    },
+    {
+      "title": "The bridge",
+      "description": "Later tradition tells of a lone Norwegian axeman holding the bridge over the Derwent until killed from below."
+    },
+    {
+      "title": "Last stand",
+      "description": "The Norwegians formed a shield wall but were overwhelmed. Hardrada was killed by an arrow in the throat and Tostig also fell. A relief force from the ships under Eystein Orri arrived too late and was destroyed."
+    }
+  ],
+  "significance": "The end of the last great Scandinavian invasion of England. Victory came at a heavy cost: Harold had to march straight back south to face William of Normandy, and was killed at Hastings on 14 October.",
+  "related": [
+    "hastings-1066"
+  ],
+  "sources": [
+    {
+      "title": "Anglo-Saxon Chronicle (C and D), s.a. 1066",
+      "type": "primary"
+    },
+    {
+      "title": "King Harald's Saga (Heimskringla)",
+      "author": "Snorri Sturluson",
+      "type": "primary"
+    },
+    {
+      "title": "The Norwegian Invasion of England in 1066",
+      "author": "Kelly DeVries",
+      "year": 1999,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Stamford Bridge",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Stamford Bridge"
+}

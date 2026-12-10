@@ -1,0 +1,116 @@
+{
+  "id": "marchfeld-1278",
+  "name": "Battle on the Marchfeld",
+  "altNames": [
+    "Battle of Dürnkrut and Jedenspeigen"
+  ],
+  "date": {
+    "start": "1278-08-26",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.47,
+    "lng": 16.85,
+    "place": "Dürnkrut and Jedenspeigen, Marchfeld",
+    "modernCountry": "Austria",
+    "confidence": "high"
+  },
+  "war": "Bohemian–Habsburg war (1276–1278)",
+  "warId": "habsburg-ottokar-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed King Ottokar II of Bohemia and gave Austria to the Habsburgs, who ruled it until 1918.",
+  "belligerents": {
+    "a": {
+      "name": "Habsburgs and Hungary",
+      "parties": [
+        "Holy Roman Empire (Rudolf I)",
+        "Kingdom of Hungary"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of Bohemia",
+      "parties": [
+        "Kingdom of Bohemia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Rudolf I of Habsburg"
+      },
+      {
+        "name": "Ladislaus IV of Hungary"
+      }
+    ],
+    "b": [
+      {
+        "name": "Ottokar II",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Habsburg victory"
+  },
+  "cause": "Ottokar II refused to recognise Rudolf of Habsburg as King of the Romans or to give up the Austrian duchies he had seized.",
+  "summary": "Rudolf of Habsburg and the Hungarians met Ottokar II of Bohemia on the Marchfeld north-east of Vienna. A hidden reserve broke the Bohemian army, and Ottokar was killed as it fled.",
+  "backstory": "Ottokar II, the 'Iron and Golden King', had built a realm from Bohemia to the Adriatic, including Austria and Styria. When the electors chose the minor Swabian count Rudolf of Habsburg as German king in 1273, Ottokar refused to submit. He was forced to give up Austria in 1276, then tried to win it back two years later.",
+  "phases": [
+    {
+      "title": "Hungarian light horse",
+      "time": "26 August, morning",
+      "description": "Cuman and Hungarian horse archers harassed the Bohemian army."
+    },
+    {
+      "title": "Cavalry battle",
+      "description": "The heavy cavalry of both sides fought for hours; Rudolf was unhorsed and nearly killed."
+    },
+    {
+      "title": "Hidden reserve",
+      "description": "Rudolf's concealed reserve struck the Bohemian flank, a move contemporaries thought unchivalrous. Ottokar's army broke, and the king was killed in the rout."
+    }
+  ],
+  "territorialChanges": "Austria, Styria and Carniola passed to the Habsburgs.",
+  "significance": "Rudolf gave Austria and Styria to his sons in 1282, founding the Habsburgs' power base. They ruled Austria for 640 years and rose to dominate central Europe. Bohemia passed to Ottokar's young son under a regency.",
+  "sources": [
+    {
+      "title": "Austrian Rhymed Chronicle (Steirische Reimchronik)",
+      "author": "Ottokar aus der Gaal",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of the Marchfeld",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle on the Marchfeld",
+      "url": "https://en.wikipedia.org/wiki/Battle_on_the_Marchfeld",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle on the Marchfeld"
+}

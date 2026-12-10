@@ -1,0 +1,145 @@
+{
+  "id": "battle-of-britain-1940",
+  "name": "Battle of Britain",
+  "date": {
+    "start": "1940-07-10",
+    "end": "1940-10-31",
+    "precision": "day",
+    "note": "British official dates."
+  },
+  "location": {
+    "lat": 51.3,
+    "lng": 0.5,
+    "place": "Skies over southern England",
+    "modernCountry": "United Kingdom",
+    "confidence": "low",
+    "note": "An air campaign over southern England and the Channel; the marker is approximate."
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "air",
+  "tier": 1,
+  "tierReason": "The RAF's defence of Britain defeated the Luftwaffe's attempt to win air superiority, ending the threat of a German invasion in 1940.",
+  "belligerents": {
+    "a": {
+      "name": "United Kingdom",
+      "parties": [
+        "Royal Air Force",
+        "Commonwealth, Polish, Czechoslovak and other airmen"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Luftwaffe",
+        "Italian air force"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Hugh Dowding"
+      },
+      {
+        "name": "Keith Park"
+      },
+      {
+        "name": "Trafford Leigh-Mallory"
+      }
+    ],
+    "b": [
+      {
+        "name": "Hermann Göring"
+      },
+      {
+        "name": "Albert Kesselring"
+      },
+      {
+        "name": "Hugo Sperrle"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 750–1,000 serviceable fighters at a time."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 2,500 serviceable aircraft at the start."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "Fighter Command lost 544 aircrew killed; Britain lost about 1,500 aircraft of all types."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 1,900 aircraft and about 2,500 aircrew killed."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive British victory"
+  },
+  "cause": "After the fall of France, Germany needed air superiority over the Channel and southern England to invade Britain.",
+  "summary": "The Luftwaffe tried to destroy the RAF to prepare an invasion of Britain. Guided by radar, British fighters attacked raid after raid. When Germany switched to bombing London in September, the RAF recovered and inflicted heavy losses, and the invasion was called off.",
+  "backstory": "Britain refused Hitler's peace offers in summer 1940. Germany prepared an invasion, Operation Sea Lion, which required destroying the RAF. Britain had a radar chain and a control system that directed its Hurricanes and Spitfires to meet incoming raids.",
+  "phases": [
+    {
+      "title": "Channel battles",
+      "time": "July",
+      "description": "The Luftwaffe attacked convoys and ports in the Channel."
+    },
+    {
+      "title": "Attack on the airfields",
+      "time": "August–early September",
+      "description": "Massed raids hit RAF airfields and radar stations, straining Fighter Command badly."
+    },
+    {
+      "title": "The Blitz begins",
+      "time": "7–15 September",
+      "description": "Germany switched to bombing London. On 15 September, now Battle of Britain Day, large daylight raids were beaten off with heavy losses."
+    },
+    {
+      "title": "Night bombing",
+      "time": "October",
+      "description": "Daylight raids gave way to night bombing; Sea Lion was postponed indefinitely."
+    }
+  ],
+  "significance": "The first major defeat of Hitler's forces. Britain remained in the war as a base for the later liberation of Europe. Churchill said of the pilots, 'Never in the field of human conflict was so much owed by so many to so few.' The Blitz on British cities continued until May 1941.",
+  "related": [
+    "dunkirk-1940"
+  ],
+  "sources": [
+    {
+      "title": "The Most Dangerous Enemy: A History of the Battle of Britain",
+      "author": "Stephen Bungay",
+      "year": 2000,
+      "type": "secondary"
+    },
+    {
+      "title": "The Battle of Britain: The Myth and the Reality",
+      "author": "Richard Overy",
+      "year": 2000,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Britain",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Britain",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Britain"
+}

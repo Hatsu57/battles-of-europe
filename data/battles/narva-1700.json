@@ -1,0 +1,120 @@
+{
+  "id": "narva-1700",
+  "name": "Battle of Narva (1700)",
+  "date": {
+    "start": "1700-11-30",
+    "precision": "day",
+    "note": "30 November 1700 (Gregorian); 20 November in the Swedish calendar, 19 November Old Style."
+  },
+  "location": {
+    "lat": 59.37,
+    "lng": 28.18,
+    "place": "Narva",
+    "modernCountry": "Estonia",
+    "confidence": "high"
+  },
+  "war": "Great Northern War",
+  "warId": "great-northern-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The 18-year-old Charles XII routed a Russian army several times his size, establishing his reputation and forcing Peter the Great to rebuild his army.",
+  "belligerents": {
+    "a": {
+      "name": "Swedish Empire",
+      "parties": [
+        "Swedish Empire"
+      ]
+    },
+    "b": {
+      "name": "Tsardom of Russia",
+      "parties": [
+        "Tsardom of Russia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Charles XII"
+      },
+      {
+        "name": "Carl Gustaf Rehnskiöld"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles Eugène de Croÿ (surrendered)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 10,500."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 35,000–40,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 650–700 killed and about 1,200 wounded, per Swedish records."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Several thousand killed or drowned; most of the rest surrendered and were released without arms."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Swedish victory"
+  },
+  "cause": "Peter the Great, allied with Denmark and Saxony against Sweden, besieged the Swedish fortress of Narva on the Baltic.",
+  "summary": "Charles XII attacked Peter the Great's much larger army in its siege lines at Narva during a snowstorm. Two Swedish columns broke through, the Russian army split and panicked, and most of it surrendered.",
+  "backstory": "In 1700 Denmark, Saxony–Poland and Russia attacked the young Charles XII, hoping to divide Sweden's Baltic empire. Charles forced Denmark out of the war within months, then shipped an army to Estonia. Peter's army was besieging Narva behind long lines of entrenchments. Peter left the camp the day before the battle, leaving command to the Duc de Croÿ.",
+  "phases": [
+    {
+      "title": "Approach",
+      "time": "30 November",
+      "description": "Charles's small army marched straight at the Russian lines, which were thinly spread over several kilometres."
+    },
+    {
+      "title": "Attack in the snowstorm",
+      "time": "Afternoon",
+      "description": "A snowstorm blew into the Russians' faces as two Swedish columns broke through the entrenchments."
+    },
+    {
+      "title": "Panic",
+      "description": "The Russian army split in two; many drowned when a bridge over the Narva river collapsed. The foreign officers surrendered, and the Russian wings capitulated overnight."
+    }
+  ],
+  "significance": "Charles XII turned against Poland–Saxony instead of pursuing the Russians, a choice that gave Peter time to rebuild his army along modern lines. Nine years later the reformed Russian army destroyed Charles's army at Poltava.",
+  "related": [
+    "poltava-1709"
+  ],
+  "sources": [
+    {
+      "title": "The Northern Wars: War, State and Society in Northeastern Europe, 1558–1721",
+      "author": "Robert I. Frost",
+      "year": 2000,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Narva",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Narva (1700)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Narva (1700)"
+}

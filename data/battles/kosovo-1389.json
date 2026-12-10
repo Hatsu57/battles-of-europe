@@ -1,0 +1,128 @@
+{
+  "id": "kosovo-1389",
+  "name": "Battle of Kosovo",
+  "date": {
+    "start": "1389-06-15",
+    "precision": "day",
+    "note": "15 June 1389 (Julian), St Vitus' Day (Vidovdan)."
+  },
+  "location": {
+    "lat": 42.72,
+    "lng": 21.1,
+    "place": "Kosovo Polje (Field of Blackbirds), near Pristina",
+    "modernCountry": "Kosovo",
+    "confidence": "high"
+  },
+  "war": "Serbian–Ottoman wars",
+  "warId": "serbian-ottoman-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Both rulers were killed; the battle exhausted Serbia, which soon became an Ottoman vassal, and is central to Serbian national memory.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    },
+    "b": {
+      "name": "Serbian and Bosnian forces",
+      "parties": [
+        "Moravian Serbia",
+        "Kingdom of Bosnia",
+        "District of Branković"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Murad I",
+        "fate": "killed"
+      },
+      {
+        "name": "Bayezid I"
+      }
+    ],
+    "b": [
+      {
+        "name": "Lazar Hrebeljanović",
+        "fate": "executed"
+      },
+      {
+        "name": "Vuk Branković"
+      },
+      {
+        "name": "Vlatko Vuković"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Heavy on both sides; no reliable figures."
+    }
+  },
+  "result": {
+    "winner": "none",
+    "outcome": "inconclusive",
+    "label": "Inconclusive; both rulers killed, long-term Ottoman gain"
+  },
+  "cause": "The Ottomans, expanding through the Balkans, invaded the lands of Prince Lazar of Serbia.",
+  "summary": "Sultan Murad I's army met Prince Lazar's Serbs and their Bosnian allies on the Field of Blackbirds. Murad was assassinated and Lazar captured and executed. Both armies withdrew, but Serbia was too weak to fight on.",
+  "backstory": "After their victory on the Maritsa in 1371 the Ottomans made many Balkan lords their vassals. Prince Lazar, the strongest remaining Serbian ruler, resisted with help from Bosnia. In 1389 Sultan Murad I led a large army into Kosovo.",
+  "phases": [
+    {
+      "title": "Opening clash",
+      "time": "15 June",
+      "description": "The Serbian heavy cavalry attacked and drove back the Ottoman left wing."
+    },
+    {
+      "title": "Death of the sultan",
+      "description": "Murad I was killed, according to tradition by the Serbian knight Miloš Obilić, who reached him by pretending to defect."
+    },
+    {
+      "title": "Ottoman counter-attack",
+      "description": "Murad's son Bayezid took command and counter-attacked. Lazar was captured and executed; Vuk Branković withdrew with his men, an act later legend turned into betrayal."
+    }
+  ],
+  "significance": "Lazar's son Stefan accepted Ottoman overlordship, and the Serbian state fell to the Ottomans by 1459. Through epic poetry and church tradition, Kosovo became the central myth of Serbian identity, with lasting political force into the 20th century.",
+  "sources": [
+    {
+      "title": "Kosovo: A Short History",
+      "author": "Noel Malcolm",
+      "year": 1998,
+      "type": "secondary"
+    },
+    {
+      "title": "Serbian Golgotha: Kosovo, 1389",
+      "author": "Thomas A. Emmert",
+      "year": 1990,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Kosovo",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Kosovo",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kosovo",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Kosovo"
+}

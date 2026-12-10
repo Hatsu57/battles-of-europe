@@ -1,0 +1,122 @@
+{
+  "id": "lake-peipus-1242",
+  "name": "Battle on the Ice",
+  "altNames": [
+    "Battle of Lake Peipus"
+  ],
+  "date": {
+    "start": "1242-04-05",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 58.25,
+    "lng": 27.5,
+    "place": "Frozen southern part of Lake Peipus",
+    "modernCountry": "Russia",
+    "confidence": "low",
+    "note": "The exact site on the lake (or its shore) is unknown; it lies on the modern Estonian–Russian border."
+  },
+  "war": "Northern Crusades",
+  "warId": "northern-crusades",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Alexander Nevsky's victory halted the eastward expansion of the Livonian crusaders into Novgorod and became a founding legend of Russian national history.",
+  "belligerents": {
+    "a": {
+      "name": "Novgorod Republic",
+      "parties": [
+        "Novgorod",
+        "Vladimir-Suzdal"
+      ]
+    },
+    "b": {
+      "name": "Livonian Order and allies",
+      "parties": [
+        "Livonian Order",
+        "Bishopric of Dorpat",
+        "Danish Estonia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Alexander Nevsky"
+      },
+      {
+        "name": "Andrey Yaroslavich"
+      }
+    ],
+    "b": [
+      {
+        "name": "Hermann of Dorpat"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Livonian Rhymed Chronicle: 20 brothers of the Order killed and 6 captured. Novgorod First Chronicle: 400 Germans killed and 50 captured, besides countless Estonians."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Novgorodian victory"
+  },
+  "cause": "The Livonian Order and the Bishop of Dorpat had seized Pskov and were raiding Novgorodian territory.",
+  "summary": "Alexander Nevsky drew the knights of the Livonian Order and their Estonian infantry onto the frozen Lake Peipus and defeated them. The crusaders' charge was surrounded and the survivors pursued across the ice.",
+  "backstory": "Crusading orders had conquered the pagan Baltic lands and were pressing on Orthodox Rus'. In 1240 the crusaders took Pskov. Novgorod recalled Prince Alexander, who had beaten the Swedes on the Neva in 1240. He retook Pskov early in 1242 and advanced into the bishopric of Dorpat.",
+  "phases": [
+    {
+      "title": "Withdrawal to the lake",
+      "time": "Early April",
+      "description": "After a skirmish Alexander pulled back onto the frozen lake, where the crusaders followed."
+    },
+    {
+      "title": "The wedge",
+      "time": "5 April",
+      "description": "The crusader knights, in a wedge with Estonian infantry, charged into the Novgorodian centre."
+    },
+    {
+      "title": "Encirclement and pursuit",
+      "description": "Attacked on the flanks, the crusader army broke and was pursued for about seven versts over the ice. The famous breaking ice appears only in much later tradition and in Eisenstein's 1938 film."
+    }
+  ],
+  "significance": "The crusaders made peace and gave up their conquests in Rus'; the border between Catholic Livonia and Orthodox Novgorod stayed broadly stable for centuries. The scale of the battle was modest, but Alexander was later canonised and the battle became a lasting national symbol in Russia.",
+  "sources": [
+    {
+      "title": "Novgorod First Chronicle, s.a. 1242",
+      "type": "primary"
+    },
+    {
+      "title": "Livonian Rhymed Chronicle",
+      "type": "primary"
+    },
+    {
+      "title": "The Northern Crusades",
+      "author": "Eric Christiansen",
+      "year": 1980,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle on the Ice",
+      "url": "https://en.wikipedia.org/wiki/Battle_on_the_Ice",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle on the Ice"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "szigetvar-1566",
+  "name": "Siege of Szigetvár",
+  "date": {
+    "start": "1566-08-06",
+    "end": "1566-09-08",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 46.05,
+    "lng": 17.8,
+    "place": "Szigetvár",
+    "modernCountry": "Hungary",
+    "confidence": "high"
+  },
+  "war": "Ottoman–Habsburg wars",
+  "warId": "ottoman-habsburg-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Suleiman the Magnificent died during the siege, and Nikola Zrinski's last stand delayed and ended his final campaign toward Vienna.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    },
+    "b": {
+      "name": "Habsburg Monarchy",
+      "parties": [
+        "Kingdom of Hungary",
+        "Kingdom of Croatia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Suleiman I (died during the siege)"
+      },
+      {
+        "name": "Sokollu Mehmed Pasha"
+      }
+    ],
+    "b": [
+      {
+        "name": "Nikola IV Zrinski",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Contemporary figures are very large and not reliable."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 2,300–3,000 defenders."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "medium",
+      "note": "Almost the entire garrison was killed."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "Ottoman victory at heavy cost"
+  },
+  "cause": "Suleiman launched his thirteenth campaign against the Habsburgs and turned aside to take the fortress of Szigetvár.",
+  "summary": "Suleiman the Magnificent besieged Zrinski's small garrison in Szigetvár for a month. The sultan died in his camp; days later Zrinski led a final sortie from the burning citadel and was killed with almost all his men.",
+  "backstory": "War with the Habsburgs had resumed. The aged Suleiman led a large army into Hungary. The Croatian ban Nikola Zrinski had raided an Ottoman camp at Siklós, and the sultan besieged his fortress of Szigetvár, which was protected by marshes and lakes.",
+  "phases": [
+    {
+      "title": "The town falls",
+      "time": "August",
+      "description": "The new and old towns were taken after heavy bombardment; the defenders withdrew into the citadel."
+    },
+    {
+      "title": "Death of the sultan",
+      "time": "6–7 September",
+      "description": "Suleiman died in his tent; Grand Vizier Sokollu Mehmed kept his death secret from the army."
+    },
+    {
+      "title": "Zrinski's sortie",
+      "time": "8 September",
+      "description": "With the citadel on fire, Zrinski led his last men out against the besiegers and was killed. A powder magazine exploded as the Ottomans entered."
+    }
+  ],
+  "significance": "The Ottoman army withdrew after the siege, and the war ended in 1568. Suleiman's death ended the era of great Ottoman conquests. Zrinski became a national hero to Croats and Hungarians; his great-grandson wrote the epic 'The Peril of Sziget'.",
+  "related": [
+    "vienna-1529"
+  ],
+  "sources": [
+    {
+      "title": "Osman's Dream: The Story of the Ottoman Empire, 1300–1923",
+      "author": "Caroline Finkel",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Szigetvár",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Szigetvár",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Szigetv%C3%A1r",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Siege of Szigetvár"
+}

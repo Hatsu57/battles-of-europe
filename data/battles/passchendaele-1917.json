@@ -1,0 +1,138 @@
+{
+  "id": "passchendaele-1917",
+  "name": "Battle of Passchendaele",
+  "altNames": [
+    "Third Battle of Ypres"
+  ],
+  "date": {
+    "start": "1917-07-31",
+    "end": "1917-11-10",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.9,
+    "lng": 3.02,
+    "place": "Ypres salient and Passchendaele ridge",
+    "modernCountry": "Belgium",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "A huge British offensive in the mud of Flanders that cost hundreds of thousands of lives for a few kilometres; a lasting symbol of the war's horror.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "British Empire",
+        "Canada",
+        "Australia",
+        "New Zealand",
+        "France"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Douglas Haig"
+      },
+      {
+        "name": "Hubert Gough"
+      },
+      {
+        "name": "Herbert Plumer"
+      },
+      {
+        "name": "Arthur Currie"
+      }
+    ],
+    "b": [
+      {
+        "name": "Crown Prince Rupprecht of Bavaria"
+      },
+      {
+        "name": "Friedrich Sixt von Armin"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Very large; dozens of divisions took part."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Very large; dozens of divisions took part."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "disputed",
+      "note": "Estimates range from about 240,000 to over 300,000 casualties."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Estimates range from about 220,000 to 400,000 casualties."
+    }
+  },
+  "result": {
+    "winner": "none",
+    "outcome": "inconclusive",
+    "label": "Inconclusive; limited Allied gains"
+  },
+  "cause": "Haig aimed to break out of the Ypres salient, capture the ridges and reach the German submarine bases on the Belgian coast.",
+  "summary": "Haig's offensive to break out of the Ypres salient bogged down in some of the worst mud of the war. Limited attacks in dry September weather succeeded, but the offensive went on into October rain until Canadians took the ruined village of Passchendaele.",
+  "backstory": "In 1917 the French army was weakened by mutinies after the failed Nivelle offensive, and Russia was collapsing. Haig believed a Flanders offensive could break the German line. The Messines Ridge was taken in June with huge mines, but the main attack did not begin until 31 July.",
+  "phases": [
+    {
+      "title": "Gough's attacks",
+      "time": "31 July–August",
+      "description": "The opening attack made some gains, then heavy rain turned the shell-torn, drained-out ground into a swamp. Attacks in August failed."
+    },
+    {
+      "title": "Plumer's bite and hold",
+      "time": "20 September–4 October",
+      "description": "In dry weather Plumer's limited attacks at Menin Road, Polygon Wood and Broodseinde took ground with careful artillery support."
+    },
+    {
+      "title": "Passchendaele",
+      "time": "October–10 November",
+      "description": "Rain returned. Attacks continued through deep mud until Canadian troops took the ruins of Passchendaele village."
+    }
+  ],
+  "significance": "The British gained about 8 km and the Passchendaele ridge, which they gave up in the German offensive of 1918. The battle damaged Haig's reputation and Lloyd George's trust in him. The mud of Passchendaele became an enduring image of the Western Front.",
+  "related": [
+    "ypres-1914",
+    "somme-1916"
+  ],
+  "sources": [
+    {
+      "title": "Passchendaele: The Untold Story",
+      "author": "Robin Prior and Trevor Wilson",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Passchendaele",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Passchendaele",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Passchendaele",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Passchendaele"
+}

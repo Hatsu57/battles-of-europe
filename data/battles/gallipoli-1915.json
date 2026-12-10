@@ -1,0 +1,145 @@
+{
+  "id": "gallipoli-1915",
+  "name": "Gallipoli campaign",
+  "altNames": [
+    "Battle of Gallipoli",
+    "Dardanelles campaign"
+  ],
+  "date": {
+    "start": "1915-04-25",
+    "end": "1916-01-09",
+    "precision": "day",
+    "note": "From the main landings to the final evacuation; the naval attack on the Dardanelles began in February 1915."
+  },
+  "location": {
+    "lat": 40.2,
+    "lng": 26.3,
+    "place": "Gallipoli peninsula, Dardanelles",
+    "modernCountry": "Turkey",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "amphibious",
+  "tier": 1,
+  "tierReason": "The Allied attempt to knock the Ottoman Empire out of the war failed at great cost; it shaped the national identities of Australia, New Zealand and modern Turkey.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire",
+        "German officers"
+      ]
+    },
+    "b": {
+      "name": "Allies",
+      "parties": [
+        "British Empire",
+        "Australia",
+        "New Zealand",
+        "France",
+        "India",
+        "Newfoundland"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Otto Liman von Sanders"
+      },
+      {
+        "name": "Mustafa Kemal"
+      },
+      {
+        "name": "Esat Pasha"
+      }
+    ],
+    "b": [
+      {
+        "name": "Sir Ian Hamilton"
+      },
+      {
+        "name": "Sir Charles Monro"
+      },
+      {
+        "name": "John de Robeck"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied; up to about 300,000 over the campaign."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 480,000–490,000 served over the campaign."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Very heavy: roughly 250,000 casualties on each side, including sickness; about 44,000–56,000 Allied and 56,000–87,000 Ottoman dead."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Ottoman victory"
+  },
+  "cause": "The Allies tried to force the Dardanelles, take Constantinople and open a supply route to Russia; after the naval attack failed, troops were landed on the Gallipoli peninsula.",
+  "summary": "After a failed naval attack, Allied troops landed on the Gallipoli peninsula to clear the way to Constantinople. Ottoman forces, with Mustafa Kemal prominent, held them to narrow beachheads, and after eight months of costly stalemate the Allies evacuated.",
+  "backstory": "Winston Churchill, First Lord of the Admiralty, championed a naval attack on the Dardanelles. On 18 March 1915 an Anglo-French fleet lost several battleships to mines and withdrew. The Allies then decided to land an army to clear the peninsula's forts. The Ottomans, advised by the German general Liman von Sanders, used the delay to prepare.",
+  "phases": [
+    {
+      "title": "Landings",
+      "time": "25 April 1915",
+      "description": "British troops landed at Cape Helles and Anzac troops at what became Anzac Cove, under heavy fire. Mustafa Kemal's counter-attacks kept the Anzacs to a narrow beachhead."
+    },
+    {
+      "title": "Stalemate",
+      "time": "May–July",
+      "description": "Attacks at Krithia and the Ottoman counter-offensive at Anzac failed with heavy losses; trench warfare set in, with heat, flies and dysentery."
+    },
+    {
+      "title": "August offensive",
+      "time": "6–21 August",
+      "description": "New landings at Suvla Bay and an attack on the Sari Bair heights failed after initial success."
+    },
+    {
+      "title": "Evacuation",
+      "time": "December 1915–January 1916",
+      "description": "The Allies evacuated Anzac and Suvla, then Helles, with almost no losses."
+    }
+  ],
+  "significance": "The Ottoman Empire stayed in the war and Russia remained isolated. Churchill was forced from the Admiralty. Anzac Day, 25 April, became the national day of remembrance in Australia and New Zealand, while Mustafa Kemal's fame helped him found the Republic of Turkey.",
+  "sources": [
+    {
+      "title": "Gallipoli: The Ottoman Campaign",
+      "author": "Edward J. Erickson",
+      "year": 2010,
+      "type": "secondary"
+    },
+    {
+      "title": "Gallipoli",
+      "author": "Les Carlyon",
+      "year": 2001,
+      "type": "secondary"
+    },
+    {
+      "title": "Gallipoli Campaign",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Gallipoli campaign",
+      "url": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Gallipoli campaign"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "gravelines-1588",
+  "name": "Battle of Gravelines",
+  "altNames": [
+    "Defeat of the Spanish Armada"
+  ],
+  "date": {
+    "start": "1588-08-08",
+    "precision": "day",
+    "note": "8 August 1588 (Gregorian); 29 July in the Julian calendar then used in England."
+  },
+  "location": {
+    "lat": 51.05,
+    "lng": 2.05,
+    "place": "Off Gravelines, Flanders coast",
+    "modernCountry": "France",
+    "confidence": "medium",
+    "note": "Fought at sea off the French–Flemish coast."
+  },
+  "war": "Anglo-Spanish War (1585–1604)",
+  "warId": "anglo-spanish-war-1585",
+  "type": "naval",
+  "tier": 1,
+  "tierReason": "The decisive fight against the Spanish Armada; it ended Philip II's plan to invade England.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of England",
+      "parties": [
+        "England",
+        "Dutch Republic (blockading Flanders)"
+      ]
+    },
+    "b": {
+      "name": "Spanish Armada",
+      "parties": [
+        "Spain",
+        "Portugal"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Charles Howard, Lord Howard of Effingham"
+      },
+      {
+        "name": "Francis Drake"
+      },
+      {
+        "name": "John Hawkins"
+      },
+      {
+        "name": "Martin Frobisher"
+      }
+    ],
+    "b": [
+      {
+        "name": "Alonso Pérez de Guzmán, Duke of Medina Sidonia"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 150–200 English ships were at sea against the Armada, most of them small."
+    },
+    "b": {
+      "low": 130,
+      "high": 130,
+      "kind": "ships",
+      "note": "The Armada sailed with about 130 ships.",
+      "confidence": "medium"
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "No English ships lost in battle; many sailors died of disease afterwards."
+    },
+    "b": {
+      "confidence": "medium",
+      "note": "At Gravelines several Spanish ships were lost or driven aground; about a third of the Armada was lost during the whole campaign, mostly to storms on the voyage home."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive English victory"
+  },
+  "cause": "Philip II sent the Armada to escort the Duke of Parma's army from Flanders across the Channel to invade England.",
+  "summary": "English fireships broke the Armada's formation off Calais, and the next day the English fleet attacked the scattered Spanish ships off Gravelines. The wind then drove the Armada north, and many ships were wrecked on the long voyage home round Scotland and Ireland.",
+  "backstory": "Elizabeth I supported the Dutch revolt against Spain and English privateers raided Spanish shipping. After the execution of Mary Queen of Scots in 1587, Philip II launched the 'Enterprise of England'. The Armada sailed up the Channel in a tight crescent, harassed by English ships, and anchored off Calais on 6 August to meet Parma, who was not ready.",
+  "phases": [
+    {
+      "title": "Fireships",
+      "time": "Night of 7–8 August",
+      "description": "The English sent eight burning ships into the anchored Armada; the Spanish ships cut their cables and scattered."
+    },
+    {
+      "title": "Gravelines",
+      "time": "8 August",
+      "description": "The English attacked the scattered Spanish ships at close range for about nine hours, sinking or disabling several."
+    },
+    {
+      "title": "Wind and storms",
+      "time": "August–October",
+      "description": "A south-westerly wind drove the Armada into the North Sea. It returned to Spain around Scotland and Ireland, losing many ships to storms and wrecks."
+    }
+  ],
+  "significance": "England was saved from invasion and Elizabeth's prestige reached its height. The war continued until 1604 and Spain rebuilt its navy, but the defeat helped secure the Dutch Republic and Protestant England, and became a lasting part of English national myth.",
+  "sources": [
+    {
+      "title": "The Defeat of the Spanish Armada",
+      "author": "Garrett Mattingly",
+      "year": 1959,
+      "type": "secondary"
+    },
+    {
+      "title": "The Spanish Armada",
+      "author": "Colin Martin and Geoffrey Parker",
+      "year": 1988,
+      "type": "secondary"
+    },
+    {
+      "title": "Spanish Armada",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Gravelines (1588)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gravelines_(1588)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Gravelines (1588)"
+}

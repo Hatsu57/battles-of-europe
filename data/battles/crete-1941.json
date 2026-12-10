@@ -1,0 +1,126 @@
+{
+  "id": "crete-1941",
+  "name": "Battle of Crete",
+  "date": {
+    "start": "1941-05-20",
+    "end": "1941-06-01",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 35.52,
+    "lng": 23.85,
+    "place": "Maleme, Chania, Heraklion and Rethymno, Crete",
+    "modernCountry": "Greece",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first mainly airborne invasion in history captured Crete, but German paratroop losses were so heavy that Hitler never again used them in a large airborne operation.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany",
+        "Italy"
+      ]
+    },
+    "b": {
+      "name": "Allies",
+      "parties": [
+        "United Kingdom",
+        "Australia",
+        "New Zealand",
+        "Greece",
+        "Cretan civilians"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Kurt Student"
+      },
+      {
+        "name": "Alexander Löhr"
+      },
+      {
+        "name": "Julius Ringel"
+      }
+    ],
+    "b": [
+      {
+        "name": "Bernard Freyberg"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 22,000–29,000 airborne and mountain troops."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 40,000 British and Commonwealth troops and about 10,000 Greek."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 4,000 killed and missing and over 2,500 wounded; many transport aircraft lost."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 3,500 killed and some 17,000 captured; the Royal Navy lost 3 cruisers and 6 destroyers."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "German victory"
+  },
+  "cause": "After conquering Greece, Germany invaded Crete to deny it to the British as an air base and secure the Aegean.",
+  "summary": "German paratroopers dropped onto Crete and suffered terrible losses, but they took the airfield at Maleme after a mistaken withdrawal and flew in reinforcements. The British, Commonwealth and Greek defenders retreated over the mountains and many were evacuated by sea.",
+  "backstory": "German forces overran Yugoslavia and Greece in April 1941, and British and Commonwealth troops evacuated to Crete. British codebreakers gave warning of the airborne attack, and General Freyberg's forces were deployed around the airfields, but they had few heavy weapons and little air cover.",
+  "phases": [
+    {
+      "title": "The drop",
+      "time": "20 May",
+      "description": "German paratroopers dropped around Maleme, Chania, Rethymno and Heraklion and suffered terrible losses; many were killed in the air or as they landed."
+    },
+    {
+      "title": "Maleme airfield",
+      "time": "21–22 May",
+      "description": "A New Zealand battalion withdrew from Hill 107 above Maleme in the night; the Germans took the airfield and flew in mountain troops."
+    },
+    {
+      "title": "Retreat and evacuation",
+      "time": "26 May–1 June",
+      "description": "The defenders retreated over the mountains to Sphakia, from where the Royal Navy evacuated about 16,000 men under heavy air attack."
+    }
+  ],
+  "significance": "Germany held Crete until 1945, facing a long Cretan resistance and brutal reprisals. The paratroop losses convinced Hitler that large airborne operations were too costly, while the Allies, impressed, expanded their own airborne forces.",
+  "sources": [
+    {
+      "title": "Crete: The Battle and the Resistance",
+      "author": "Antony Beevor",
+      "year": 1991,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Crete",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Crete",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Crete"
+}

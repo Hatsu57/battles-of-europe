@@ -1,0 +1,121 @@
+{
+  "id": "zenta-1697",
+  "name": "Battle of Zenta",
+  "date": {
+    "start": "1697-09-11",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.93,
+    "lng": 20.08,
+    "place": "Senta (Zenta), on the Tisza",
+    "modernCountry": "Serbia",
+    "confidence": "high"
+  },
+  "war": "Great Turkish War",
+  "warId": "great-turkish-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Prince Eugene destroyed the Ottoman army under Sultan Mustafa II, forcing the Peace of Karlowitz and the Ottoman cession of Hungary.",
+  "belligerents": {
+    "a": {
+      "name": "Habsburg Monarchy",
+      "parties": [
+        "Holy Roman Empire"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Prince Eugene of Savoy"
+      }
+    ],
+    "b": [
+      {
+        "name": "Mustafa II"
+      },
+      {
+        "name": "Elmas Mehmed Pasha",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 50,000; uncertain."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Contemporary estimates vary widely."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "A few hundred killed."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Contemporary reports put Ottoman losses at 25,000–30,000, many drowned in the Tisza, including the Grand Vizier."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Habsburg victory"
+  },
+  "cause": "Sultan Mustafa II led an army north to retake Hungary; Prince Eugene caught it crossing the Tisza.",
+  "summary": "Prince Eugene caught the Ottoman army half across the Tisza at Zenta. In a two-hour evening attack he stormed the bridgehead, cut off the bridge and destroyed the trapped troops while Sultan Mustafa II watched from the far bank.",
+  "backstory": "After the relief of Vienna in 1683, the Holy League recaptured Buda (1686) and most of Hungary. Mustafa II took the field in person to reverse the losses. The young Prince Eugene, newly given command in Hungary, followed the Ottoman army along the Tisza and caught it at Zenta, with the sultan and cavalry across the river and the infantry still on the near bank.",
+  "phases": [
+    {
+      "title": "Forced march",
+      "time": "11 September",
+      "description": "Eugene marched hard and reached Zenta in the late afternoon, about two hours before sunset."
+    },
+    {
+      "title": "Assault on the bridgehead",
+      "description": "The imperial army attacked the Ottoman entrenchments on the west bank in a crescent; cavalry got along the riverbank behind them and cut off the bridge."
+    },
+    {
+      "title": "Massacre at the river",
+      "time": "Evening",
+      "description": "The trapped Ottoman infantry was destroyed. The sultan watched from the far bank before fleeing."
+    }
+  ],
+  "territorialChanges": "Treaty of Karlowitz, 1699: Hungary and Transylvania to Austria; the Peloponnese and Dalmatian lands to Venice; Podolia to Poland.",
+  "significance": "The Ottomans sought peace. By the Treaty of Karlowitz (1699) they ceded Hungary (except the Banat) and Transylvania to the Habsburgs, and made other cessions to Venice and Poland. It was the first time the Ottomans ceded large lands to Christian powers, marking the start of their long retreat from Europe. Eugene became Europe's most famous general.",
+  "related": [
+    "vienna-1683"
+  ],
+  "sources": [
+    {
+      "title": "Prince Eugene of Savoy",
+      "author": "Derek McKay",
+      "year": 1977,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Zenta",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Zenta",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Zenta",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Zenta"
+}

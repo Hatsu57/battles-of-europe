@@ -1,0 +1,135 @@
+{
+  "id": "berezina-1812",
+  "name": "Battle of the Berezina",
+  "date": {
+    "start": "1812-11-26",
+    "end": "1812-11-29",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 54.33,
+    "lng": 28.35,
+    "place": "Studzianka, on the Berezina river",
+    "modernCountry": "Belarus",
+    "confidence": "high"
+  },
+  "war": "French invasion of Russia",
+  "warId": "french-invasion-of-russia",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Napoleon's army escaped encirclement over improvised bridges, but at catastrophic cost; the crossing became a byword for disaster.",
+  "belligerents": {
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "Grande Armée"
+      ]
+    },
+    "b": {
+      "name": "Russian Empire",
+      "parties": [
+        "Russian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Jean Baptiste Eblé"
+      },
+      {
+        "name": "Nicolas Oudinot"
+      },
+      {
+        "name": "Claude Victor"
+      }
+    ],
+    "b": [
+      {
+        "name": "Pavel Chichagov"
+      },
+      {
+        "name": "Peter Wittgenstein"
+      },
+      {
+        "name": "Mikhail Kutuzov"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 40,000–50,000 combatants, followed by tens of thousands of stragglers and civilians."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 60,000–75,000 directly engaged."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "disputed",
+      "note": "Very heavy; estimates of soldiers and stragglers lost range widely, into the tens of thousands."
+    }
+  },
+  "result": {
+    "winner": "none",
+    "outcome": "inconclusive",
+    "label": "French escape with catastrophic losses"
+  },
+  "cause": "Retreating from Moscow, Napoleon found the bridge at Borisov destroyed and three Russian armies converging to trap him on the Berezina.",
+  "summary": "Trapped on the Berezina by three Russian armies, Napoleon's engineers built two bridges in freezing water while rearguards held the Russians off on both banks. The army escaped, but tens of thousands of soldiers and stragglers were killed, drowned or captured.",
+  "backstory": "The Grande Armée had abandoned Moscow in October and retreated through hunger, cold and Cossack attacks. Admiral Chichagov's army took Borisov and burned its bridge, while Wittgenstein closed in from the north and Kutuzov followed. A thaw had made the river impassable on ice.",
+  "phases": [
+    {
+      "title": "Feint and bridges",
+      "time": "25–26 November",
+      "description": "Napoleon feinted south of Borisov while General Eblé's Dutch pontonniers, standing in the icy water, built two bridges at Studzianka."
+    },
+    {
+      "title": "Fighting on both banks",
+      "time": "27–28 November",
+      "description": "Oudinot and Ney held off Chichagov on the west bank while Victor's rearguard fought Wittgenstein on the east bank."
+    },
+    {
+      "title": "The bridges burn",
+      "time": "29 November, morning",
+      "description": "The bridges were burned to stop the Russians, stranding thousands of stragglers and civilians on the east bank."
+    }
+  ],
+  "significance": "Napoleon and his core army escaped capture, but the Grande Armée effectively ceased to exist; only a small fraction of the half-million men who invaded Russia returned. In French, 'c'est la Bérézina' still means a total disaster.",
+  "related": [
+    "borodino-1812"
+  ],
+  "sources": [
+    {
+      "title": "1812: Napoleon's Fatal March on Moscow",
+      "author": "Adam Zamoyski",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Russia Against Napoleon",
+      "author": "Dominic Lieven",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Berezina River",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Berezina",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berezina",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Berezina"
+}

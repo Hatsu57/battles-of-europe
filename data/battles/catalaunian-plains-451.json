@@ -1,38 +1,146 @@
 {
   "id": "catalaunian-plains-451",
   "name": "Battle of the Catalaunian Plains",
-  "altNames": ["Battle of Châlons", "Battle of the Locus Mauriacus"],
-  "date": { "start": "0451-06-20", "precision": "approx", "note": "Traditional date of 20 June 451; some historians place it in September." },
-  "location": { "lat": 48.83, "lng": 4.2, "place": "Catalaunian Plains, Champagne", "modernCountry": "France", "confidence": "low", "note": "The site is unknown; proposals lie between Châlons-en-Champagne and Troyes." },
+  "altNames": [
+    "Battle of Châlons",
+    "Battle of the Locus Mauriacus"
+  ],
+  "date": {
+    "start": "0451-06-20",
+    "precision": "approx",
+    "note": "Traditional date of 20 June 451; some historians place it in September."
+  },
+  "location": {
+    "lat": 48.83,
+    "lng": 4.2,
+    "place": "Catalaunian Plains, Champagne",
+    "modernCountry": "France",
+    "confidence": "low",
+    "note": "The site is unknown; proposals lie between Châlons-en-Champagne and Troyes."
+  },
   "war": "Hunnic invasion of Gaul",
   "warId": "hunnic-invasion-gaul-451",
   "type": "land",
   "tier": 1,
   "tierReason": "The last great campaign of the Western Roman army; it forced Attila to abandon his invasion of Gaul.",
   "belligerents": {
-    "a": { "name": "Romans and Visigoths", "parties": ["Western Roman Empire", "Visigoths", "Alans", "Franks", "Burgundians"] },
-    "b": { "name": "Huns and allies", "parties": ["Hunnic Empire", "Ostrogoths", "Gepids"] }
+    "a": {
+      "name": "Romans and Visigoths",
+      "parties": [
+        "Western Roman Empire",
+        "Visigoths",
+        "Alans",
+        "Franks",
+        "Burgundians"
+      ]
+    },
+    "b": {
+      "name": "Huns and allies",
+      "parties": [
+        "Hunnic Empire",
+        "Ostrogoths",
+        "Gepids"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "Flavius Aetius" }, { "name": "Theodoric I", "fate": "killed" }, { "name": "Thorismund" }, { "name": "Sangiban" }],
-    "b": [{ "name": "Attila" }, { "name": "Valamir" }, { "name": "Ardaric" }]
+    "a": [
+      {
+        "name": "Flavius Aetius"
+      },
+      {
+        "name": "Theodoric I",
+        "fate": "killed"
+      },
+      {
+        "name": "Thorismund"
+      },
+      {
+        "name": "Sangiban"
+      }
+    ],
+    "b": [
+      {
+        "name": "Attila"
+      },
+      {
+        "name": "Valamir"
+      },
+      {
+        "name": "Ardaric"
+      }
+    ]
   },
   "strength": {
-    "a": { "confidence": "unknown", "note": "No reliable figures." },
-    "b": { "confidence": "unknown", "note": "No reliable figures." }
+    "a": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    }
   },
   "casualties": {
-    "total": { "confidence": "unknown", "note": "Jordanes gives 165,000 dead, a number modern historians reject as impossible. Real losses are unknown." }
+    "total": {
+      "confidence": "unknown",
+      "note": "Jordanes gives 165,000 dead, a number modern historians reject as impossible. Real losses are unknown."
+    }
   },
-  "result": { "winner": "a", "outcome": "victory", "label": "Roman–Visigothic tactical victory; Attila withdraws" },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Roman–Visigothic tactical victory; Attila withdraws"
+  },
   "cause": "Attila invaded Gaul in 451; Aetius assembled a coalition of Romans and Germanic federates to relieve Orléans and confront him.",
   "summary": "After the Huns' siege of Orléans failed, Attila withdrew east and turned to fight. The Visigoths took a dominating ridge and broke the Hunnic attack, but their king Theodoric was killed. Attila retreated into his fortified wagon laager; Aetius let him leave Gaul rather than destroy him, perhaps to keep the Huns as a counterweight to the Visigoths.",
+  "backstory": "Attila had united the Huns and their subject peoples into a great power north of the Danube and extracted huge tributes from Constantinople. In 451 he turned west and invaded Gaul, burning Metz and besieging Orléans. The Roman general Aetius, who had long used Hunnic mercenaries himself, persuaded the Visigothic king Theodoric I to join him.",
+  "phases": [
+    {
+      "title": "Orléans relieved",
+      "time": "June 451",
+      "description": "The approach of Aetius and the Visigoths forced Attila to abandon the siege of Orléans and withdraw east."
+    },
+    {
+      "title": "The ridge",
+      "time": "c. 20 June",
+      "description": "The armies fought for a ridge on the plain; the Romans and Visigoths took it first."
+    },
+    {
+      "title": "Death of Theodoric",
+      "description": "Theodoric was killed, but the Visigoths under his son Thorismund drove back the Huns, who withdrew into their wagon laager. Attila is said to have built a funeral pyre of saddles in case of defeat."
+    },
+    {
+      "title": "Withdrawal",
+      "description": "Aetius allowed the Huns to retreat, perhaps to keep them as a counterweight to the Visigoths. Attila invaded Italy the next year."
+    }
+  ],
   "significance": "The battle ended Attila's campaign in Gaul. He invaded Italy the next year, but died in 453 and his empire fell apart soon after. It was the last major victory of a Western Roman general in Gaul.",
   "sources": [
-    { "title": "Getica (The Origin and Deeds of the Goths), 36–41", "author": "Jordanes", "type": "primary" },
-    { "title": "The Fall of the Roman Empire: A New History", "author": "Peter Heather", "year": 2005, "type": "secondary" },
-    { "title": "Battle of the Catalaunian Plains", "url": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains", "type": "reference" }
+    {
+      "title": "Getica (The Origin and Deeds of the Goths), 36–41",
+      "author": "Jordanes",
+      "type": "primary"
+    },
+    {
+      "title": "The Fall of the Roman Empire: A New History",
+      "author": "Peter Heather",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Catalaunian Plains",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "unknown", "note": "Date, site and numbers are all uncertain." },
-  "wikipedia": "Battle of the Catalaunian Plains"
+  "confidence": {
+    "figures": "unknown",
+    "note": "Date, site and numbers are all uncertain."
+  },
+  "wikipedia": "Battle of the Catalaunian Plains",
+  "related": [
+    "adrianople-378",
+    "nedao-454"
+  ]
 }

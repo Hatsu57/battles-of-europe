@@ -1,0 +1,134 @@
+{
+  "id": "warsaw-uprising-1944",
+  "name": "Warsaw Uprising",
+  "date": {
+    "start": "1944-08-01",
+    "end": "1944-10-02",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 52.235,
+    "lng": 21.01,
+    "place": "Warsaw",
+    "modernCountry": "Poland",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest single armed resistance action in occupied Europe; its suppression killed some 150,000–200,000 civilians and led to the city's systematic destruction.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    },
+    "b": {
+      "name": "Polish Home Army",
+      "parties": [
+        "Armia Krajowa",
+        "Polish civilians"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Erich von dem Bach-Zelewski"
+      },
+      {
+        "name": "Heinz Reinefarth"
+      },
+      {
+        "name": "Oskar Dirlewanger"
+      }
+    ],
+    "b": [
+      {
+        "name": "Tadeusz Bór-Komorowski"
+      },
+      {
+        "name": "Antoni Chruściel"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Several German security, police and army units; numbers varied."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 20,000–50,000 insurgents, many poorly armed."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "disputed",
+      "note": "Estimates vary widely, from a few thousand to over 10,000 casualties."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "About 15,000–16,000 insurgents killed and about 150,000–200,000 civilians killed."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "German victory; uprising crushed"
+  },
+  "cause": "As the Red Army approached Warsaw, the Polish Home Army rose to liberate the capital before the Soviets arrived.",
+  "summary": "The Polish Home Army rose against the German occupiers as the Red Army reached the Vistula. For 63 days insurgents and civilians fought street by street. The Germans crushed the uprising with mass killings of civilians, then expelled the population and razed the city.",
+  "backstory": "The Polish government-in-exile in London wanted Warsaw freed by Poles to strengthen its claim against Soviet plans to install a communist government. With Soviet troops on the Vistula after Bagration, and Soviet radio calling for a rising, the Home Army began the uprising on 1 August.",
+  "phases": [
+    {
+      "title": "The rising",
+      "time": "1–4 August",
+      "description": "The Home Army took much of the city centre but failed to capture bridges, airfields or key German positions."
+    },
+    {
+      "title": "Wola massacre",
+      "time": "5–12 August",
+      "description": "German units, including the Dirlewanger and Kaminski brigades, massacred tens of thousands of civilians in the Wola and Ochota districts."
+    },
+    {
+      "title": "District by district",
+      "time": "August–September",
+      "description": "The Germans retook the Old Town and other districts; insurgents moved through the sewers. Allied supply flights from Italy were costly and limited, and the Red Army did not intervene in strength."
+    },
+    {
+      "title": "Capitulation",
+      "time": "2 October",
+      "description": "The Home Army surrendered and its fighters were treated as prisoners of war. The population was expelled and Warsaw was systematically demolished."
+    }
+  ],
+  "significance": "The Home Army was broken, weakening Polish resistance to Soviet control. About 85% of the left-bank city was destroyed by early 1945. The Soviet failure to help, and the Western powers' limited support, became bitter points in Polish memory. The uprising is commemorated every 1 August.",
+  "related": [
+    "bagration-1944",
+    "vistula-oder-1945"
+  ],
+  "sources": [
+    {
+      "title": "Rising '44: The Battle for Warsaw",
+      "author": "Norman Davies",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Warsaw Uprising",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Warsaw Uprising",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Warsaw Uprising"
+}

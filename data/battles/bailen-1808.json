@@ -1,0 +1,125 @@
+{
+  "id": "bailen-1808",
+  "name": "Battle of Bailén",
+  "date": {
+    "start": "1808-07-16",
+    "end": "1808-07-19",
+    "precision": "day",
+    "note": "Fighting on 16–19 July; Dupont signed the capitulation on 22 July."
+  },
+  "location": {
+    "lat": 38.09,
+    "lng": -3.78,
+    "place": "Bailén, Jaén",
+    "modernCountry": "Spain",
+    "confidence": "high"
+  },
+  "war": "Peninsular War",
+  "warId": "peninsular-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first surrender of a whole Napoleonic army in the field, it shattered the myth of French invincibility and encouraged resistance across Europe.",
+  "belligerents": {
+    "a": {
+      "name": "Spain",
+      "parties": [
+        "Spain"
+      ]
+    },
+    "b": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Francisco Javier Castaños"
+      },
+      {
+        "name": "Theodor von Reding"
+      }
+    ],
+    "b": [
+      {
+        "name": "Pierre Dupont de l'Étang (surrendered)"
+      },
+      {
+        "name": "Dominique Vedel"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 30,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 20,000 in the two French forces."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 1,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 2,000 killed and wounded; about 17,000 surrendered."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Spanish victory"
+  },
+  "cause": "After Napoleon installed his brother Joseph as King of Spain, Spain rose in revolt; Dupont's corps had marched into Andalusia and sacked Córdoba.",
+  "summary": "Dupont's French corps, isolated in the Andalusian summer, was cut off between Spanish armies at Bailén. After failed attacks in intense heat, Dupont surrendered his whole force.",
+  "backstory": "In 1808 Napoleon forced the Spanish royal family to abdicate and made Joseph Bonaparte king. Spain rose in revolt in May. Dupont's corps marched south into Andalusia, sacking Córdoba, but became isolated in the summer heat as Spanish armies gathered.",
+  "phases": [
+    {
+      "title": "Divided armies",
+      "time": "16–18 July",
+      "description": "Dupont and Vedel's divisions became separated; Reding's Spanish troops occupied Bailén between them."
+    },
+    {
+      "title": "Attacks in the heat",
+      "time": "19 July",
+      "description": "Dupont repeatedly attacked Reding's position to break through, in intense heat and without water, and failed. Castaños' army arrived behind him."
+    },
+    {
+      "title": "Capitulation",
+      "time": "22 July",
+      "description": "Surrounded and with no water, Dupont surrendered, including Vedel's troops. Most prisoners were held on the island of Cabrera, where many died."
+    }
+  ],
+  "significance": "Joseph Bonaparte fled Madrid, and the French withdrew behind the Ebro, bringing Napoleon himself to Spain with a large army. Across Europe, and especially in Austria, the news showed that French armies could be beaten, encouraging the war of 1809.",
+  "related": [
+    "vitoria-1813"
+  ],
+  "sources": [
+    {
+      "title": "The Peninsular War: A New History",
+      "author": "Charles Esdaile",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Bailén",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Bailén",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bail%C3%A9n",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Bailén"
+}

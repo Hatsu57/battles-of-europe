@@ -1,0 +1,132 @@
+{
+  "id": "bannockburn-1314",
+  "name": "Battle of Bannockburn",
+  "date": {
+    "start": "1314-06-23",
+    "end": "1314-06-24",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 56.09,
+    "lng": -3.92,
+    "place": "Bannockburn, near Stirling",
+    "modernCountry": "United Kingdom",
+    "confidence": "high"
+  },
+  "war": "First War of Scottish Independence",
+  "warId": "first-war-of-scottish-independence",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Robert the Bruce's victory over Edward II secured his kingship and the independence of Scotland.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Scotland",
+      "parties": [
+        "Kingdom of Scotland"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Robert the Bruce"
+      },
+      {
+        "name": "Edward Bruce"
+      },
+      {
+        "name": "Thomas Randolph"
+      },
+      {
+        "name": "James Douglas"
+      }
+    ],
+    "b": [
+      {
+        "name": "Edward II"
+      },
+      {
+        "name": "Gilbert de Clare, Earl of Gloucester",
+        "fate": "killed"
+      },
+      {
+        "name": "Henry de Bohun",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Modern estimates generally 5,000–10,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Modern estimates generally 15,000–20,000 or more."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Heavy, including many knights and the Earl of Gloucester; no reliable total."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Scottish victory"
+  },
+  "cause": "Edward II led a large army north to relieve Stirling Castle, whose English garrison had agreed to surrender if not relieved by midsummer 1314.",
+  "summary": "Robert the Bruce chose ground where Edward II's large army was hemmed in by streams and bog. On the second day the Scottish spearmen advanced and crushed the English cavalry, and the English army fled in confusion.",
+  "backstory": "Robert the Bruce had seized the Scottish crown in 1306 and slowly recovered the country, castle by castle. By 1314 Stirling was one of the few English-held strongholds left. Its commander agreed to surrender if no English army came within three leagues by 24 June. Edward II brought the largest army England had sent into Scotland.",
+  "phases": [
+    {
+      "title": "Bohun's charge",
+      "time": "23 June",
+      "description": "The English knight Henry de Bohun charged at Bruce, who killed him with a single axe-blow. An English cavalry attempt to get round to Stirling was beaten off by Randolph's schiltrom."
+    },
+    {
+      "title": "Night by the Bannock",
+      "time": "Night of 23–24 June",
+      "description": "The English army camped on boggy ground between the Bannock Burn and the Forth."
+    },
+    {
+      "title": "Schiltroms advance",
+      "time": "24 June",
+      "description": "The Scottish spear formations advanced and pinned the English cavalry against the streams. The English archers were scattered by Scottish horse; the army collapsed and many drowned in the Bannock Burn. Edward escaped to Dunbar."
+    }
+  ],
+  "significance": "Bruce's position in Scotland became unassailable, though war went on for years. The Declaration of Arbroath (1320) asserted Scottish independence, and England recognised it in the Treaty of Edinburgh–Northampton (1328).",
+  "sources": [
+    {
+      "title": "The Bruce",
+      "author": "John Barbour",
+      "type": "primary"
+    },
+    {
+      "title": "Vita Edwardi Secundi",
+      "type": "primary"
+    },
+    {
+      "title": "Robert Bruce and the Community of the Realm of Scotland",
+      "author": "G. W. S. Barrow",
+      "year": 1965,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Bannockburn",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Bannockburn"
+}

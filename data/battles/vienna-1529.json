@@ -1,0 +1,125 @@
+{
+  "id": "vienna-1529",
+  "name": "Siege of Vienna (1529)",
+  "date": {
+    "start": "1529-09-27",
+    "end": "1529-10-15",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.208,
+    "lng": 16.372,
+    "place": "Vienna",
+    "modernCountry": "Austria",
+    "confidence": "high"
+  },
+  "war": "Ottoman–Habsburg wars",
+  "warId": "ottoman-habsburg-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Vienna's resistance marked the high-water mark of Suleiman's advance into central Europe.",
+  "belligerents": {
+    "a": {
+      "name": "Habsburg Austria",
+      "parties": [
+        "Archduchy of Austria",
+        "Holy Roman Empire",
+        "Spanish troops"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Niklas, Count Salm",
+        "fate": "mortally wounded"
+      },
+      {
+        "name": "Wilhelm von Roggendorf"
+      }
+    ],
+    "b": [
+      {
+        "name": "Suleiman I"
+      },
+      {
+        "name": "Pargalı İbrahim Pasha"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Usually given as about 17,000–20,000 defenders; uncertain."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Contemporary figures are very large and not reliable."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Habsburg victory"
+  },
+  "cause": "After crushing Hungary at Mohács in 1526, Suleiman marched on Vienna to back his vassal John Zápolya against the Habsburg Ferdinand.",
+  "summary": "Suleiman the Magnificent besieged Vienna for about three weeks in autumn. Lacking his heavy artillery, he relied on mines and assaults, which the garrison beat back. Facing winter, he withdrew.",
+  "backstory": "After Mohács, the Hungarian crown was disputed between Ferdinand of Habsburg and John Zápolya, who accepted Ottoman protection. In 1529 Suleiman retook Buda for Zápolya and marched up the Danube. Heavy rain slowed his army, and much of his heavy artillery had to be left behind.",
+  "phases": [
+    {
+      "title": "Investment",
+      "time": "27 September",
+      "description": "The Ottoman army surrounded the city; the defenders had razed the suburbs and blocked the gates."
+    },
+    {
+      "title": "Mines",
+      "time": "October",
+      "description": "Without heavy guns, the Ottomans relied on mines under the walls near the Kärntnertor; defenders countermined and several breaches were sealed."
+    },
+    {
+      "title": "Last assault and retreat",
+      "time": "14–15 October",
+      "description": "A final assault failed. With winter coming and supplies short, Suleiman burned his camp and withdrew."
+    }
+  ],
+  "significance": "The Ottoman advance into central Europe was checked, and Hungary was divided for 150 years between Habsburg, Ottoman and Transylvanian rule. Vienna was not besieged by the Ottomans again until 1683.",
+  "related": [
+    "mohacs-1526",
+    "vienna-1683",
+    "szigetvar-1566"
+  ],
+  "sources": [
+    {
+      "title": "Osman's Dream: The Story of the Ottoman Empire, 1300–1923",
+      "author": "Caroline Finkel",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Vienna (1529)",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Vienna (1529)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Vienna (1529)"
+}

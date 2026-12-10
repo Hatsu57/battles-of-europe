@@ -1,0 +1,138 @@
+{
+  "id": "frigidus-394",
+  "name": "Battle of the Frigidus",
+  "date": {
+    "start": "0394-09-05",
+    "end": "0394-09-06",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.87,
+    "lng": 13.85,
+    "place": "River Frigidus (Vipava valley), Julian Alps",
+    "modernCountry": "Slovenia",
+    "confidence": "low",
+    "note": "The Frigidus is usually identified with the Vipava; the exact site is unknown."
+  },
+  "war": "Theodosius' war against Eugenius",
+  "warId": "theodosius-eugenius-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The last time the whole Roman Empire was united under one emperor; seen by contemporaries as the defeat of the last pagan-backed regime.",
+  "belligerents": {
+    "a": {
+      "name": "Theodosius I",
+      "parties": [
+        "Eastern Roman army",
+        "Visigothic federates"
+      ]
+    },
+    "b": {
+      "name": "Eugenius",
+      "parties": [
+        "Western Roman army",
+        "Frankish federates"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Theodosius I"
+      },
+      {
+        "name": "Stilicho"
+      },
+      {
+        "name": "Alaric"
+      },
+      {
+        "name": "Gainas"
+      }
+    ],
+    "b": [
+      {
+        "name": "Eugenius",
+        "fate": "executed"
+      },
+      {
+        "name": "Arbogast",
+        "fate": "suicide"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 10000,
+      "high": 10000,
+      "kind": "killed",
+      "note": "Orosius says 10,000 of Theodosius' Gothic allies died on the first day.",
+      "confidence": "low"
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive victory for Theodosius"
+  },
+  "cause": "The Frankish general Arbogast made Eugenius western emperor after the death of Valentinian II; Theodosius refused to recognise him and invaded Italy.",
+  "summary": "A two-day battle in the Alpine valley of the Frigidus between the eastern emperor Theodosius and the western regime of Eugenius and Arbogast. After a bloody first day, a fierce wind and defections in the western ranks gave Theodosius victory.",
+  "backstory": "After the young western emperor Valentinian II was found hanged in 392, his commander Arbogast raised the court official Eugenius to the throne. Eugenius, a Christian, tolerated and courted the powerful pagan aristocracy of Rome. The devoutly Christian Theodosius gathered an army that included large Gothic contingents and marched west through the Julian Alps.",
+  "phases": [
+    {
+      "title": "The first day",
+      "time": "5 September 394",
+      "description": "Theodosius attacked at once. His Gothic federates bore the brunt and suffered very heavy losses; the day ended badly for the eastern army."
+    },
+    {
+      "title": "The Bora",
+      "time": "6 September",
+      "description": "Theodosius attacked again. Ancient writers describe a violent wind (likely the local Bora) blowing into the faces of the western army, and part of Eugenius' forces went over to Theodosius."
+    },
+    {
+      "title": "Collapse",
+      "description": "The western army broke. Eugenius was captured and executed; Arbogast fled to the mountains and killed himself."
+    }
+  ],
+  "significance": "Theodosius briefly ruled the whole empire, the last emperor to do so; on his death in 395 it was divided permanently between his sons. Christian writers hailed the 'miraculous' wind as God's verdict against paganism. The heavy losses among his Gothic allies fed the grievances that led Alaric to revolt.",
+  "sources": [
+    {
+      "title": "Seven Books of History Against the Pagans, VII.35",
+      "author": "Orosius",
+      "type": "primary"
+    },
+    {
+      "title": "New History, Book 4",
+      "author": "Zosimus",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of the Frigidus",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Frigidus",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Frigidus",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of the Frigidus"
+}

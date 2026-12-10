@@ -1,0 +1,123 @@
+{
+  "id": "belgrade-1456",
+  "name": "Siege of Belgrade (1456)",
+  "date": {
+    "start": "1456-07-04",
+    "end": "1456-07-22",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 44.82,
+    "lng": 20.45,
+    "place": "Belgrade (Nándorfehérvár)",
+    "modernCountry": "Serbia",
+    "confidence": "high"
+  },
+  "war": "Ottoman–Hungarian wars",
+  "warId": "ottoman-hungarian-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "John Hunyadi broke Mehmed II's siege of Belgrade, halting the Ottoman advance into Hungary for seventy years.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Hungary",
+      "parties": [
+        "Kingdom of Hungary",
+        "Crusaders"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "John Hunyadi"
+      },
+      {
+        "name": "John of Capistrano"
+      },
+      {
+        "name": "Mihály Szilágyi"
+      }
+    ],
+    "b": [
+      {
+        "name": "Mehmed II",
+        "fate": "wounded"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "No reliable figure; Hunyadi's army was joined by a large crusading peasant host."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Contemporary figures vary greatly; no reliable figure."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Hungarian victory"
+  },
+  "cause": "Three years after taking Constantinople, Mehmed II besieged Belgrade, the gateway to Hungary.",
+  "summary": "Mehmed II besieged Belgrade with a large army and river fleet. Hunyadi broke the river blockade, the garrison beat off the general assault, and a spontaneous crusader sortie turned into an attack that overran the Ottoman camp.",
+  "backstory": "Belgrade, a Hungarian border fortress at the meeting of the Sava and Danube, blocked the route into central Europe. Mehmed II besieged it in July 1456 with a large army, artillery and a river flotilla. John Hunyadi gathered troops and a river fleet, and the Franciscan friar John of Capistrano raised a crusade of peasants and townsmen.",
+  "phases": [
+    {
+      "title": "River battle",
+      "time": "14 July",
+      "description": "Hunyadi's flotilla broke the Ottoman blockade on the Danube and brought relief into the fortress."
+    },
+    {
+      "title": "General assault",
+      "time": "21 July",
+      "description": "The Ottomans broke into the town but were driven out in hand-to-hand fighting."
+    },
+    {
+      "title": "The crusaders' sortie",
+      "time": "22 July",
+      "description": "Crusaders crossed the river against orders and attacked the Ottoman camp; Hunyadi joined in, and the Ottoman siege lines were overrun. Mehmed was wounded and withdrew in the night."
+    }
+  ],
+  "significance": "Belgrade held, and the Ottomans did not seriously threaten Hungary again until 1521. Pope Callixtus III had ordered church bells rung at noon to pray for the defenders; the noon bell became associated with the victory. Hunyadi and Capistrano died of plague weeks later.",
+  "related": [
+    "varna-1444",
+    "mohacs-1526"
+  ],
+  "sources": [
+    {
+      "title": "Mehmed the Conqueror and His Time",
+      "author": "Franz Babinger",
+      "year": 1978,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Belgrade",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Belgrade (1456)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1456)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Siege of Belgrade (1456)"
+}

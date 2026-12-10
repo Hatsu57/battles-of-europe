@@ -1,0 +1,157 @@
+{
+  "id": "bulge-1944",
+  "name": "Battle of the Bulge",
+  "altNames": [
+    "Ardennes Offensive"
+  ],
+  "date": {
+    "start": "1944-12-16",
+    "end": "1945-01-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50,
+    "lng": 5.72,
+    "place": "Ardennes, around Bastogne and St Vith",
+    "modernCountry": "Belgium",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Hitler's last major offensive in the west was defeated, using up Germany's final reserves; the largest battle fought by the US Army in the war.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "United States",
+        "United Kingdom",
+        "Belgium",
+        "France"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Dwight D. Eisenhower"
+      },
+      {
+        "name": "Omar Bradley"
+      },
+      {
+        "name": "George S. Patton"
+      },
+      {
+        "name": "Bernard Montgomery"
+      },
+      {
+        "name": "Anthony McAuliffe"
+      }
+    ],
+    "b": [
+      {
+        "name": "Walter Model"
+      },
+      {
+        "name": "Gerd von Rundstedt"
+      },
+      {
+        "name": "Sepp Dietrich"
+      },
+      {
+        "name": "Hasso von Manteuffel"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 230,000 at the start, rising to over 600,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 400,000–450,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 75,000–89,000 American casualties, including about 19,000 killed."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Estimates range from about 67,000 to over 100,000 casualties."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Allied victory"
+  },
+  "cause": "Hitler launched a surprise winter offensive through the Ardennes to split the Allied armies and recapture the port of Antwerp.",
+  "summary": "Hitler's last great offensive in the west broke through thin American lines in the snow-covered Ardennes. Stubborn resistance at St Vith and the encircled road junction of Bastogne slowed the advance; the Germans were stopped short of the Meuse and pushed back in January.",
+  "backstory": "By December 1944 the Allies had reached Germany's borders. Hitler secretly gathered his last reserves for an attack through the thinly held Ardennes, hoping bad weather would ground Allied aircraft. Allied intelligence did not expect an attack there.",
+  "phases": [
+    {
+      "title": "Surprise",
+      "time": "16–19 December",
+      "description": "German armies attacked in fog and snow and broke through. American units held key points at Elsenborn Ridge and St Vith, slowing the advance. SS troops murdered American prisoners at Malmedy."
+    },
+    {
+      "title": "Bastogne",
+      "time": "20–26 December",
+      "description": "The 101st Airborne and other units, surrounded at the road junction of Bastogne, refused to surrender (General McAuliffe answered 'Nuts!'). Patton's Third Army broke through to them on 26 December."
+    },
+    {
+      "title": "High-water mark",
+      "time": "24–26 December",
+      "description": "German spearheads were stopped short of the Meuse near Dinant. Clearing weather let Allied air power strike German columns."
+    },
+    {
+      "title": "Counter-offensive",
+      "time": "January 1945",
+      "description": "Allied attacks from north and south pushed in the bulge by late January."
+    }
+  ],
+  "significance": "Germany lost its last reserves of men, tanks and fuel in the west, which hastened the Allied advance into Germany in 1945. It was the largest and bloodiest battle fought by American forces in the war.",
+  "related": [
+    "market-garden-1944",
+    "normandy-1944"
+  ],
+  "sources": [
+    {
+      "title": "Ardennes 1944: Hitler's Last Gamble",
+      "author": "Antony Beevor",
+      "year": 2015,
+      "type": "secondary"
+    },
+    {
+      "title": "A Time for Trumpets: The Untold Story of the Battle of the Bulge",
+      "author": "Charles B. MacDonald",
+      "year": 1985,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Bulge",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Bulge",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of the Bulge"
+}

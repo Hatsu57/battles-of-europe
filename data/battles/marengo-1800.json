@@ -1,0 +1,129 @@
+{
+  "id": "marengo-1800",
+  "name": "Battle of Marengo",
+  "date": {
+    "start": "1800-06-14",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 44.89,
+    "lng": 8.68,
+    "place": "Marengo, near Alessandria, Piedmont",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "War of the Second Coalition",
+  "warId": "war-of-the-second-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "A near-defeat turned into victory secured Bonaparte's power as First Consul and restored French control of northern Italy.",
+  "belligerents": {
+    "a": {
+      "name": "French Republic",
+      "parties": [
+        "French Republic"
+      ]
+    },
+    "b": {
+      "name": "Habsburg Monarchy",
+      "parties": [
+        "Habsburg Monarchy"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon Bonaparte"
+      },
+      {
+        "name": "Louis Desaix",
+        "fate": "killed"
+      },
+      {
+        "name": "François Étienne Kellermann"
+      }
+    ],
+    "b": [
+      {
+        "name": "Michael von Melas"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 23,000 at the start, rising to about 28,000 with Desaix's arrival."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 31,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 5,800–7,000 killed, wounded and captured."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 9,400, including some 3,000 prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "Bonaparte, now First Consul, crossed the Alps to strike at the Austrian army that had retaken northern Italy.",
+  "summary": "The Austrians attacked Bonaparte's scattered army at Marengo and drove it back all afternoon. Desaix's division arrived in the evening, and its counter-attack, with a sudden cavalry charge by Kellermann, turned defeat into victory.",
+  "backstory": "While Bonaparte was in Egypt, the Second Coalition had driven the French out of Italy. After seizing power in November 1799, he led a reserve army over the Great St Bernard Pass in May 1800 and placed himself across Melas' line of communications. Thinking the Austrians were trying to escape, he dispersed his army, sending Desaix south.",
+  "phases": [
+    {
+      "title": "Austrian attack",
+      "time": "14 June, morning",
+      "description": "Melas attacked across the Bormida and, after hours of fighting, forced the French back several kilometres."
+    },
+    {
+      "title": "Retreat",
+      "time": "Afternoon",
+      "description": "Believing the battle won, Melas handed over command and returned to Alessandria. The Austrians formed a column to pursue."
+    },
+    {
+      "title": "Desaix returns",
+      "time": "About 5 pm",
+      "description": "Desaix, recalled by Bonaparte, arrived with his division and counter-attacked; he was killed at once."
+    },
+    {
+      "title": "Kellermann's charge",
+      "description": "Artillery fire and a sudden charge by Kellermann's cavalry into the flank of the Austrian column broke it, and the Austrian army fled back over the Bormida."
+    }
+  ],
+  "significance": "Melas agreed to evacuate northern Italy. The victory secured Bonaparte's position in Paris, and the official account was rewritten to make it seem planned. Together with Hohenlinden in December, it forced Austria to make peace at Lunéville in 1801.",
+  "related": [
+    "rivoli-1797",
+    "hohenlinden-1800"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Marengo",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Marengo",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Marengo",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Marengo"
+}

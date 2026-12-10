@@ -1,0 +1,125 @@
+{
+  "id": "warsaw-1920",
+  "name": "Battle of Warsaw (1920)",
+  "altNames": [
+    "Miracle on the Vistula"
+  ],
+  "date": {
+    "start": "1920-08-12",
+    "end": "1920-08-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 52.23,
+    "lng": 21.01,
+    "place": "Warsaw and the Vistula–Wieprz line",
+    "modernCountry": "Poland",
+    "confidence": "high"
+  },
+  "war": "Polish–Soviet War",
+  "warId": "polish-soviet-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Poland's counter-offensive routed the Red Army at the gates of Warsaw, saving Polish independence and halting the westward spread of the Bolshevik revolution.",
+  "belligerents": {
+    "a": {
+      "name": "Poland",
+      "parties": [
+        "Poland"
+      ]
+    },
+    "b": {
+      "name": "Soviet Russia",
+      "parties": [
+        "Russian SFSR (Red Army)"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Józef Piłsudski"
+      },
+      {
+        "name": "Tadeusz Rozwadowski"
+      },
+      {
+        "name": "Władysław Sikorski"
+      }
+    ],
+    "b": [
+      {
+        "name": "Mikhail Tukhachevsky"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 113,000–123,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 104,000–140,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 4,500 killed, 22,000 wounded and 10,000 missing."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 15,000–25,000 killed, about 66,000 captured and 30,000–35,000 interned in East Prussia."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Polish victory"
+  },
+  "cause": "After Poland's advance into Ukraine failed, the Red Army counter-attacked to Warsaw, aiming to carry revolution into Germany.",
+  "summary": "As Soviet armies closed on Warsaw, Polish forces held the bridgehead east of the city while Piłsudski struck from the south-east into the Soviet flank. The Red Army collapsed and fled, leaving tens of thousands of prisoners.",
+  "backstory": "Reborn in 1918, Poland fought Soviet Russia over the borderlands. Piłsudski's 1920 offensive took Kiev but was driven back, and Tukhachevsky's armies advanced to the Vistula by August, intending to take Warsaw. Piłsudski gathered a strike force on the Wieprz river to the south-east.",
+  "phases": [
+    {
+      "title": "Defence of Warsaw",
+      "time": "12–15 August",
+      "description": "Soviet armies attacked the bridgehead east of Warsaw at Radzymin. Sikorski's Fifth Army counter-attacked from the north."
+    },
+    {
+      "title": "Strike from the Wieprz",
+      "time": "16 August",
+      "description": "Piłsudski's strike force attacked northward into the weak Soviet southern flank, where there was almost no opposition."
+    },
+    {
+      "title": "Soviet collapse",
+      "time": "17–25 August",
+      "description": "The Soviet armies, cut off, fled east or were forced into East Prussia and interned."
+    }
+  ],
+  "territorialChanges": "Peace of Riga, 1921: Poland's eastern frontier was fixed well east of the Curzon Line.",
+  "significance": "Poland kept its independence and pushed its border east; the Peace of Riga (1921) divided Belarus and Ukraine between Poland and Soviet Russia. Lenin's hope of spreading revolution to Germany by force ended.",
+  "sources": [
+    {
+      "title": "White Eagle, Red Star: The Polish–Soviet War, 1919–20",
+      "author": "Norman Davies",
+      "year": 1972,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Warsaw (1920)",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Warsaw (1920)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Warsaw_(1920)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Warsaw (1920)"
+}

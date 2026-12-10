@@ -1,0 +1,131 @@
+{
+  "id": "clontarf-1014",
+  "name": "Battle of Clontarf",
+  "date": {
+    "start": "1014-04-23",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 53.36,
+    "lng": -6.21,
+    "place": "Clontarf, near Dublin",
+    "modernCountry": "Ireland",
+    "confidence": "medium"
+  },
+  "war": "Irish–Norse wars",
+  "warId": "irish-norse-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The great battle of early medieval Ireland: it broke the Leinster–Norse alliance, though the High King Brian Boru was killed in it.",
+  "belligerents": {
+    "a": {
+      "name": "Brian Boru's army",
+      "parties": [
+        "Munster",
+        "Connacht and allies"
+      ]
+    },
+    "b": {
+      "name": "Leinster and the Norse",
+      "parties": [
+        "Leinster",
+        "Kingdom of Dublin",
+        "Orkney and Norse allies"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Brian Boru",
+        "fate": "killed"
+      },
+      {
+        "name": "Murchad mac Briain",
+        "fate": "killed"
+      }
+    ],
+    "b": [
+      {
+        "name": "Máel Mórda mac Murchada",
+        "fate": "killed"
+      },
+      {
+        "name": "Sigurd of Orkney",
+        "fate": "killed"
+      },
+      {
+        "name": "Brodir",
+        "fate": "killed"
+      },
+      {
+        "name": "Sitric Silkbeard"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "The Annals of Ulster list many leaders killed on both sides; numbers in the sagas are not reliable."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "Victory for Brian's army; Brian killed"
+  },
+  "cause": "The King of Leinster and the Norse of Dublin rebelled against the High King Brian Boru and called in Viking allies from Orkney and the Isles.",
+  "summary": "On Good Friday 1014 the High King Brian Boru's army defeated the men of Leinster, Norse Dublin and their Viking allies at Clontarf. The rebels were routed, but Brian, his son and grandson were all killed.",
+  "backstory": "Brian Boru, king of Munster, made himself High King of Ireland by 1002. In 1013 Máel Mórda of Leinster and Sitric Silkbeard of Dublin revolted. Sitric recruited Sigurd, Earl of Orkney, and the Viking Brodir of Man. Brian marched on Dublin in spring 1014.",
+  "phases": [
+    {
+      "title": "Battle on Good Friday",
+      "time": "23 April 1014, morning",
+      "description": "Brian's army met the Leinstermen and the Norse on the plain of Clontarf north of the Liffey."
+    },
+    {
+      "title": "Rout to the sea",
+      "time": "Evening",
+      "description": "After a day of fighting the Norse and Leinstermen broke; many were drowned trying to reach their ships at high tide."
+    },
+    {
+      "title": "Death of Brian",
+      "description": "Brian, too old to fight, was killed in his tent by fleeing Norsemen, traditionally Brodir."
+    }
+  ],
+  "significance": "The battle ended Leinster's revolt and the Norse ambitions in Ireland, but Brian's death left no one able to hold the high kingship, and Ireland returned to rivalry among provincial kings. Later tradition made Clontarf the victory that drove out the Vikings, which overstates it; Norse Dublin survived as a trading town.",
+  "sources": [
+    {
+      "title": "Annals of Ulster, s.a. 1014",
+      "type": "primary"
+    },
+    {
+      "title": "Cogad Gáedel re Gallaib (The War of the Irish with the Foreigners)",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Clontarf",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Clontarf",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Clontarf",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Clontarf"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "nicopolis-1396",
+  "name": "Battle of Nicopolis",
+  "date": {
+    "start": "1396-09-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 43.7,
+    "lng": 24.9,
+    "place": "Nicopolis (Nikopol), on the Danube",
+    "modernCountry": "Bulgaria",
+    "confidence": "high"
+  },
+  "war": "Crusade of Nicopolis",
+  "warId": "crusade-of-nicopolis",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The destruction of the last great international crusade, which left the Ottomans dominant in the Balkans.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire",
+        "Serbian vassals"
+      ]
+    },
+    "b": {
+      "name": "Crusaders",
+      "parties": [
+        "Kingdom of Hungary",
+        "France",
+        "Burgundy",
+        "Wallachia",
+        "Knights Hospitaller",
+        "Venice"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Bayezid I"
+      },
+      {
+        "name": "Stefan Lazarević"
+      }
+    ],
+    "b": [
+      {
+        "name": "Sigismund of Hungary"
+      },
+      {
+        "name": "John of Nevers",
+        "fate": "captured"
+      },
+      {
+        "name": "Jean de Vienne",
+        "fate": "killed"
+      },
+      {
+        "name": "Boucicaut",
+        "fate": "captured"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Very heavy. Several thousand prisoners were executed after the battle; the wealthiest nobles were ransomed."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Ottoman victory"
+  },
+  "cause": "Sigismund of Hungary called a crusade against the advancing Ottomans; French and Burgundian knights joined him in large numbers.",
+  "summary": "A crusade of Hungarians and French knights met Sultan Bayezid near Nicopolis. The French charged ahead against advice, broke through the first Ottoman line and were overwhelmed by the sultan's cavalry; the main army then collapsed.",
+  "backstory": "By the 1390s the Ottomans had conquered Bulgaria and threatened Hungary. With a truce in the Hundred Years' War, many French and Burgundian knights, led by John of Nevers, heir to Burgundy, joined Sigismund. The crusaders marched down the Danube and besieged Ottoman-held Nicopolis, where Sultan Bayezid came to relieve it.",
+  "phases": [
+    {
+      "title": "The French insist on leading",
+      "time": "25 September",
+      "description": "Against Sigismund's advice, the French knights demanded the honour of attacking first."
+    },
+    {
+      "title": "Through the screen",
+      "description": "They rode through the Ottoman light troops and a line of stakes, dismounting to pull them up, and pressed up the hill."
+    },
+    {
+      "title": "The sipahis strike",
+      "description": "Exhausted at the top, the French met Bayezid's fresh cavalry and the Serbian knights of Stefan Lazarević. They were killed or captured, and the Hungarian army that followed was routed. Sigismund escaped by boat."
+    }
+  ],
+  "significance": "No comparable international crusade was raised again. Bulgaria remained Ottoman for nearly five centuries, and the Ottomans were free to press on Constantinople, which was saved only by Timur's defeat of Bayezid at Ankara in 1402.",
+  "related": [
+    "varna-1444"
+  ],
+  "sources": [
+    {
+      "title": "Chronicles",
+      "author": "Jean Froissart",
+      "type": "primary"
+    },
+    {
+      "title": "The Crusade of Nicopolis",
+      "author": "Aziz S. Atiya",
+      "year": 1934,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Nicopolis",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Nicopolis",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Nicopolis"
+}

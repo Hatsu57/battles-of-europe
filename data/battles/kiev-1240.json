@@ -1,0 +1,124 @@
+{
+  "id": "kiev-1240",
+  "name": "Siege of Kiev (1240)",
+  "date": {
+    "start": "1240-11-28",
+    "end": "1240-12-06",
+    "precision": "approx",
+    "note": "Kiev fell on 6 December 1240 by the usual reckoning; the start of the siege is uncertain."
+  },
+  "location": {
+    "lat": 50.45,
+    "lng": 30.52,
+    "place": "Kiev",
+    "modernCountry": "Ukraine",
+    "confidence": "high"
+  },
+  "war": "Mongol invasion of Europe",
+  "warId": "mongol-invasion-europe",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The Mongols stormed and destroyed Kiev, the ancient capital of the Rus', completing their conquest of the Rus' principalities.",
+  "belligerents": {
+    "a": {
+      "name": "Mongol Empire",
+      "parties": [
+        "Mongol Empire"
+      ]
+    },
+    "b": {
+      "name": "Kiev",
+      "parties": [
+        "Principality of Kiev",
+        "Galicia–Volhynia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Batu Khan"
+      },
+      {
+        "name": "Subutai"
+      }
+    ],
+    "b": [
+      {
+        "name": "Dmytro (voivode, captured)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "No reliable figure."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Most of the population was killed or enslaved; a papal envoy passing in 1246 reported only about 200 houses left."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Mongol victory"
+  },
+  "cause": "Batu Khan's western campaign, having taken north-eastern Rus' in 1237–1238, moved against the south-western principalities.",
+  "summary": "Batu Khan's army besieged and stormed Kiev, the mother of Rus' cities. Its last defenders sheltered in the Church of the Tithes, which collapsed. The city was largely destroyed and its people killed or enslaved.",
+  "backstory": "Between 1237 and 1238 Batu's armies sacked Ryazan, Vladimir and many other towns. In 1239 they took Pereyaslavl and Chernigov. Kiev, which had passed between rival princes, was held by the voivode Dmytro for Prince Daniel of Galicia when the Mongols arrived.",
+  "phases": [
+    {
+      "title": "Encirclement",
+      "time": "Late 1240",
+      "description": "The Mongols surrounded Kiev and battered the Polish Gate with siege engines."
+    },
+    {
+      "title": "The walls fall",
+      "description": "After the outer walls were breached, the defenders fell back to the Church of the Tithes, which collapsed under the crowds sheltering on it."
+    },
+    {
+      "title": "Destruction",
+      "time": "6 December",
+      "description": "The city was sacked. Batu spared the wounded Dmytro for his courage."
+    }
+  ],
+  "significance": "Kiev's role as the centre of Rus' ended. The Rus' principalities became tributaries of the Golden Horde for over two centuries, and the political centre of Russia shifted north-east toward Vladimir and later Moscow. The Mongols went on to invade Poland and Hungary.",
+  "related": [
+    "kalka-river-1223",
+    "legnica-1241",
+    "mohi-1241"
+  ],
+  "sources": [
+    {
+      "title": "Galician–Volhynian Chronicle (Hypatian Codex)",
+      "type": "primary"
+    },
+    {
+      "title": "History of the Mongols",
+      "author": "Giovanni da Pian del Carpine",
+      "type": "primary"
+    },
+    {
+      "title": "Medieval Russia, 980–1584",
+      "author": "Janet Martin",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Kiev (1240)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Siege of Kiev (1240)"
+}

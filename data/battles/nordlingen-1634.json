@@ -1,0 +1,126 @@
+{
+  "id": "nordlingen-1634",
+  "name": "Battle of Nördlingen (1634)",
+  "date": {
+    "start": "1634-09-06",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.83,
+    "lng": 10.5,
+    "place": "Albuch hill, south of Nördlingen",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "Thirty Years' War",
+  "warId": "thirty-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed the Swedish field army in southern Germany, broke Sweden's alliances and drew France openly into the war.",
+  "belligerents": {
+    "a": {
+      "name": "Habsburgs",
+      "parties": [
+        "Holy Roman Empire",
+        "Spain",
+        "Catholic League"
+      ]
+    },
+    "b": {
+      "name": "Sweden and Heilbronn League",
+      "parties": [
+        "Swedish Empire",
+        "Heilbronn League"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Ferdinand of Hungary"
+      },
+      {
+        "name": "Cardinal-Infante Ferdinand of Austria"
+      },
+      {
+        "name": "Matthias Gallas"
+      }
+    ],
+    "b": [
+      {
+        "name": "Gustav Horn",
+        "fate": "captured"
+      },
+      {
+        "name": "Bernhard of Saxe-Weimar"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 33,000; uncertain."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 25,000; uncertain."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Very heavy: perhaps 12,000 or more killed or captured, along with all the artillery."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive imperial–Spanish victory"
+  },
+  "cause": "The Swedish army tried to relieve Nördlingen, besieged by the imperial army, which had been joined by a Spanish army marching to the Netherlands.",
+  "summary": "The Swedish army attacked a combined imperial and Spanish army besieging Nördlingen. Spanish infantry held a key hill against repeated assaults, and the Habsburg counter-attack destroyed the Swedish army.",
+  "backstory": "After Lützen, Wallenstein was assassinated in February 1634 on the emperor's orders and command passed to the emperor's son, Ferdinand of Hungary. He retook Regensburg and besieged Nördlingen. The Cardinal-Infante's Spanish army, on its way to Flanders, joined him, and the Swedes attacked without knowing how strong the Habsburg army was.",
+  "phases": [
+    {
+      "title": "Night attack",
+      "time": "5–6 September",
+      "description": "Horn's troops tried to seize the Albuch hill on the Habsburg flank."
+    },
+    {
+      "title": "The Spanish hold",
+      "time": "6 September, morning",
+      "description": "Spanish and Italian infantry held the Albuch against some fifteen assaults."
+    },
+    {
+      "title": "Collapse",
+      "description": "As Horn tried to disengage, the Habsburg army attacked. Bernhard's wing was routed and Horn's corps destroyed; Horn was captured."
+    }
+  ],
+  "significance": "Sweden's position in southern Germany collapsed, and most German Protestant princes made peace with the emperor at Prague in 1635. To prevent Habsburg dominance, Catholic France declared war on Spain in 1635, turning the conflict into a Franco-Habsburg struggle.",
+  "related": [
+    "lutzen-1632",
+    "rocroi-1643"
+  ],
+  "sources": [
+    {
+      "title": "Europe's Tragedy: A History of the Thirty Years War",
+      "author": "Peter H. Wilson",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Nördlingen",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Nördlingen (1634)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_N%C3%B6rdlingen_(1634)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Nördlingen (1634)"
+}

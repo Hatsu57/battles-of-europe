@@ -1,0 +1,129 @@
+{
+  "id": "paris-1870",
+  "name": "Siege of Paris (1870–1871)",
+  "date": {
+    "start": "1870-09-19",
+    "end": "1871-01-28",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.857,
+    "lng": 2.352,
+    "place": "Paris",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Franco-Prussian War",
+  "warId": "franco-prussian-war",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The four-month siege ended the Franco-Prussian War; the German Empire was proclaimed at Versailles during it, and its end led to the Paris Commune.",
+  "belligerents": {
+    "a": {
+      "name": "German states",
+      "parties": [
+        "North German Confederation",
+        "Bavaria",
+        "Württemberg",
+        "Baden"
+      ]
+    },
+    "b": {
+      "name": "French Republic",
+      "parties": [
+        "Government of National Defence",
+        "National Guard"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Helmuth von Moltke"
+      },
+      {
+        "name": "Wilhelm I"
+      }
+    ],
+    "b": [
+      {
+        "name": "Louis-Jules Trochu"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 240,000 at the start."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 400,000 under arms, many of them poorly trained National Guards."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "low",
+      "note": "Tens of thousands of military and civilian deaths, including from hunger, cold and disease; figures vary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "German victory"
+  },
+  "cause": "After Sedan and the fall of Napoleon III, the new French Republic refused to cede territory; the Germans surrounded Paris.",
+  "summary": "German armies surrounded Paris for four months while the new French Republic fought on. Breakout attempts and provincial relief armies failed, the city starved, and after a bombardment the government signed an armistice.",
+  "backstory": "After Napoleon III's surrender at Sedan on 2 September 1870, Paris proclaimed the Third Republic. The Government of National Defence fought on, and German armies encircled Paris on 19 September. Léon Gambetta escaped by balloon to raise new armies in the provinces.",
+  "phases": [
+    {
+      "title": "Encirclement",
+      "time": "September 1870",
+      "description": "The Germans surrounded the city's ring of forts and waited for hunger to do its work. Balloons carried mail and people out."
+    },
+    {
+      "title": "Failed breakouts",
+      "time": "October 1870–January 1871",
+      "description": "French sorties at Le Bourget, Champigny and Buzenval failed with heavy losses; provincial relief armies were beaten."
+    },
+    {
+      "title": "Hunger",
+      "time": "Winter",
+      "description": "Parisians ate horses, cats, rats and the animals of the zoo."
+    },
+    {
+      "title": "Bombardment and armistice",
+      "time": "January 1871",
+      "description": "German artillery shelled the city from 5 January. On 18 January Wilhelm I was proclaimed German Emperor at Versailles; on 28 January the government signed an armistice."
+    }
+  ],
+  "territorialChanges": "Treaty of Frankfurt, 1871: Alsace and northern Lorraine ceded to Germany.",
+  "significance": "The German Empire was proclaimed in the Hall of Mirrors at Versailles. France ceded Alsace and part of Lorraine and paid a heavy indemnity under the Treaty of Frankfurt (1871). Anger in Paris at the surrender led to the revolutionary Paris Commune, suppressed with great bloodshed in May 1871.",
+  "related": [
+    "sedan-1870",
+    "gravelotte-1870"
+  ],
+  "sources": [
+    {
+      "title": "The Fall of Paris: The Siege and the Commune, 1870–71",
+      "author": "Alistair Horne",
+      "year": 1965,
+      "type": "secondary"
+    },
+    {
+      "title": "The Franco-Prussian War: The German Invasion of France, 1870–1871",
+      "author": "Michael Howard",
+      "year": 1961,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Paris (1870–1871)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870%E2%80%931871)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Paris (1870–1871)"
+}

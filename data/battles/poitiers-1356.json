@@ -1,0 +1,131 @@
+{
+  "id": "poitiers-1356",
+  "name": "Battle of Poitiers",
+  "date": {
+    "start": "1356-09-19",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 46.52,
+    "lng": 0.42,
+    "place": "Nouaillé-Maupertuis, near Poitiers",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Hundred Years' War",
+  "warId": "hundred-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Black Prince captured King John II of France, throwing France into crisis and leading to the Treaty of Brétigny.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England",
+        "Gascony"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Edward, the Black Prince"
+      },
+      {
+        "name": "Jean de Grailly, Captal de Buch"
+      }
+    ],
+    "b": [
+      {
+        "name": "John II",
+        "fate": "captured"
+      },
+      {
+        "name": "Philip of Burgundy",
+        "fate": "captured"
+      },
+      {
+        "name": "Duke of Bourbon",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Modern estimates about 6,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Modern estimates roughly 11,000–15,000 or more."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "About 2,500 killed and some 2,000 captured according to contemporary estimates; uncertain."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive English victory"
+  },
+  "cause": "The Black Prince's raiding army from Gascony was intercepted by King John II's larger army near Poitiers.",
+  "summary": "The Black Prince's outnumbered Anglo-Gascon army defeated the French in a series of dismounted attacks and then struck the king's division from the rear. King John II was taken prisoner.",
+  "backstory": "In 1356 Edward the Black Prince led a chevauchée, a destructive raid, from Bordeaux into central France. King John II pursued and cut off his retreat near Poitiers. Negotiations through a papal legate failed, and the prince took a strong position behind hedges and marsh.",
+  "phases": [
+    {
+      "title": "Cavalry attack",
+      "time": "19 September",
+      "description": "A French mounted force charged the archers along a sunken lane and was shot down."
+    },
+    {
+      "title": "Dismounted assaults",
+      "description": "The French attacked on foot in successive divisions; the Dauphin's division was beaten back and the Duke of Orléans' withdrew without fighting."
+    },
+    {
+      "title": "The Captal's flank attack",
+      "description": "As the king's own division advanced, a mounted force under the Captal de Buch circled round and struck its rear. The French broke; King John and his son Philip were captured."
+    }
+  ],
+  "territorialChanges": "Treaty of Brétigny, 1360: Aquitaine, Poitou, Calais and Ponthieu ceded to England in full sovereignty.",
+  "significance": "With the king a prisoner in London, France fell into revolt, including the Jacquerie and the Paris rising of Étienne Marcel. The Treaty of Brétigny (1360) gave England sovereignty over about a third of France, and John's ransom was set at three million crowns.",
+  "related": [
+    "crecy-1346",
+    "agincourt-1415"
+  ],
+  "sources": [
+    {
+      "title": "Chronicles",
+      "author": "Jean Froissart",
+      "type": "primary"
+    },
+    {
+      "title": "The Hundred Years War II: Trial by Fire",
+      "author": "Jonathan Sumption",
+      "year": 1999,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Poitiers",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Poitiers",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Poitiers",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Poitiers"
+}

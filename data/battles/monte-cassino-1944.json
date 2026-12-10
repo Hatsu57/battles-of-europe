@@ -1,0 +1,153 @@
+{
+  "id": "monte-cassino-1944",
+  "name": "Battle of Monte Cassino",
+  "date": {
+    "start": "1944-01-17",
+    "end": "1944-05-18",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 41.49,
+    "lng": 13.81,
+    "place": "Monte Cassino and the Gustav Line",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Four Allied offensives against the Gustav Line, including the bombing of the ancient abbey, finally opened the road to Rome.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "United States",
+        "United Kingdom",
+        "France (French Expeditionary Corps)",
+        "Poland",
+        "New Zealand",
+        "India",
+        "Canada"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Harold Alexander"
+      },
+      {
+        "name": "Mark Clark"
+      },
+      {
+        "name": "Oliver Leese"
+      },
+      {
+        "name": "Bernard Freyberg"
+      },
+      {
+        "name": "Alphonse Juin"
+      },
+      {
+        "name": "Władysław Anders"
+      }
+    ],
+    "b": [
+      {
+        "name": "Albert Kesselring"
+      },
+      {
+        "name": "Heinrich von Vietinghoff"
+      },
+      {
+        "name": "Fridolin von Senger und Etterlin"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied over four battles; up to about 240,000 in the final offensive."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Varied; about 140,000 in the final battle."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 55,000 casualties."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 20,000 casualties."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "Allied victory at heavy cost"
+  },
+  "cause": "The Allied advance up Italy was blocked by the German Gustav Line, anchored on Monte Cassino and the Rapido river.",
+  "summary": "The Allies attacked the Gustav Line at Monte Cassino four times. The ancient abbey was bombed to ruins and German paratroopers fortified the rubble. The fourth offensive broke through, and Polish troops took the abbey ruins on 18 May.",
+  "backstory": "After landing in Italy in September 1943, the Allies advanced slowly against skilful German defence. Kesselring built the Gustav Line across the peninsula. The hill of Monte Cassino, crowned by the sixth-century Benedictine abbey, overlooked the Liri valley road to Rome. A landing at Anzio in January 1944 was meant to outflank the line but was contained.",
+  "phases": [
+    {
+      "title": "First battle",
+      "time": "17 January–11 February",
+      "description": "American and French attacks on the Rapido and the heights failed with heavy losses."
+    },
+    {
+      "title": "The abbey destroyed",
+      "time": "15 February",
+      "description": "Allied bombers destroyed the abbey, believing it was used by the Germans; paratroopers then fortified the ruins. Indian and New Zealand attacks failed."
+    },
+    {
+      "title": "Third battle",
+      "time": "15–23 March",
+      "description": "After the town was bombed to rubble, New Zealand attacks again failed."
+    },
+    {
+      "title": "Operation Diadem",
+      "time": "11–18 May",
+      "description": "A massive offensive broke the line. French colonial troops crossed the Aurunci mountains, and Polish troops raised their flag over the abbey ruins on 18 May."
+    }
+  ],
+  "significance": "The Allies entered Rome on 4 June 1944, two days before D-Day. The battle was among the costliest of the Western Allies' war, and the destruction of the abbey remains controversial. The abbey was rebuilt after the war.",
+  "sources": [
+    {
+      "title": "Monte Cassino: The Hardest-Fought Battle of World War II",
+      "author": "Matthew Parker",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Cassino: The Hollow Victory",
+      "author": "John Ellis",
+      "year": 1984,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Monte Cassino",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Monte Cassino",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Monte Cassino"
+}

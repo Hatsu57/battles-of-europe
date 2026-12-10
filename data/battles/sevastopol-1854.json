@@ -1,0 +1,145 @@
+{
+  "id": "sevastopol-1854",
+  "name": "Siege of Sevastopol (1854–1855)",
+  "date": {
+    "start": "1854-10-17",
+    "end": "1855-09-09",
+    "precision": "day",
+    "note": "From the first bombardment to the Russian evacuation of the south side of the city."
+  },
+  "location": {
+    "lat": 44.6,
+    "lng": 33.52,
+    "place": "Sevastopol, Crimea",
+    "modernCountry": "Ukraine",
+    "confidence": "high"
+  },
+  "war": "Crimean War",
+  "warId": "crimean-war",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The central event of the Crimean War: an 11-month siege whose fall forced Russia to accept defeat.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "France",
+        "United Kingdom",
+        "Ottoman Empire",
+        "Kingdom of Sardinia"
+      ]
+    },
+    "b": {
+      "name": "Russian Empire",
+      "parties": [
+        "Russian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "François Canrobert"
+      },
+      {
+        "name": "Aimable Pélissier"
+      },
+      {
+        "name": "Lord Raglan"
+      },
+      {
+        "name": "James Simpson"
+      }
+    ],
+    "b": [
+      {
+        "name": "Alexander Menshikov"
+      },
+      {
+        "name": "Mikhail Gorchakov"
+      },
+      {
+        "name": "Pavel Nakhimov",
+        "fate": "killed"
+      },
+      {
+        "name": "Vladimir Kornilov",
+        "fate": "killed"
+      },
+      {
+        "name": "Eduard Totleben",
+        "fate": "wounded"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied over the siege; well over 100,000 at its height."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Varied; the garrison and field army together numbered well over 100,000."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Very heavy on both sides, with disease killing more than combat; estimates run to well over 100,000 dead in total."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Allied victory"
+  },
+  "cause": "The allies landed in Crimea to destroy Russia's main Black Sea naval base after Russia went to war with the Ottoman Empire.",
+  "summary": "For eleven months the British, French, Ottoman and Sardinian armies besieged Sevastopol, Russia's Black Sea naval base. After a terrible winter and repeated bombardments, the French stormed the Malakoff redoubt and the Russians abandoned the city.",
+  "backstory": "War began in 1853 over Russian claims in the Ottoman Empire. Britain and France, fearing Russian expansion, joined the Ottomans in 1854 and landed in Crimea in September. After winning at the Alma, they besieged Sevastopol. The Russians scuttled ships to block the harbour, and the engineer Totleben built a ring of earthwork defences.",
+  "phases": [
+    {
+      "title": "First bombardment",
+      "time": "17 October 1854",
+      "description": "The allied bombardment failed to break the hastily built Russian defences."
+    },
+    {
+      "title": "Field battles",
+      "time": "October–November 1854",
+      "description": "Russian attempts to raise the siege were beaten at Balaclava (with the Charge of the Light Brigade) and Inkerman."
+    },
+    {
+      "title": "Winter",
+      "time": "1854–1855",
+      "description": "The allied armies suffered terribly from cold, disease and poor supply; reports in the press and Florence Nightingale's nursing made it a scandal."
+    },
+    {
+      "title": "The Malakoff",
+      "time": "8 September 1855",
+      "description": "After the heaviest bombardment yet, the French stormed the Malakoff redoubt; the British assault on the Redan failed. The Russians blew up their forts and evacuated the south side."
+    }
+  ],
+  "territorialChanges": "Treaty of Paris, 1856: the Black Sea was demilitarised and Russia ceded southern Bessarabia to Moldavia.",
+  "significance": "Russia accepted the Treaty of Paris (1856), which neutralised the Black Sea and checked Russian expansion toward the Ottoman Empire. The defeat led Alexander II to begin major reforms, including the emancipation of the serfs in 1861. The siege was also the first war photographed and reported by telegraph.",
+  "sources": [
+    {
+      "title": "Crimea: The Last Crusade",
+      "author": "Orlando Figes",
+      "year": 2010,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Sevastopol",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Sevastopol (1854–1855)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Sevastopol_(1854%E2%80%931855)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Siege of Sevastopol (1854–1855)"
+}

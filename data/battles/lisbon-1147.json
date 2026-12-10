@@ -1,0 +1,112 @@
+{
+  "id": "lisbon-1147",
+  "name": "Siege of Lisbon",
+  "date": {
+    "start": "1147-07-01",
+    "end": "1147-10-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 38.712,
+    "lng": -9.133,
+    "place": "Lisbon",
+    "modernCountry": "Portugal",
+    "confidence": "high"
+  },
+  "war": "Reconquista (Second Crusade)",
+  "warId": "reconquista",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Gave the young Kingdom of Portugal its future capital and was the one lasting success of the Second Crusade.",
+  "belligerents": {
+    "a": {
+      "name": "Portugal and crusaders",
+      "parties": [
+        "Kingdom of Portugal",
+        "English, Flemish, Norman and Rhineland crusaders"
+      ]
+    },
+    "b": {
+      "name": "Almoravid garrison of Lisbon",
+      "parties": [
+        "Almoravids"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Afonso I Henriques"
+      }
+    ],
+    "b": [
+      {
+        "name": "Unnamed governor of Lisbon"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "A crusader fleet of about 160–200 ships joined the Portuguese army; troop numbers are uncertain."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Portuguese and crusader victory"
+  },
+  "cause": "A crusader fleet sailing for the Holy Land put in at Porto, and Afonso Henriques persuaded it to help him take Lisbon from the Muslims.",
+  "summary": "A crusader fleet bound for the Holy Land joined Afonso Henriques in a four-month siege of Muslim Lisbon. Starving and with their walls breached, the defenders surrendered in October 1147.",
+  "backstory": "Afonso Henriques had proclaimed himself King of Portugal and taken Santarém in March 1147. In June a fleet of crusaders from England, Flanders, Normandy and the Rhineland, bound for the Second Crusade, stopped at Porto. The bishop of Porto and the king offered them the plunder of Lisbon in return for their help.",
+  "phases": [
+    {
+      "title": "Investment",
+      "time": "July 1147",
+      "description": "The crusaders and Portuguese surrounded the city by land and river and took the suburbs."
+    },
+    {
+      "title": "Siege works",
+      "time": "August–October",
+      "description": "Siege towers, mines and catapults were brought against the walls; several assaults failed and the defenders' hopes of relief faded."
+    },
+    {
+      "title": "Surrender",
+      "time": "21–25 October",
+      "description": "After a mine breached the wall and a tower reached the ramparts, the starving garrison surrendered. The crusaders sacked the city despite the terms."
+    }
+  ],
+  "territorialChanges": "Lisbon and the lower Tagus passed to Portugal.",
+  "significance": "Lisbon became part of the Kingdom of Portugal and, from the 13th century, its capital. The siege showed that crusading could serve the Reconquista, and Portugal's borders moved to the Tagus.",
+  "sources": [
+    {
+      "title": "De expugnatione Lyxbonensi (The Conquest of Lisbon)",
+      "type": "primary"
+    },
+    {
+      "title": "The Second Crusade: Extending the Frontiers of Christendom",
+      "author": "Jonathan Phillips",
+      "year": 2007,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Lisbon",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Lisbon",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Lisbon"
+}

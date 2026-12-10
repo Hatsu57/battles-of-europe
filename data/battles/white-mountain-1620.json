@@ -1,0 +1,123 @@
+{
+  "id": "white-mountain-1620",
+  "name": "Battle of White Mountain",
+  "date": {
+    "start": "1620-11-08",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.08,
+    "lng": 14.32,
+    "place": "Bílá Hora, west of Prague",
+    "modernCountry": "Czech Republic",
+    "confidence": "high"
+  },
+  "war": "Thirty Years' War",
+  "warId": "thirty-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Crushed the Bohemian revolt that began the Thirty Years' War and ended Bohemian independence for three centuries.",
+  "belligerents": {
+    "a": {
+      "name": "Habsburgs and Catholic League",
+      "parties": [
+        "Holy Roman Empire",
+        "Catholic League"
+      ]
+    },
+    "b": {
+      "name": "Bohemian Estates",
+      "parties": [
+        "Bohemian Confederation",
+        "Electoral Palatinate",
+        "Transylvanian and German allies"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Count of Tilly"
+      },
+      {
+        "name": "Charles Bonaventure de Longueval, Count of Bucquoy"
+      },
+      {
+        "name": "Maximilian I of Bavaria"
+      }
+    ],
+    "b": [
+      {
+        "name": "Christian of Anhalt"
+      },
+      {
+        "name": "Frederick V of the Palatinate"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Usually given as about 25,000–27,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Usually given as about 21,000."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Several thousand, many in the rout; the imperial losses were small."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive imperial–Catholic victory"
+  },
+  "cause": "The Protestant Bohemian estates had deposed Ferdinand II as king and elected Frederick V of the Palatinate; Ferdinand and the Catholic League moved to crush them.",
+  "summary": "The imperial and Catholic League army attacked the Bohemian estates' army on a low hill outside Prague. The Bohemians broke within about two hours, and their 'Winter King' Frederick V fled into exile.",
+  "backstory": "The Defenestration of Prague in 1618 began a revolt of the mostly Protestant Bohemian estates against Habsburg rule. In 1619 they elected Frederick V, the Calvinist Elector Palatine, as king. Emperor Ferdinand II, backed by Maximilian of Bavaria's Catholic League and Spain, sent an army toward Prague.",
+  "phases": [
+    {
+      "title": "The Bohemian position",
+      "time": "8 November",
+      "description": "The poorly paid Bohemian army held the low White Mountain plateau outside Prague."
+    },
+    {
+      "title": "Attack",
+      "description": "The imperial and League army attacked in the morning. A Bohemian cavalry counter-attack by Anhalt's son briefly succeeded."
+    },
+    {
+      "title": "Collapse",
+      "description": "Within about two hours the Bohemian army broke and fled to Prague. Frederick fled the country."
+    }
+  ],
+  "significance": "Twenty-seven leaders of the revolt were executed in Prague in 1621. The Protestant nobility was dispossessed, Bohemia was forcibly re-Catholicised and made a hereditary Habsburg land. The war spread to the Palatinate and across Germany for 28 more years.",
+  "related": [
+    "breitenfeld-1631"
+  ],
+  "sources": [
+    {
+      "title": "Europe's Tragedy: A History of the Thirty Years War",
+      "author": "Peter H. Wilson",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of White Mountain",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of White Mountain",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_White_Mountain",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of White Mountain"
+}

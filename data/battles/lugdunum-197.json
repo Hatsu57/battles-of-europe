@@ -1,0 +1,122 @@
+{
+  "id": "lugdunum-197",
+  "name": "Battle of Lugdunum",
+  "altNames": [
+    "Battle of Lyon"
+  ],
+  "date": {
+    "start": "0197-02-19",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.76,
+    "lng": 4.83,
+    "place": "Near Lugdunum (Lyon), Gaul",
+    "modernCountry": "France",
+    "confidence": "low",
+    "note": "Fought outside the city; the exact field is not known."
+  },
+  "war": "Roman civil war of 193–197",
+  "warId": "roman-civil-war-193-197",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Made Septimius Severus sole ruler of the Roman Empire and founded the Severan dynasty; reputedly the largest battle between Roman armies.",
+  "belligerents": {
+    "a": {
+      "name": "Septimius Severus",
+      "parties": [
+        "Roman army of Severus (Danubian and eastern legions)"
+      ]
+    },
+    "b": {
+      "name": "Clodius Albinus",
+      "parties": [
+        "Roman army of Albinus (British and Gallic legions)"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Septimius Severus"
+      },
+      {
+        "name": "Julius Laetus"
+      }
+    ],
+    "b": [
+      {
+        "name": "Clodius Albinus",
+        "fate": "suicide"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Cassius Dio says 150,000 men fought on each side; modern historians regard this as an exaggeration."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "See left: no reliable figures."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Very heavy, according to Cassius Dio; no reliable numbers."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Severan victory"
+  },
+  "cause": "After the murders of Commodus and Pertinax, Severus seized Rome and then turned on his former ally Albinus, the governor of Britain, who claimed the throne.",
+  "summary": "The decisive battle of the civil wars that followed the death of Commodus. Two great Roman armies fought outside Lyon; after a long struggle in which Severus was nearly beaten, his reserve cavalry routed Albinus, who killed himself. Severus became undisputed emperor.",
+  "backstory": "The murder of Commodus in 192 and of his successor Pertinax in 193 opened a scramble for the throne. Septimius Severus, commander on the Danube, took Rome and bought time by naming Clodius Albinus, governor of Britain, as his Caesar while he defeated a third rival, Pescennius Niger, in the east.\n\nWith the east secure, Severus named his own son as heir. Albinus declared himself Augustus, crossed to Gaul with the British legions and made Lugdunum his base. Severus marched west to meet him.",
+  "phases": [
+    {
+      "title": "The armies meet",
+      "time": "19 February 197",
+      "description": "The two Roman armies met on the plain outside Lugdunum. Albinus' left wing was beaten back to its camp, but his right held, using concealed trenches to break up the Severan attack."
+    },
+    {
+      "title": "Severus in danger",
+      "description": "The Severan line wavered and Severus himself was unhorsed; Cassius Dio reports that he tore off his cloak and rallied his fleeing men."
+    },
+    {
+      "title": "Laetus' cavalry decides",
+      "description": "The cavalry under Julius Laetus, held back until late in the day, finally charged and broke Albinus' army. Albinus fled into the city and took his own life; Lugdunum was plundered."
+    }
+  ],
+  "significance": "Severus ruled alone until 211 and founded a dynasty that lasted until 235. He raised army pay, expanded the legions and relied openly on the soldiers, a shift many historians see as the start of the military monarchy of the third century. Supporters of Albinus in Gaul, Spain and the Senate were purged.",
+  "sources": [
+    {
+      "title": "Roman History, Book 76 (75)",
+      "author": "Cassius Dio",
+      "type": "primary"
+    },
+    {
+      "title": "History of the Empire after Marcus, Book 3",
+      "author": "Herodian",
+      "type": "primary"
+    },
+    {
+      "title": "The Roman Empire at Bay, AD 180–395",
+      "author": "David S. Potter",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Lugdunum",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lugdunum",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown",
+    "note": "Only ancient estimates survive."
+  },
+  "wikipedia": "Battle of Lugdunum"
+}

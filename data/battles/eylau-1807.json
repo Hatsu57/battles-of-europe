@@ -1,0 +1,139 @@
+{
+  "id": "eylau-1807",
+  "name": "Battle of Eylau",
+  "date": {
+    "start": "1807-02-07",
+    "end": "1807-02-08",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 54.39,
+    "lng": 20.63,
+    "place": "Preussisch Eylau (Bagrationovsk), East Prussia",
+    "modernCountry": "Russia",
+    "confidence": "high"
+  },
+  "war": "War of the Fourth Coalition",
+  "warId": "war-of-the-fourth-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "A massacre in a snowstorm that gave Napoleon his first real check; one of the bloodiest battles of the era.",
+  "belligerents": {
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    },
+    "b": {
+      "name": "Russia and Prussia",
+      "parties": [
+        "Russian Empire",
+        "Kingdom of Prussia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Joachim Murat"
+      },
+      {
+        "name": "Pierre Augereau",
+        "fate": "wounded"
+      },
+      {
+        "name": "Louis-Nicolas Davout"
+      }
+    ],
+    "b": [
+      {
+        "name": "Levin August von Bennigsen"
+      },
+      {
+        "name": "Anton Wilhelm von L'Estocq"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 45,000 at the start, rising to about 75,000 with reinforcements."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 67,000 Russians, joined by about 9,000 Prussians."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Very heavy on both sides: estimates range from about 15,000 to 25,000 each."
+    }
+  },
+  "result": {
+    "winner": "none",
+    "outcome": "inconclusive",
+    "label": "Indecisive; the French held the field"
+  },
+  "cause": "After crushing Prussia, Napoleon pursued the Russian army into East Prussia in winter.",
+  "summary": "Napoleon's army fought the Russians and Prussians for two days in snow at Eylau. An entire French corps was destroyed in a snowstorm, Murat's huge cavalry charge saved the centre, and the battle ended in a bloody stalemate before Bennigsen withdrew.",
+  "backstory": "After Jena, the war moved into Poland and East Prussia, where Russia fought on with the remnants of the Prussian army. In January 1807 Bennigsen launched a winter offensive. Napoleon counter-attacked, and Bennigsen turned to fight at Eylau.",
+  "phases": [
+    {
+      "title": "Fight for the town",
+      "time": "7 February",
+      "description": "A clash over Eylau and its cemetery lasted into the night, with heavy losses on both sides."
+    },
+    {
+      "title": "Augereau's corps destroyed",
+      "time": "8 February, morning",
+      "description": "In a blinding snowstorm Augereau's corps lost its way and walked into the fire of a massed Russian battery; it was shattered."
+    },
+    {
+      "title": "Murat's great charge",
+      "description": "To save the centre, Napoleon sent Murat with some 10,000 cavalry through the Russian centre and back, one of the largest cavalry charges in history."
+    },
+    {
+      "title": "Stalemate",
+      "time": "Afternoon–night",
+      "description": "Davout's corps rolled up the Russian left, but L'Estocq's Prussians arrived and stopped him. Bennigsen withdrew during the night."
+    }
+  ],
+  "significance": "Napoleon claimed victory but had to halt for the winter. The battlefield's horrors were widely known; Napoleon is reported to have said, 'What a massacre, and without result.' The campaign was decided four months later at Friedland.",
+  "related": [
+    "jena-auerstedt-1806",
+    "friedland-1807"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Napoleon's Wars: An International History, 1803–1815",
+      "author": "Charles Esdaile",
+      "year": 2007,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Eylau",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Eylau",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Eylau",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Eylau"
+}

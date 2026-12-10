@@ -1,0 +1,121 @@
+{
+  "id": "kleidion-1014",
+  "name": "Battle of Kleidion",
+  "altNames": [
+    "Battle of Belasitsa"
+  ],
+  "date": {
+    "start": "1014-07-29",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 41.39,
+    "lng": 23.03,
+    "place": "Kleidion pass, Belasitsa mountains",
+    "modernCountry": "Bulgaria",
+    "confidence": "medium"
+  },
+  "war": "Byzantine–Bulgarian wars",
+  "warId": "byzantine-bulgarian-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Broke Bulgarian resistance to Basil II; Tsar Samuel died weeks later and Bulgaria was annexed by Byzantium in 1018.",
+  "belligerents": {
+    "a": {
+      "name": "Byzantine Empire",
+      "parties": [
+        "Byzantine Empire"
+      ]
+    },
+    "b": {
+      "name": "First Bulgarian Empire",
+      "parties": [
+        "First Bulgarian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Basil II"
+      },
+      {
+        "name": "Nikephoros Xiphias"
+      }
+    ],
+    "b": [
+      {
+        "name": "Samuel of Bulgaria"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "disputed",
+      "note": "Skylitzes says 14,000 or 15,000 prisoners were blinded; the figure is probably exaggerated."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Byzantine victory"
+  },
+  "cause": "Basil II had fought Tsar Samuel for decades to reconquer the Balkans; Samuel blocked the route into Bulgaria with a fortified wall across the Kleidion pass.",
+  "summary": "Basil II's army was stalled before Bulgarian fortifications in the Kleidion pass until a flanking force crossed the mountains and attacked from behind. The Bulgarian army was destroyed; Basil reportedly blinded the prisoners, earning the name 'Bulgar-slayer'.",
+  "backstory": "Samuel had rebuilt a powerful Bulgarian state after the Byzantine conquest of eastern Bulgaria in 971. From 1001 Basil II campaigned every year, steadily taking fortresses. In 1014 Samuel fortified the narrow Kleidion valley on the Strymon (Struma) route with wooden walls.",
+  "phases": [
+    {
+      "title": "Stalled at the wall",
+      "time": "July 1014",
+      "description": "Basil's frontal attacks on the Bulgarian fortifications failed."
+    },
+    {
+      "title": "Outflanking march",
+      "time": "29 July",
+      "description": "Nikephoros Xiphias led a force over the Belasitsa mountains and attacked the Bulgarians from behind; the defences collapsed."
+    },
+    {
+      "title": "The blinding",
+      "description": "According to Skylitzes, Basil blinded the prisoners, leaving one eye to every hundredth man to lead the others home. Samuel is said to have died of a stroke on seeing them, on 6 October 1014."
+    }
+  ],
+  "territorialChanges": "The First Bulgarian Empire was absorbed into the Byzantine Empire (completed 1018).",
+  "significance": "Samuel died soon after, and his successors could not hold out; by 1018 all of Bulgaria was annexed. The Byzantine Empire again reached the Danube and controlled the whole Balkan peninsula, its largest extent in Europe since the 6th century.",
+  "sources": [
+    {
+      "title": "Synopsis of Histories",
+      "author": "John Skylitzes",
+      "type": "primary"
+    },
+    {
+      "title": "Byzantium's Balkan Frontier",
+      "author": "Paul Stephenson",
+      "year": 2000,
+      "type": "secondary"
+    },
+    {
+      "title": "Basil II",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Kleidion",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kleidion",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Kleidion"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "culloden-1746",
+  "name": "Battle of Culloden",
+  "date": {
+    "start": "1746-04-27",
+    "precision": "day",
+    "note": "16 April 1746 in the Julian calendar then used in Britain."
+  },
+  "location": {
+    "lat": 57.48,
+    "lng": -4.09,
+    "place": "Drumossie Moor, near Inverness",
+    "modernCountry": "United Kingdom",
+    "confidence": "high"
+  },
+  "war": "Jacobite rising of 1745",
+  "warId": "jacobite-rising-1745",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The last pitched battle on British soil; it ended the Jacobite cause and was followed by the dismantling of the Highland clan system.",
+  "belligerents": {
+    "a": {
+      "name": "Great Britain (government army)",
+      "parties": [
+        "Great Britain (government army)"
+      ]
+    },
+    "b": {
+      "name": "Jacobites",
+      "parties": [
+        "Jacobite army",
+        "French and Irish regiments"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Prince William, Duke of Cumberland"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles Edward Stuart"
+      },
+      {
+        "name": "Lord George Murray"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 7,000–8,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 5,000–5,500, many tired and hungry after a failed night march."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 50 killed and some 250 wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 1,500–2,000 killed, many in the pursuit; several hundred captured."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive government victory"
+  },
+  "cause": "Charles Edward Stuart's Jacobite army, retreating after invading England, turned to fight the Duke of Cumberland's pursuing army near Inverness.",
+  "summary": "On open moorland near Inverness, Cumberland's government army met the tired and hungry Jacobite army. The Highland charge was shot down by musketry and artillery, and the rout was followed by a merciless pursuit.",
+  "backstory": "In 1745 Charles Edward Stuart, grandson of the exiled James II, landed in Scotland and raised the Highland clans. His army took Edinburgh, won at Prestonpans and marched as far as Derby before retreating. By April 1746 the Jacobites were short of money and food. A failed night attack on Cumberland's camp left them exhausted on open moorland unsuited to their tactics.",
+  "phases": [
+    {
+      "title": "Artillery",
+      "time": "16 April (OS), about 1 pm",
+      "description": "The government guns fired into the Jacobite lines, which stood for about 20–30 minutes before being ordered forward."
+    },
+    {
+      "title": "Highland charge",
+      "description": "The Jacobite right and centre charged across boggy ground into musket fire and canister; some broke into Barrell's regiment but were stopped by the second line."
+    },
+    {
+      "title": "Rout and pursuit",
+      "description": "The charge failed within an hour. Government cavalry pursued the fleeing Jacobites and many wounded were killed on the field afterwards."
+    }
+  ],
+  "significance": "Charles fled abroad after months in hiding, and the Jacobite cause never recovered. The government suppressed the Highlands: it executed rebels, disarmed the clans, banned Highland dress and abolished the chiefs' heritable jurisdictions. 'Butcher' Cumberland's harshness is still remembered.",
+  "sources": [
+    {
+      "title": "Culloden",
+      "author": "Murray Pittock",
+      "year": 2016,
+      "type": "secondary"
+    },
+    {
+      "title": "Culloden Moor 1746: The Death of the Jacobite Cause",
+      "author": "Stuart Reid",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Culloden",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Culloden",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Culloden"
+}

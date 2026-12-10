@@ -1,0 +1,129 @@
+{
+  "id": "bouvines-1214",
+  "name": "Battle of Bouvines",
+  "date": {
+    "start": "1214-07-27",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.58,
+    "lng": 3.19,
+    "place": "Bouvines, near Lille",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Anglo-French War (1213–1214)",
+  "warId": "anglo-french-war-1213",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Secured Philip II's conquest of Normandy and Anjou, toppled Emperor Otto IV and weakened King John, which led to Magna Carta.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    },
+    "b": {
+      "name": "Imperial coalition",
+      "parties": [
+        "Holy Roman Empire",
+        "Kingdom of England",
+        "County of Flanders",
+        "County of Boulogne"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Philip II Augustus"
+      }
+    ],
+    "b": [
+      {
+        "name": "Otto IV"
+      },
+      {
+        "name": "Ferrand of Flanders",
+        "fate": "captured"
+      },
+      {
+        "name": "Renaud of Boulogne",
+        "fate": "captured"
+      },
+      {
+        "name": "William Longespée",
+        "fate": "captured"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; no reliable figure."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded reliably."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "King John of England and Emperor Otto IV planned a two-pronged attack on France to win back the lands Philip II had taken from John.",
+  "summary": "Philip II's army turned at the bridge of Bouvines and defeated the coalition of Emperor Otto IV, the Counts of Flanders and Boulogne and English troops. Philip was nearly killed, but Otto fled and the counts were captured.",
+  "backstory": "Philip II had conquered Normandy, Anjou and Maine from King John in 1202–1204. John built a coalition with his nephew Otto IV and the counts of Flanders and Boulogne. While John attacked from Poitou in the south, the allies were to invade from the north. John was checked at La Roche-aux-Moines on 2 July.",
+  "phases": [
+    {
+      "title": "The allies catch up",
+      "time": "27 July",
+      "description": "Philip was withdrawing across the bridge at Bouvines when the allied army attacked his rearguard; he turned to fight."
+    },
+    {
+      "title": "Three battles",
+      "description": "On the French right the knights defeated the Flemish; in the centre Philip was unhorsed and nearly killed; on the left Renaud of Boulogne held out with a ring of pikemen."
+    },
+    {
+      "title": "Collapse",
+      "time": "Evening",
+      "description": "Otto fled the field; Ferrand, Renaud and William Longespée were captured."
+    }
+  ],
+  "significance": "Philip's conquests in western France were secure and the French monarchy became the strongest in western Europe. Otto IV lost his throne to Frederick II. King John, humiliated, faced a baronial revolt that forced him to grant Magna Carta in 1215.",
+  "sources": [
+    {
+      "title": "Gesta Philippi Augusti",
+      "author": "William the Breton",
+      "type": "primary"
+    },
+    {
+      "title": "The Legend of Bouvines",
+      "author": "Georges Duby",
+      "year": 1973,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Bouvines",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Bouvines",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bouvines",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Bouvines"
+}

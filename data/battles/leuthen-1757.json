@@ -1,0 +1,128 @@
+{
+  "id": "leuthen-1757",
+  "name": "Battle of Leuthen",
+  "date": {
+    "start": "1757-12-05",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.11,
+    "lng": 16.83,
+    "place": "Leuthen (Lutynia), near Breslau, Silesia",
+    "modernCountry": "Poland",
+    "confidence": "high"
+  },
+  "war": "Seven Years' War",
+  "warId": "seven-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Frederick's masterpiece of the oblique order defeated an Austrian army almost twice his size and recovered Silesia.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Prussia",
+      "parties": [
+        "Kingdom of Prussia"
+      ]
+    },
+    "b": {
+      "name": "Habsburg Monarchy",
+      "parties": [
+        "Austria",
+        "Bavarian and Württemberg contingents"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Frederick II"
+      }
+    ],
+    "b": [
+      {
+        "name": "Prince Charles of Lorraine"
+      },
+      {
+        "name": "Leopold Joseph von Daun"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 35,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 65,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 6,000 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 22,000, including some 12,000 captured; thousands more were captured when Breslau surrendered."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Prussian victory"
+  },
+  "cause": "Austrian armies had retaken most of Silesia, including Breslau; Frederick marched from Saxony to win it back before winter.",
+  "summary": "Frederick made a feint against the Austrian right, then marched his army unseen across their front to attack their left flank in echelon. The Austrian line rolled up, its last stand at Leuthen village broke, and Frederick recovered Silesia.",
+  "backstory": "While Frederick was in Saxony fighting the French, the Austrians took the fortress of Schweidnitz and defeated the Prussians at Breslau. A month after Rossbach, Frederick marched east and, despite being heavily outnumbered, decided to attack the Austrian army camped on a long line at Leuthen.",
+  "phases": [
+    {
+      "title": "Feint",
+      "time": "5 December, morning",
+      "description": "Frederick made a feint against the Austrian right; Charles of Lorraine moved reserves there."
+    },
+    {
+      "title": "Oblique attack",
+      "time": "About 1 pm",
+      "description": "Hidden by low hills, the Prussian army marched across the Austrian front and fell on its left flank in echelon."
+    },
+    {
+      "title": "Leuthen churchyard",
+      "time": "Afternoon",
+      "description": "The Austrians tried to form a new front around the village of Leuthen; after fierce fighting around the walled churchyard, Prussian artillery and a cavalry charge broke them."
+    }
+  ],
+  "significance": "Breslau surrendered with its garrison, and Austria lost almost all its gains in Silesia. Napoleon called Leuthen a masterpiece of movement and decision. That night, by tradition, the exhausted Prussian army sang the hymn 'Nun danket alle Gott'.",
+  "related": [
+    "rossbach-1757",
+    "kunersdorf-1759"
+  ],
+  "sources": [
+    {
+      "title": "Prussia's Glory: Rossbach and Leuthen 1757",
+      "author": "Christopher Duffy",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "Frederick the Great: A Military Life",
+      "author": "Christopher Duffy",
+      "year": 1985,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Leuthen",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Leuthen",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leuthen",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Leuthen"
+}

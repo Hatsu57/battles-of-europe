@@ -1,0 +1,138 @@
+{
+  "id": "friedland-1807",
+  "name": "Battle of Friedland",
+  "date": {
+    "start": "1807-06-14",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 54.44,
+    "lng": 21.02,
+    "place": "Friedland (Pravdinsk), East Prussia",
+    "modernCountry": "Russia",
+    "confidence": "high"
+  },
+  "war": "War of the Fourth Coalition",
+  "warId": "war-of-the-fourth-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Napoleon's crushing victory over the Russian army led to the Treaties of Tilsit, the height of his power in Europe.",
+  "belligerents": {
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    },
+    "b": {
+      "name": "Russian Empire",
+      "parties": [
+        "Russian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Jean Lannes"
+      },
+      {
+        "name": "Michel Ney"
+      },
+      {
+        "name": "Alexandre-Antoine Sénarmont"
+      }
+    ],
+    "b": [
+      {
+        "name": "Levin August von Bennigsen"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 65,000–80,000 by the end of the day."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 60,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 8,000–10,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 20,000 or more, many drowned in the Alle."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "Bennigsen crossed the river Alle at Friedland to attack Lannes' isolated corps, leaving his army with a river at its back.",
+  "summary": "Bennigsen attacked Lannes' isolated corps across the Alle, but the French held until Napoleon arrived. In the evening Ney's attack and Sénarmont's massed artillery smashed the Russian left, and the burning bridges trapped the Russians against the river.",
+  "backstory": "After Eylau both armies rebuilt over the spring. In June Bennigsen moved against Lannes' corps near Friedland, crossing the river Alle on a few bridges. Lannes held him from early morning while Napoleon brought up the rest of the army.",
+  "phases": [
+    {
+      "title": "Lannes holds",
+      "time": "14 June, from 3 am",
+      "description": "Lannes' corps held off the much larger Russian army for hours, while French reinforcements arrived."
+    },
+    {
+      "title": "Ney's attack",
+      "time": "5:30 pm",
+      "description": "Napoleon launched Ney against the Russian left, pinned in the bend of the river."
+    },
+    {
+      "title": "Sénarmont's guns",
+      "description": "General Sénarmont moved 30 guns forward to close range and blasted the Russian infantry with canister."
+    },
+    {
+      "title": "Into the river",
+      "time": "Evening",
+      "description": "Friedland and its bridges were taken and set on fire; the Russians were driven into the Alle, where many drowned."
+    }
+  ],
+  "territorialChanges": "Treaties of Tilsit, 1807: Prussia lost its lands west of the Elbe and most of its Polish lands; the Duchy of Warsaw and the Kingdom of Westphalia were created.",
+  "significance": "Tsar Alexander I sought peace. At Tilsit in July 1807 Napoleon and Alexander met on a raft in the Niemen and divided Europe between them. Prussia was halved, the Duchy of Warsaw was created, and Russia joined the Continental System.",
+  "related": [
+    "eylau-1807",
+    "jena-auerstedt-1806"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Napoleon: A Life",
+      "author": "Andrew Roberts",
+      "year": 2014,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Friedland",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Friedland",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Friedland",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Friedland"
+}

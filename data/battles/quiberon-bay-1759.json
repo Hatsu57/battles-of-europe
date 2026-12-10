@@ -1,0 +1,120 @@
+{
+  "id": "quiberon-bay-1759",
+  "name": "Battle of Quiberon Bay",
+  "date": {
+    "start": "1759-11-20",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 47.45,
+    "lng": -2.95,
+    "place": "Quiberon Bay, Brittany",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Seven Years' War",
+  "warId": "seven-years-war",
+  "type": "naval",
+  "tier": 1,
+  "tierReason": "Hawke's victory in a gale destroyed French plans to invade Britain and gave Britain command of the sea for the rest of the war.",
+  "belligerents": {
+    "a": {
+      "name": "Great Britain",
+      "parties": [
+        "Great Britain"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Sir Edward Hawke"
+      }
+    ],
+    "b": [
+      {
+        "name": "Hubert de Brienne, Comte de Conflans"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 23,
+      "high": 23,
+      "kind": "ships",
+      "note": "23 ships of the line.",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 21,
+      "high": 21,
+      "kind": "ships",
+      "note": "21 ships of the line.",
+      "confidence": "medium"
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "Two ships of the line wrecked; about 300–400 men lost."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Six or seven ships of the line wrecked, sunk or captured, and about 2,500 men lost; others were trapped in the Vilaine river."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive British victory"
+  },
+  "cause": "France planned to invade Britain; its Brest fleet sailed to collect troops in Quiberon Bay, with Hawke in pursuit.",
+  "summary": "Hawke pursued the French fleet into Quiberon Bay in a gale, among reefs and shoals. The French rearguard was destroyed, several ships sank or ran aground, and the rest of the fleet was scattered or trapped.",
+  "backstory": "In 1759 France assembled troops and transports in Brittany to invade Britain. Hawke blockaded Brest, but in November a storm drove him off station and the French fleet under Conflans slipped out. Hawke caught it as it reached Quiberon Bay.",
+  "phases": [
+    {
+      "title": "Chase",
+      "time": "20 November, morning",
+      "description": "In a rising westerly gale Hawke's fleet chased the French toward the rocky entrance of Quiberon Bay."
+    },
+    {
+      "title": "Into the bay",
+      "time": "Afternoon",
+      "description": "Hawke followed the French in among the shoals and reefs, trusting their pilots to show the way. The French rearguard was overwhelmed; Superbe and Thésée foundered with almost all hands."
+    },
+    {
+      "title": "Night and wreckage",
+      "time": "20–21 November",
+      "description": "Darkness ended the fighting. Conflans' flagship Soleil Royal ran aground and was burned; others escaped up the Vilaine."
+    }
+  ],
+  "significance": "The French invasion was abandoned and the French navy was crippled for the rest of the war. With Minden, Quebec and Lagos, it made 1759 Britain's 'Year of Victories'. Britain's command of the sea allowed it to win much of France's overseas empire in the Treaty of Paris (1763).",
+  "sources": [
+    {
+      "title": "The Command of the Ocean: A Naval History of Britain, 1649–1815",
+      "author": "N. A. M. Rodger",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Quiberon Bay",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Quiberon Bay",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Quiberon_Bay",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Quiberon Bay"
+}

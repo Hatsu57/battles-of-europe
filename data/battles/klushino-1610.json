@@ -1,0 +1,113 @@
+{
+  "id": "klushino-1610",
+  "name": "Battle of Klushino",
+  "date": {
+    "start": "1610-07-04",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 55.62,
+    "lng": 35.03,
+    "place": "Klushino, near Gagarin, Smolensk region",
+    "modernCountry": "Russia",
+    "confidence": "medium"
+  },
+  "war": "Polish–Muscovite War (1605–1618)",
+  "warId": "polish-muscovite-war-1605",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "A small Polish army led by winged hussars routed a much larger Russian–Swedish army, toppled Tsar Vasily Shuisky and put Moscow under Polish occupation.",
+  "belligerents": {
+    "a": {
+      "name": "Polish–Lithuanian Commonwealth",
+      "parties": [
+        "Polish–Lithuanian Commonwealth"
+      ]
+    },
+    "b": {
+      "name": "Tsardom of Russia and Swedish auxiliaries",
+      "parties": [
+        "Tsardom of Russia",
+        "Swedish and foreign mercenaries"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Stanisław Żółkiewski"
+      }
+    ],
+    "b": [
+      {
+        "name": "Dmitry Shuisky"
+      },
+      {
+        "name": "Jacob De la Gardie"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 6,500–7,000, mostly cavalry including hussars; figures from Polish accounts."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Usually given as 30,000 or more; uncertain."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Polish–Lithuanian victory"
+  },
+  "cause": "During Russia's Time of Troubles, King Sigismund III of Poland intervened and besieged Smolensk; a Russian army with Swedish mercenaries marched to relieve it.",
+  "summary": "Hetman Żółkiewski's small, mainly cavalry army attacked a far larger Russian and Swedish force at dawn. Repeated charges by the winged hussars broke the mercenary cavalry, unpaid mercenaries defected, and the Russian army dissolved.",
+  "backstory": "Russia was torn by civil war and pretenders after the extinction of the Rurikid line in 1598. Tsar Vasily Shuisky had allied with Sweden, Poland's enemy, prompting Sigismund III to invade. While the king besieged Smolensk, Hetman Żółkiewski led a small force against the relief army.",
+  "phases": [
+    {
+      "title": "Night march",
+      "time": "3–4 July",
+      "description": "Żółkiewski marched through the night and attacked the Russian–Swedish camp at dawn."
+    },
+    {
+      "title": "Hussar charges",
+      "time": "4 July, morning",
+      "description": "The Polish hussars charged the mercenary cavalry and infantry behind the fences of the camp repeatedly, up to ten times by some accounts."
+    },
+    {
+      "title": "Mercenaries change sides",
+      "description": "Unpaid foreign mercenaries began negotiating with the Poles, and many went over to them. Shuisky fled and his army disintegrated."
+    }
+  ],
+  "significance": "Tsar Vasily Shuisky was deposed weeks later; the Moscow boyars accepted Sigismund's son Władysław as tsar and a Polish garrison occupied the Kremlin until 1612. The national rising that expelled it led to the election of Michael Romanov in 1613.",
+  "sources": [
+    {
+      "title": "Russia's First Civil War: The Time of Troubles and the Founding of the Romanov Dynasty",
+      "author": "Chester S. L. Dunning",
+      "year": 2001,
+      "type": "secondary"
+    },
+    {
+      "title": "Time of Troubles",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Klushino",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Klushino",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Klushino"
+}

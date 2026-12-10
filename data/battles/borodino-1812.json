@@ -1,37 +1,144 @@
 {
   "id": "borodino-1812",
   "name": "Battle of Borodino",
-  "date": { "start": "1812-09-07", "precision": "day", "note": "26 August in the Russian (Julian) calendar." },
-  "location": { "lat": 55.52, "lng": 35.82, "place": "Borodino, west of Moscow", "modernCountry": "Russia", "confidence": "high" },
+  "date": {
+    "start": "1812-09-07",
+    "precision": "day",
+    "note": "26 August in the Russian (Julian) calendar."
+  },
+  "location": {
+    "lat": 55.52,
+    "lng": 35.82,
+    "place": "Borodino, west of Moscow",
+    "modernCountry": "Russia",
+    "confidence": "high"
+  },
   "war": "French invasion of Russia",
   "warId": "french-invasion-of-russia",
   "type": "land",
   "tier": 1,
   "tierReason": "The bloodiest single day of the Napoleonic Wars; it opened the road to Moscow but left the Russian army intact.",
   "belligerents": {
-    "a": { "name": "French Empire", "parties": ["French Empire", "Allied contingents of the Grande Armée"] },
-    "b": { "name": "Russian Empire", "parties": ["Russian Empire"] }
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire",
+        "Allied contingents of the Grande Armée"
+      ]
+    },
+    "b": {
+      "name": "Russian Empire",
+      "parties": [
+        "Russian Empire"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "Napoleon I" }, { "name": "Michel Ney" }, { "name": "Louis-Nicolas Davout", "fate": "wounded" }, { "name": "Eugène de Beauharnais" }, { "name": "Joachim Murat" }, { "name": "Józef Poniatowski" }],
-    "b": [{ "name": "Mikhail Kutuzov" }, { "name": "Michael Andreas Barclay de Tolly" }, { "name": "Pyotr Bagration", "fate": "mortally wounded" }]
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Michel Ney"
+      },
+      {
+        "name": "Louis-Nicolas Davout",
+        "fate": "wounded"
+      },
+      {
+        "name": "Eugène de Beauharnais"
+      },
+      {
+        "name": "Joachim Murat"
+      },
+      {
+        "name": "Józef Poniatowski"
+      }
+    ],
+    "b": [
+      {
+        "name": "Mikhail Kutuzov"
+      },
+      {
+        "name": "Michael Andreas Barclay de Tolly"
+      },
+      {
+        "name": "Pyotr Bagration",
+        "fate": "mortally wounded"
+      }
+    ]
   },
   "strength": {
-    "a": { "low": 130000, "high": 135000, "kind": "troops", "confidence": "medium" },
-    "b": { "low": 120000, "high": 155000, "kind": "troops", "confidence": "disputed", "note": "The higher figure includes militia and Cossacks." }
+    "a": {
+      "low": 130000,
+      "high": 135000,
+      "kind": "troops",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 120000,
+      "high": 155000,
+      "kind": "troops",
+      "confidence": "disputed",
+      "note": "The higher figure includes militia and Cossacks."
+    }
   },
   "casualties": {
-    "a": { "low": 28000, "high": 35000, "confidence": "disputed" },
-    "b": { "low": 39000, "high": 45000, "confidence": "disputed" }
+    "a": {
+      "low": 28000,
+      "high": 35000,
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 39000,
+      "high": 45000,
+      "confidence": "disputed"
+    }
   },
-  "result": { "winner": "a", "outcome": "pyrrhic", "label": "French tactical victory; Russian army withdraws intact" },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "French tactical victory; Russian army withdraws intact"
+  },
   "cause": "Napoleon invaded Russia in June 1812 to force Tsar Alexander back into the Continental System; Kutuzov finally made a stand before Moscow.",
   "summary": "Napoleon chose frontal assaults over a wide flanking move. Through the day his corps attacked the Bagration flèches and the Great (Raevsky) Redoubt in waves under massive artillery fire. Both positions fell by afternoon at enormous cost, but Napoleon refused to commit the Imperial Guard to finish the battle. That night the Russian army withdrew in good order.",
+  "backstory": "Napoleon invaded Russia in June 1812 with the largest army Europe had seen. The Russian armies retreated, burning supplies. Under pressure to defend Moscow, the new commander Kutuzov made a stand at Borodino, about 110 km west of the city, fortifying the Raevsky redoubt and the Bagration flèches.",
+  "phases": [
+    {
+      "title": "The flèches",
+      "time": "7 September, morning",
+      "description": "Davout and Ney attacked the Bagration flèches, which changed hands several times; Bagration was mortally wounded."
+    },
+    {
+      "title": "The Raevsky redoubt",
+      "time": "Midday–afternoon",
+      "description": "After repeated attacks, French cavalry and infantry stormed the great redoubt in the centre."
+    },
+    {
+      "title": "No Guard",
+      "time": "Evening",
+      "description": "Napoleon refused to commit his Imperial Guard. The Russians fell back to new positions and withdrew next day."
+    }
+  ],
   "significance": "Moscow was occupied a week later, but the city burned and Alexander would not negotiate. The Grande Armée began its disastrous retreat in October. Borodino's casualties, about 70,000 in a single day, were not exceeded until the First World War.",
   "sources": [
-    { "title": "Russia Against Napoleon: The True Story of the Campaigns of War and Peace", "author": "Dominic Lieven", "year": 2009, "type": "secondary" },
-    { "title": "Battle of Borodino", "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino", "type": "reference" }
+    {
+      "title": "Russia Against Napoleon: The True Story of the Campaigns of War and Peace",
+      "author": "Dominic Lieven",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Borodino",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "disputed" },
-  "wikipedia": "Battle of Borodino"
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Borodino",
+  "related": [
+    "berezina-1812"
+  ]
 }

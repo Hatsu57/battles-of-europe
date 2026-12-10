@@ -1,39 +1,144 @@
 {
   "id": "adrianople-378",
   "name": "Battle of Adrianople",
-  "date": { "start": "0378-08-09", "precision": "day" },
-  "location": { "lat": 41.69, "lng": 26.53, "place": "Near Hadrianopolis, Thrace", "modernCountry": "Turkey", "confidence": "low", "note": "The exact site, somewhere north of Hadrianopolis (Edirne), is not known." },
+  "date": {
+    "start": "0378-08-09",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 41.69,
+    "lng": 26.53,
+    "place": "Near Hadrianopolis, Thrace",
+    "modernCountry": "Turkey",
+    "confidence": "low",
+    "note": "The exact site, somewhere north of Hadrianopolis (Edirne), is not known."
+  },
   "war": "Gothic War (376–382)",
   "warId": "gothic-war-376-382",
   "type": "land",
   "tier": 1,
   "tierReason": "Emperor Valens was killed and much of the eastern field army destroyed; the Goths settled inside the empire as an armed people.",
   "belligerents": {
-    "a": { "name": "Goths", "parties": ["Thervingi", "Greuthungi", "Alans"] },
-    "b": { "name": "Eastern Roman Empire", "parties": ["Eastern Roman Empire"] }
+    "a": {
+      "name": "Goths",
+      "parties": [
+        "Thervingi",
+        "Greuthungi",
+        "Alans"
+      ]
+    },
+    "b": {
+      "name": "Eastern Roman Empire",
+      "parties": [
+        "Eastern Roman Empire"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "Fritigern" }, { "name": "Alatheus" }, { "name": "Saphrax" }],
-    "b": [{ "name": "Valens", "fate": "killed" }, { "name": "Sebastianus", "fate": "killed" }, { "name": "Trajanus", "fate": "killed" }]
+    "a": [
+      {
+        "name": "Fritigern"
+      },
+      {
+        "name": "Alatheus"
+      },
+      {
+        "name": "Saphrax"
+      }
+    ],
+    "b": [
+      {
+        "name": "Valens",
+        "fate": "killed"
+      },
+      {
+        "name": "Sebastianus",
+        "fate": "killed"
+      },
+      {
+        "name": "Trajanus",
+        "fate": "killed"
+      }
+    ]
   },
   "strength": {
-    "a": { "low": 10000, "high": 20000, "kind": "troops", "confidence": "disputed", "note": "Valens' scouts reported about 10,000 Goths (Ammianus); the true number, with the returning Greuthungi cavalry, was larger. Modern estimates vary widely." },
-    "b": { "low": 15000, "high": 30000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates." }
+    "a": {
+      "low": 10000,
+      "high": 20000,
+      "kind": "troops",
+      "confidence": "disputed",
+      "note": "Valens' scouts reported about 10,000 Goths (Ammianus); the true number, with the returning Greuthungi cavalry, was larger. Modern estimates vary widely."
+    },
+    "b": {
+      "low": 15000,
+      "high": 30000,
+      "kind": "troops",
+      "confidence": "disputed",
+      "note": "Modern estimates."
+    }
   },
   "casualties": {
-    "b": { "low": 10000, "high": 20000, "confidence": "disputed", "note": "Ammianus says two-thirds of the Roman army was lost; absolute numbers are modern estimates." },
-    "a": { "confidence": "unknown", "note": "Not recorded." }
+    "b": {
+      "low": 10000,
+      "high": 20000,
+      "confidence": "disputed",
+      "note": "Ammianus says two-thirds of the Roman army was lost; absolute numbers are modern estimates."
+    },
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
   },
-  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Gothic victory" },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Gothic victory"
+  },
   "cause": "Gothic refugees admitted across the Danube in 376 revolted after abuse by Roman officials; Valens attacked them without waiting for his western colleague's army.",
   "summary": "Valens marched on the Gothic wagon camp in the August heat, hoping to win alone before the Western emperor Gratian arrived. While negotiations dragged on, Roman units began the attack piecemeal; the return of the Greuthungi and Alan cavalry struck the Roman left, and the infantry was encircled and cut down. Valens died on the field and his body was never found.",
+  "backstory": "In 376 the Goths, fleeing the Huns, were allowed to cross the Danube into the Roman Empire. Roman officials exploited and starved them, and they rose in revolt, ravaging Thrace. Emperor Valens marched from the east to crush them. Rather than wait for his nephew Gratian's western army, he attacked at once, believing the Goths fewer than they were.",
+  "phases": [
+    {
+      "title": "Negotiations in the heat",
+      "time": "9 August 378",
+      "description": "Valens' army marched for hours in the summer heat to the Gothic wagon laager. Fritigern opened talks to buy time while the Greuthung cavalry returned from foraging."
+    },
+    {
+      "title": "Premature attack",
+      "description": "Roman units on the left engaged without orders and pushed up to the wagon circle."
+    },
+    {
+      "title": "The cavalry returns",
+      "description": "The Gothic cavalry under Alatheus and Saphrax fell on the Roman left, which collapsed. The infantry, packed together, was surrounded and cut down; Valens was killed and his body never found."
+    }
+  ],
   "significance": "The worst Roman defeat since Cannae in the eyes of contemporaries. The empire could not destroy the Goths and in 382 settled them south of the Danube under their own leaders, a precedent for the barbarian kingdoms that would replace Roman rule in the West.",
   "territorialChanges": "None immediately; the treaty of 382 settled the Goths as federates in the Balkans.",
   "sources": [
-    { "title": "Res Gestae, Book XXXI", "author": "Ammianus Marcellinus", "type": "primary" },
-    { "title": "Failure of Empire: Valens and the Roman State in the Fourth Century A.D.", "author": "Noel Lenski", "year": 2002, "type": "secondary" },
-    { "title": "Battle of Adrianople", "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople", "type": "reference" }
+    {
+      "title": "Res Gestae, Book XXXI",
+      "author": "Ammianus Marcellinus",
+      "type": "primary"
+    },
+    {
+      "title": "Failure of Empire: Valens and the Roman State in the Fourth Century A.D.",
+      "author": "Noel Lenski",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Adrianople",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "disputed", "note": "Only one detailed ancient account (Ammianus) survives; all numbers are modern estimates." },
-  "wikipedia": "Battle of Adrianople"
+  "confidence": {
+    "figures": "disputed",
+    "note": "Only one detailed ancient account (Ammianus) survives; all numbers are modern estimates."
+  },
+  "wikipedia": "Battle of Adrianople",
+  "related": [
+    "catalaunian-plains-451",
+    "abritus-251"
+  ]
 }

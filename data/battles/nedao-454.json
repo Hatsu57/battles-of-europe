@@ -1,0 +1,114 @@
+{
+  "id": "nedao-454",
+  "name": "Battle of Nedao",
+  "date": {
+    "start": "0454",
+    "precision": "approx",
+    "note": "Probably 454; some historians prefer 455."
+  },
+  "location": {
+    "lat": 46.5,
+    "lng": 19.5,
+    "place": "River Nedao, Pannonia",
+    "modernCountry": "Hungary",
+    "confidence": "low",
+    "note": "The River Nedao has not been identified; the point marks the Pannonian plain in general."
+  },
+  "war": "Revolt against the Huns",
+  "warId": "revolt-against-the-huns",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Broke the Hunnic Empire after Attila's death and freed the Germanic peoples of the Danube basin.",
+  "belligerents": {
+    "a": {
+      "name": "Gepids and allies",
+      "parties": [
+        "Gepids",
+        "Rugii",
+        "Heruli",
+        "Sciri",
+        "Suebi"
+      ]
+    },
+    "b": {
+      "name": "Huns",
+      "parties": [
+        "Huns",
+        "Allied peoples"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Ardaric"
+      }
+    ],
+    "b": [
+      {
+        "name": "Ellac",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Jordanes claims 30,000 Huns and allies fell, including Ellac; an unreliable figure."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Gepid-led victory"
+  },
+  "cause": "After Attila's death in 453 his sons fought over the succession, and the subject peoples led by the Gepid king Ardaric rose against them.",
+  "summary": "Little more than a year after Attila's death, the Gepids and other subject peoples defeated the Huns under Attila's eldest son Ellac at an unidentified river in Pannonia. The Hunnic Empire fell apart.",
+  "backstory": "Attila's empire held together a mosaic of Germanic, Iranian and other peoples through his personal authority. When he died suddenly in 453, his many sons divided the subject peoples among themselves 'like slaves', as Jordanes put it. Ardaric, king of the Gepids and once one of Attila's most trusted lieutenants, led a revolt of the subject peoples.",
+  "phases": [
+    {
+      "title": "The revolt",
+      "time": "453–454",
+      "description": "The Gepids and their allies rose against the sons of Attila."
+    },
+    {
+      "title": "Battle on the Nedao",
+      "time": "454",
+      "description": "In a great battle by the River Nedao in Pannonia, the coalition defeated the Huns; Attila's eldest son Ellac was killed."
+    }
+  ],
+  "significance": "The Huns withdrew east toward the Black Sea and never recovered their power. The Gepids took the Carpathian Basin, and Ostrogoths, Rugii, Heruli and others settled along the Danube frontier, shaping the next phase of the end of Roman rule in the West.",
+  "sources": [
+    {
+      "title": "Getica 50",
+      "author": "Jordanes",
+      "type": "primary"
+    },
+    {
+      "title": "The Fall of the Roman Empire: A New History",
+      "author": "Peter Heather",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Nedao",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nedao",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown",
+    "note": "Known almost entirely from Jordanes, writing a century later."
+  },
+  "wikipedia": "Battle of Nedao"
+}

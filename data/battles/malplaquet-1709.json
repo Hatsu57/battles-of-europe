@@ -1,0 +1,130 @@
+{
+  "id": "malplaquet-1709",
+  "name": "Battle of Malplaquet",
+  "date": {
+    "start": "1709-09-11",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.33,
+    "lng": 3.86,
+    "place": "Malplaquet, near Mons",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "War of the Spanish Succession",
+  "warId": "war-of-the-spanish-succession",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The bloodiest battle of the War of the Spanish Succession: the allies' costly win convinced many that the war could not be won outright.",
+  "belligerents": {
+    "a": {
+      "name": "Grand Alliance",
+      "parties": [
+        "Great Britain",
+        "Holy Roman Empire",
+        "Dutch Republic",
+        "Prussia"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Duke of Marlborough"
+      },
+      {
+        "name": "Prince Eugene of Savoy",
+        "fate": "wounded"
+      },
+      {
+        "name": "John William Friso, Prince of Orange"
+      }
+    ],
+    "b": [
+      {
+        "name": "Claude Louis Hector de Villars",
+        "fate": "wounded"
+      },
+      {
+        "name": "Louis-François de Boufflers"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 86,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 75,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 20,000–25,000 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 11,000–15,000 killed and wounded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "Allied pyrrhic victory"
+  },
+  "cause": "Marlborough and Eugene moved to besiege Mons; Marshal Villars entrenched in the woods south of it to block them.",
+  "summary": "Marlborough and Eugene attacked Villars' entrenched army between two woods at Malplaquet. They forced the French to withdraw and took Mons, but at the cost of losses far heavier than the French.",
+  "backstory": "After defeats at Ramillies (1706) and Oudenarde (1708) and the great frost of 1709, France was exhausted and sought peace, but rejected the allies' harsh terms. Villars, France's best general, was ordered to stop the allied advance. He fortified a gap between two woods at Malplaquet.",
+  "phases": [
+    {
+      "title": "Attacks on the woods",
+      "time": "11 September, morning",
+      "description": "The allies attacked the French entrenchments in the woods on both flanks. The Dutch under the Prince of Orange lost very heavily attacking the French right."
+    },
+    {
+      "title": "Centre weakened",
+      "description": "Villars drew troops from his centre to support the left; he was badly wounded in the knee."
+    },
+    {
+      "title": "Cavalry battle",
+      "time": "Afternoon",
+      "description": "Allied infantry took the central redoubts, and a great cavalry battle followed. Boufflers withdrew the French army in good order."
+    }
+  ],
+  "significance": "The slaughter shocked Europe and weakened support for Marlborough and the war in Britain, contributing to the Tories' victory in 1710 and the separate peace that led to the Treaties of Utrecht (1713). It remained the bloodiest battle in Europe until the Napoleonic era.",
+  "related": [
+    "blenheim-1704"
+  ],
+  "sources": [
+    {
+      "title": "Marlborough as Military Commander",
+      "author": "David Chandler",
+      "year": 1973,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Malplaquet",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Malplaquet",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Malplaquet",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Malplaquet"
+}

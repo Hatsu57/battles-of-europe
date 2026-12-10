@@ -1,0 +1,139 @@
+{
+  "id": "jena-auerstedt-1806",
+  "name": "Battle of Jena–Auerstedt",
+  "date": {
+    "start": "1806-10-14",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.93,
+    "lng": 11.53,
+    "place": "Jena and Auerstedt, Thuringia",
+    "modernCountry": "Germany",
+    "confidence": "high",
+    "note": "Two battles fought the same day about 20 km apart; the marker is at Jena."
+  },
+  "war": "War of the Fourth Coalition",
+  "warId": "war-of-the-fourth-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Napoleon and Davout shattered the Prussian army in a single day, and the Prussian state collapsed within weeks.",
+  "belligerents": {
+    "a": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    },
+    "b": {
+      "name": "Prussia and Saxony",
+      "parties": [
+        "Kingdom of Prussia",
+        "Electorate of Saxony"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Louis-Nicolas Davout"
+      }
+    ],
+    "b": [
+      {
+        "name": "Duke of Brunswick",
+        "fate": "mortally wounded"
+      },
+      {
+        "name": "Prince Hohenlohe"
+      },
+      {
+        "name": "Ernst von Rüchel"
+      },
+      {
+        "name": "Frederick William III"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "At Jena, about 54,000 engaged of some 90,000 available; at Auerstedt, Davout's corps of about 27,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "At Jena, about 38,000 under Hohenlohe plus Rüchel's 15,000; at Auerstedt, about 60,000 under Brunswick."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 5,000 at Jena and 7,000 at Auerstedt."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 25,000 killed and wounded and 25,000 captured on the day; tens of thousands more surrendered in the following weeks."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "Prussia, alarmed by Napoleon's reorganisation of Germany, declared war in October 1806 without waiting for its Russian allies.",
+  "summary": "On the same day Napoleon routed one Prussian army at Jena while Davout's single corps defeated the much larger main Prussian army at Auerstedt. The pursuit that followed destroyed the Prussian army as a fighting force within weeks.",
+  "backstory": "After Austerlitz, Napoleon created the Confederation of the Rhine and offered Hanover, which Prussia had been promised, back to Britain. Prussia mobilised and sent an ultimatum. Napoleon marched swiftly through the Thuringian Forest. On 14 October he attacked what he thought was the main Prussian army at Jena, while Davout's corps, marching north, ran into the real main army at Auerstedt.",
+  "phases": [
+    {
+      "title": "Jena",
+      "time": "14 October, morning",
+      "description": "Napoleon, with superior numbers, attacked Hohenlohe's army on the plateau above Jena and routed it; Rüchel's relief force arrived too late and was also beaten."
+    },
+    {
+      "title": "Auerstedt",
+      "time": "Same day",
+      "description": "Davout's single corps, outnumbered more than two to one, held off Brunswick's main army. Brunswick was mortally wounded and the king withdrew."
+    },
+    {
+      "title": "Pursuit",
+      "time": "October–November",
+      "description": "The French pursuit was relentless. Napoleon entered Berlin on 27 October; fortresses surrendered one after another."
+    }
+  ],
+  "significance": "The army of Frederick the Great collapsed. By the Treaty of Tilsit (1807) Prussia lost about half its territory. The humiliation drove the reforms of Stein, Hardenberg and Scharnhorst that rebuilt the Prussian state and army, which helped defeat Napoleon in 1813–1815.",
+  "related": [
+    "eylau-1807",
+    "friedland-1807"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Napoleon: A Life",
+      "author": "Andrew Roberts",
+      "year": 2014,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Jena",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Jena–Auerstedt",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Jena%E2%80%93Auerstedt",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Jena–Auerstedt"
+}

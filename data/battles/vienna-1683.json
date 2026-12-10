@@ -1,38 +1,133 @@
 {
   "id": "vienna-1683",
   "name": "Battle of Vienna",
-  "date": { "start": "1683-09-12", "precision": "day", "note": "The relief battle ended a siege that began on 14 July 1683." },
-  "location": { "lat": 48.25, "lng": 16.34, "place": "Kahlenberg heights and the approaches to Vienna", "modernCountry": "Austria", "confidence": "high" },
+  "date": {
+    "start": "1683-09-12",
+    "precision": "day",
+    "note": "The relief battle ended a siege that began on 14 July 1683."
+  },
+  "location": {
+    "lat": 48.25,
+    "lng": 16.34,
+    "place": "Kahlenberg heights and the approaches to Vienna",
+    "modernCountry": "Austria",
+    "confidence": "high"
+  },
   "war": "Great Turkish War",
   "warId": "great-turkish-war",
   "type": "land",
   "tier": 1,
   "tierReason": "Ended the Ottoman threat to Central Europe and launched the Habsburg reconquest of Hungary.",
   "belligerents": {
-    "a": { "name": "Holy League", "parties": ["Habsburg Monarchy", "Polish–Lithuanian Commonwealth", "Holy Roman Empire (Bavaria, Saxony, Franconia, Swabia)"] },
-    "b": { "name": "Ottoman Empire", "parties": ["Ottoman Empire", "Crimean Khanate", "Vassal contingents"] }
+    "a": {
+      "name": "Holy League",
+      "parties": [
+        "Habsburg Monarchy",
+        "Polish–Lithuanian Commonwealth",
+        "Holy Roman Empire (Bavaria, Saxony, Franconia, Swabia)"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire",
+        "Crimean Khanate",
+        "Vassal contingents"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "John III Sobieski" }, { "name": "Charles V, Duke of Lorraine" }, { "name": "Ernst Rüdiger von Starhemberg" }],
-    "b": [{ "name": "Kara Mustafa Pasha" }]
+    "a": [
+      {
+        "name": "John III Sobieski"
+      },
+      {
+        "name": "Charles V, Duke of Lorraine"
+      },
+      {
+        "name": "Ernst Rüdiger von Starhemberg"
+      }
+    ],
+    "b": [
+      {
+        "name": "Kara Mustafa Pasha"
+      }
+    ]
   },
   "strength": {
-    "a": { "low": 65000, "high": 80000, "kind": "troops", "confidence": "disputed", "note": "Relief army, plus the city garrison and militia." },
-    "b": { "confidence": "disputed", "note": "Estimates vary greatly; the army was much reduced by the two-month siege." }
+    "a": {
+      "low": 65000,
+      "high": 80000,
+      "kind": "troops",
+      "confidence": "disputed",
+      "note": "Relief army, plus the city garrison and militia."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Estimates vary greatly; the army was much reduced by the two-month siege."
+    }
   },
   "casualties": {
-    "a": { "low": 4500, "high": 4500, "kind": "killed-wounded", "confidence": "low", "note": "Approximate." },
-    "b": { "low": 15000, "high": 20000, "confidence": "low", "note": "About 15,000 killed and wounded and perhaps 5,000 captured on 12 September." }
+    "a": {
+      "low": 4500,
+      "high": 4500,
+      "kind": "killed-wounded",
+      "confidence": "low",
+      "note": "Approximate."
+    },
+    "b": {
+      "low": 15000,
+      "high": 20000,
+      "confidence": "low",
+      "note": "About 15,000 killed and wounded and perhaps 5,000 captured on 12 September."
+    }
   },
-  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Holy League victory" },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Holy League victory"
+  },
   "cause": "Grand Vizier Kara Mustafa besieged the Habsburg capital, backing the Hungarian revolt of Imre Thököly against Emperor Leopold I.",
   "summary": "After two months of siege, mining had brought Vienna close to falling. A relief army under King John III Sobieski descended from the wooded Kahlenberg on 12 September. After a day of fighting in the vineyards, Sobieski led one of the largest cavalry charges in history against the Ottoman camp, and the besieging army collapsed.",
+  "backstory": "Grand Vizier Kara Mustafa Pasha, supporting a Hungarian revolt against the Habsburgs, led a huge Ottoman army to besiege Vienna in July 1683. Emperor Leopold I fled the city. The garrison under Count Starhemberg held out against mines and assaults through the summer while a relief army formed under King John III Sobieski of Poland and Charles of Lorraine.",
+  "phases": [
+    {
+      "title": "The siege",
+      "time": "14 July–September",
+      "description": "Ottoman miners blew breaches in the walls; the defenders were close to collapse by early September."
+    },
+    {
+      "title": "Down the Kahlenberg",
+      "time": "12 September, morning",
+      "description": "The relief army descended from the Kahlenberg heights; German and Austrian troops fought their way through the vineyards on the left."
+    },
+    {
+      "title": "The winged hussars",
+      "time": "Late afternoon",
+      "description": "Sobieski led about 18,000 horsemen, with the Polish winged hussars at their head, in one of the largest cavalry charges in history. The Ottoman army broke and fled, abandoning its camp."
+    }
+  ],
   "significance": "Kara Mustafa was executed on the Sultan's orders. The Holy League went on the offensive and by the Treaty of Karlowitz (1699) the Habsburgs had won almost all of Hungary and Transylvania. The Ottoman advance into Central Europe was over for good.",
   "territorialChanges": "Indirect: the following war ended in the Treaty of Karlowitz (1699).",
   "sources": [
-    { "title": "The Siege of Vienna", "author": "John Stoye", "year": 1964, "type": "secondary" },
-    { "title": "Battle of Vienna", "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna", "type": "reference" }
+    {
+      "title": "The Siege of Vienna",
+      "author": "John Stoye",
+      "year": 1964,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Vienna",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+      "type": "reference"
+    }
   ],
-  "confidence": { "figures": "disputed" },
-  "wikipedia": "Battle of Vienna"
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Vienna",
+  "related": [
+    "vienna-1529",
+    "zenta-1697"
+  ]
 }

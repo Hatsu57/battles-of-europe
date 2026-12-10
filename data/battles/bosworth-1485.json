@@ -1,0 +1,133 @@
+{
+  "id": "bosworth-1485",
+  "name": "Battle of Bosworth Field",
+  "date": {
+    "start": "1485-08-22",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 52.58,
+    "lng": -1.45,
+    "place": "Near Fenn Lane, Market Bosworth, Leicestershire",
+    "modernCountry": "United Kingdom",
+    "confidence": "medium",
+    "note": "The site was relocated in 2009 by archaeological survey, about 3 km south-west of the traditional site."
+  },
+  "war": "Wars of the Roses",
+  "warId": "wars-of-the-roses",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed Richard III, the last English king to die in battle, and brought the Tudor dynasty to the throne.",
+  "belligerents": {
+    "a": {
+      "name": "House of Tudor",
+      "parties": [
+        "Lancastrians",
+        "Stanley forces",
+        "French mercenaries"
+      ]
+    },
+    "b": {
+      "name": "House of York",
+      "parties": [
+        "House of York"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Henry Tudor"
+      },
+      {
+        "name": "John de Vere, Earl of Oxford"
+      },
+      {
+        "name": "Sir William Stanley"
+      }
+    ],
+    "b": [
+      {
+        "name": "Richard III",
+        "fate": "killed"
+      },
+      {
+        "name": "John Howard, Duke of Norfolk",
+        "fate": "killed"
+      },
+      {
+        "name": "Henry Percy, Earl of Northumberland"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; Henry's army was smaller than Richard's."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "No reliable figures."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Tudor victory"
+  },
+  "cause": "Henry Tudor, the leading Lancastrian claimant, invaded from France to overthrow Richard III, who had taken the throne from his nephew Edward V in 1483.",
+  "summary": "Henry Tudor's smaller army met Richard III near Market Bosworth. Richard charged at Henry himself and nearly reached him, but Sir William Stanley's forces joined the fight against him and he was killed.",
+  "backstory": "Richard III's seizure of the crown and the disappearance of the princes in the Tower alienated many Yorkists. Henry Tudor, in exile in Brittany and France, promised to marry Edward IV's daughter Elizabeth to unite the houses. He landed in Wales in August 1485 with French mercenaries and gathered support on his march. The powerful Stanley brothers kept their forces apart, waiting to see which way to go.",
+  "phases": [
+    {
+      "title": "Oxford's attack",
+      "time": "22 August",
+      "description": "Henry's vanguard under the Earl of Oxford engaged Norfolk's division and gained the upper hand; Norfolk was killed."
+    },
+    {
+      "title": "Richard's charge",
+      "description": "Seeing Henry with a small escort, Richard led a cavalry charge to kill him, and cut down Henry's standard-bearer."
+    },
+    {
+      "title": "The Stanleys intervene",
+      "description": "Sir William Stanley's men attacked Richard's force. Richard was unhorsed and killed; Northumberland's division never engaged."
+    }
+  ],
+  "significance": "Henry VII founded the Tudor dynasty, which ruled England until 1603, and married Elizabeth of York. The battle is traditionally taken as the end of the Wars of the Roses and of medieval England. Richard's remains were found under a Leicester car park in 2012.",
+  "related": [
+    "towton-1461"
+  ],
+  "sources": [
+    {
+      "title": "Anglica Historia",
+      "author": "Polydore Vergil",
+      "type": "primary"
+    },
+    {
+      "title": "Bosworth 1485: A Battlefield Rediscovered",
+      "author": "Glenn Foard and Anne Curry",
+      "year": 2013,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Bosworth Field",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Bosworth Field",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Bosworth Field"
+}

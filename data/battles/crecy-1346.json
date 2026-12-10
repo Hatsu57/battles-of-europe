@@ -1,0 +1,148 @@
+{
+  "id": "crecy-1346",
+  "name": "Battle of Crécy",
+  "date": {
+    "start": "1346-08-26",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.25,
+    "lng": 1.88,
+    "place": "Crécy-en-Ponthieu, Somme",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Hundred Years' War",
+  "warId": "hundred-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first great English victory of the Hundred Years' War, where the longbow destroyed a much larger French army and killed a king and many great lords.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of England",
+      "parties": [
+        "Kingdom of England"
+      ]
+    },
+    "b": {
+      "name": "Kingdom of France",
+      "parties": [
+        "Kingdom of France",
+        "Bohemia",
+        "Genoese crossbowmen",
+        "Majorca"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Edward III"
+      },
+      {
+        "name": "Edward, the Black Prince"
+      }
+    ],
+    "b": [
+      {
+        "name": "Philip VI"
+      },
+      {
+        "name": "John of Bohemia",
+        "fate": "killed"
+      },
+      {
+        "name": "Charles of Alençon",
+        "fate": "killed"
+      },
+      {
+        "name": "Louis of Flanders",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 7000,
+      "high": 15000,
+      "kind": "troops",
+      "note": "Modern estimates vary widely.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 20000,
+      "high": 30000,
+      "kind": "troops",
+      "note": "Modern estimates; contemporary figures are much higher.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "Light, by all accounts; contemporary figures run to a few hundred at most."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Heralds counted more than 1,500 dead lords and knights in front of the English line alone; total losses were much higher but are not known."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive English victory"
+  },
+  "cause": "Edward III, claiming the French crown, landed in Normandy on a plundering expedition and was caught by Philip VI's army north of the Somme.",
+  "summary": "Edward III's dismounted men-at-arms and longbowmen held a slope near Crécy against a much larger French army. Repeated French cavalry charges were shot down; the King of Bohemia and much of the French nobility were killed.",
+  "backstory": "Edward III claimed the French throne through his mother. In July 1346 he landed in Normandy, sacked Caen and marched toward Flanders, burning the countryside. Philip VI gathered a large army and pursued him. Edward forced a crossing of the Somme at Blanchetaque and chose a defensive position on a slope near Crécy.",
+  "phases": [
+    {
+      "title": "Crossbow duel",
+      "time": "26 August, late afternoon",
+      "description": "Genoese crossbowmen advanced in the rain and were shot down by the English longbowmen."
+    },
+    {
+      "title": "Cavalry charges",
+      "time": "Evening into night",
+      "description": "The French knights rode over the retreating Genoese and charged uphill again and again, perhaps fifteen times, into the archers and dismounted men-at-arms. The blind King John of Bohemia was led into the fight and killed."
+    },
+    {
+      "title": "Retreat",
+      "time": "Night",
+      "description": "Philip VI, wounded, left the field. Next morning more French troops arriving were also destroyed."
+    }
+  ],
+  "significance": "Edward went on to besiege and take Calais, which stayed English until 1558. The battle established England as a major military power and the longbow as its decisive weapon, and badly damaged the prestige of the French crown.",
+  "related": [
+    "poitiers-1356",
+    "agincourt-1415"
+  ],
+  "sources": [
+    {
+      "title": "Chronicles",
+      "author": "Jean Froissart",
+      "type": "primary"
+    },
+    {
+      "title": "The Battle of Crécy, 1346",
+      "author": "Andrew Ayton and Philip Preston",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "The Hundred Years War I: Trial by Battle",
+      "author": "Jonathan Sumption",
+      "year": 1990,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Crécy",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Crécy"
+}

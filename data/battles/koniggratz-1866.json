@@ -1,0 +1,135 @@
+{
+  "id": "koniggratz-1866",
+  "name": "Battle of Königgrätz",
+  "altNames": [
+    "Battle of Sadowa"
+  ],
+  "date": {
+    "start": "1866-07-03",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.29,
+    "lng": 15.75,
+    "place": "Sadová, near Hradec Králové (Königgrätz), Bohemia",
+    "modernCountry": "Czech Republic",
+    "confidence": "high"
+  },
+  "war": "Austro-Prussian War",
+  "warId": "austro-prussian-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Prussia's victory expelled Austria from German affairs and made Prussia master of northern Germany.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Prussia",
+      "parties": [
+        "Kingdom of Prussia"
+      ]
+    },
+    "b": {
+      "name": "Austria and Saxony",
+      "parties": [
+        "Austrian Empire",
+        "Kingdom of Saxony"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Helmuth von Moltke"
+      },
+      {
+        "name": "Wilhelm I"
+      },
+      {
+        "name": "Crown Prince Friedrich Wilhelm"
+      },
+      {
+        "name": "Prince Friedrich Karl"
+      }
+    ],
+    "b": [
+      {
+        "name": "Ludwig von Benedek"
+      },
+      {
+        "name": "Crown Prince Albert of Saxony"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 220,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 215,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 9,000 killed, wounded and missing."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 44,000, including some 22,000 prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Prussian victory"
+  },
+  "cause": "Bismarck provoked war with Austria over the administration of Schleswig-Holstein to settle leadership of Germany.",
+  "summary": "Two Prussian armies attacked the Austrian army near Königgrätz but were held by its artillery until the Crown Prince's Second Army arrived on the Austrian flank. Nearly surrounded, the Austrians retreated with heavy losses.",
+  "backstory": "After the Danish war, Prussia and Austria quarrelled over the duchies. Bismarck allied with Italy and provoked war in June 1866. Moltke used railways to move three Prussian armies into Bohemia by separate routes, planning to unite them on the battlefield. Benedek concentrated the Austrian army near Königgrätz.",
+  "phases": [
+    {
+      "title": "Holding attack",
+      "time": "3 July, morning",
+      "description": "The Prussian First and Elbe armies attacked across the Bistritz in fog and rain; Austrian artillery inflicted heavy losses, especially in the Swiepwald forest."
+    },
+    {
+      "title": "The Second Army arrives",
+      "time": "Early afternoon",
+      "description": "Crown Prince Friedrich Wilhelm's Second Army arrived on the Austrian right flank and took the key village of Chlum."
+    },
+    {
+      "title": "Retreat",
+      "time": "Afternoon",
+      "description": "The Austrian army was nearly surrounded; its artillery and cavalry covered a retreat across the Elbe."
+    }
+  ],
+  "territorialChanges": "Peace of Prague, 1866: Prussia annexed Schleswig-Holstein, Hanover, Hesse-Kassel, Nassau and Frankfurt; Venetia passed to Italy.",
+  "significance": "Austria made peace within weeks. The German Confederation was dissolved, Prussia annexed Hanover, Hesse-Kassel, Nassau and Frankfurt, and formed the North German Confederation. Austria was excluded from Germany, reorganised as Austria-Hungary in 1867, and gave up Venetia to Italy.",
+  "related": [
+    "dybbol-1864",
+    "sedan-1870"
+  ],
+  "sources": [
+    {
+      "title": "The Austro-Prussian War: Austria's War with Prussia and Italy in 1866",
+      "author": "Geoffrey Wawro",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Königgrätz",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Königgrätz",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6niggr%C3%A4tz",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Königgrätz"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "marne-1914",
+  "name": "First Battle of the Marne",
+  "date": {
+    "start": "1914-09-05",
+    "end": "1914-09-12",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.95,
+    "lng": 3.4,
+    "place": "Along the Marne, between Paris and Verdun",
+    "modernCountry": "France",
+    "confidence": "high",
+    "note": "A battle along a front of over 200 km; the marker is in its western sector."
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Stopped the German invasion of France short of Paris, wrecking the Schlieffen plan and condemning both sides to a long war.",
+  "belligerents": {
+    "a": {
+      "name": "France and Britain",
+      "parties": [
+        "French Third Republic",
+        "British Expeditionary Force"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Joseph Joffre"
+      },
+      {
+        "name": "Joseph Gallieni"
+      },
+      {
+        "name": "Ferdinand Foch"
+      },
+      {
+        "name": "Louis Franchet d'Espèrey"
+      },
+      {
+        "name": "Sir John French"
+      }
+    ],
+    "b": [
+      {
+        "name": "Helmuth von Moltke the Younger"
+      },
+      {
+        "name": "Alexander von Kluck"
+      },
+      {
+        "name": "Karl von Bülow"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 1,000,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 750,000–900,000."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Very heavy: estimates of about 250,000 casualties on each side for the campaign are common; figures vary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Allied strategic victory"
+  },
+  "cause": "The German armies, wheeling through Belgium to envelop the French, turned east of Paris and exposed their flank.",
+  "summary": "As the German armies approached Paris, Kluck's army turned east and exposed its flank. The French and British counter-attacked into the gap that opened between two German armies, and the Germans retreated to the Aisne.",
+  "backstory": "Germany's war plan aimed to defeat France in six weeks by sweeping through Belgium, then turn on Russia. By early September German armies were near Paris, but they were exhausted and stretched. Kluck's First Army swung east of Paris, and a gap opened between it and Bülow's Second Army. Joffre, who had kept his nerve during the retreat, ordered a counter-offensive.",
+  "phases": [
+    {
+      "title": "Attack on the Ourcq",
+      "time": "5–6 September",
+      "description": "The new French Sixth Army, partly brought up from Paris in requisitioned taxis, attacked Kluck's flank; Kluck turned to meet it, widening the gap."
+    },
+    {
+      "title": "Into the gap",
+      "time": "6–9 September",
+      "description": "The BEF and Franchet d'Espèrey's Fifth Army advanced into the gap between the German First and Second Armies, while Foch held in the marshes of Saint-Gond."
+    },
+    {
+      "title": "German retreat",
+      "time": "9–12 September",
+      "description": "Fearing encirclement, the Germans ordered a retreat to the Aisne, where they dug in."
+    }
+  ],
+  "significance": "Germany's plan for a quick victory failed and Moltke was replaced. Both sides dug in on the Aisne, and attempts to outflank each other led to the 'race to the sea'. By November a line of trenches ran from the Channel to Switzerland.",
+  "related": [
+    "tannenberg-1914",
+    "ypres-1914"
+  ],
+  "sources": [
+    {
+      "title": "The Marne, 1914: The Opening of World War I and the Battle That Changed the World",
+      "author": "Holger H. Herwig",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "First Battle of the Marne",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "First Battle of the Marne",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "First Battle of the Marne"
+}

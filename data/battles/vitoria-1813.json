@@ -1,0 +1,135 @@
+{
+  "id": "vitoria-1813",
+  "name": "Battle of Vitoria",
+  "date": {
+    "start": "1813-06-21",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 42.85,
+    "lng": -2.67,
+    "place": "Vitoria-Gasteiz, Basque Country",
+    "modernCountry": "Spain",
+    "confidence": "high"
+  },
+  "war": "Peninsular War",
+  "warId": "peninsular-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Wellington broke French rule in Spain, capturing King Joseph's baggage and nearly all his guns.",
+  "belligerents": {
+    "a": {
+      "name": "Britain, Portugal and Spain",
+      "parties": [
+        "United Kingdom",
+        "Portugal",
+        "Spain"
+      ]
+    },
+    "b": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire",
+        "Bonapartist Spain"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Arthur Wellesley, Marquess of Wellington"
+      },
+      {
+        "name": "Rowland Hill"
+      },
+      {
+        "name": "Thomas Graham"
+      }
+    ],
+    "b": [
+      {
+        "name": "Joseph Bonaparte"
+      },
+      {
+        "name": "Jean-Baptiste Jourdan"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 75,000–80,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 57,000–60,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 5,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 8,000, plus 151 of their 153 guns and the whole baggage train."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive allied victory"
+  },
+  "cause": "Wellington advanced into northern Spain to drive the French out, outflanking each French defensive position.",
+  "summary": "Wellington's army attacked King Joseph's French army at Vitoria in four converging columns. The French fled, abandoning almost all their artillery and an enormous baggage train, whose plunder distracted the pursuers.",
+  "backstory": "Napoleon's losses in Russia forced him to withdraw troops from Spain. In May 1813 Wellington advanced, turning the French positions by marching round their northern flank. King Joseph's army fell back to Vitoria with a vast convoy of loot, officials and families.",
+  "phases": [
+    {
+      "title": "Converging columns",
+      "time": "21 June, morning",
+      "description": "Wellington attacked in four columns: Hill from the south, two central columns across the Zadorra river, and Graham from the north to cut the road to France."
+    },
+    {
+      "title": "Bridges over the Zadorra",
+      "description": "A local guide showed troops an unguarded bridge; the British crossed and the French centre fell back."
+    },
+    {
+      "title": "Rout and plunder",
+      "time": "Evening",
+      "description": "The French line collapsed and Joseph's army fled east, leaving its guns, the royal baggage and millions in coin. Many allied troops stopped to loot, which saved the French army from destruction."
+    }
+  ],
+  "significance": "French rule in Spain was effectively over; Wellington crossed into France in October. News of the battle encouraged Austria to join the Sixth Coalition. Beethoven wrote 'Wellington's Victory' to celebrate it.",
+  "related": [
+    "bailen-1808",
+    "leipzig-1813"
+  ],
+  "sources": [
+    {
+      "title": "The Peninsular War: A New History",
+      "author": "Charles Esdaile",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "A History of the Peninsular War, vol. VI",
+      "author": "Charles Oman",
+      "year": 1922,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Vitoria",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Vitoria",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vitoria",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Vitoria"
+}

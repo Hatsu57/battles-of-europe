@@ -1,0 +1,132 @@
+{
+  "id": "ebro-1938",
+  "name": "Battle of the Ebro",
+  "date": {
+    "start": "1938-07-25",
+    "end": "1938-11-16",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 41.05,
+    "lng": 0.44,
+    "place": "Ebro river, around Gandesa, Catalonia",
+    "modernCountry": "Spain",
+    "confidence": "high"
+  },
+  "war": "Spanish Civil War",
+  "warId": "spanish-civil-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest and longest battle of the Spanish Civil War; it destroyed the Republic's last major army and led to the fall of Catalonia.",
+  "belligerents": {
+    "a": {
+      "name": "Nationalists",
+      "parties": [
+        "Nationalist Spain",
+        "Condor Legion",
+        "Italian air force"
+      ]
+    },
+    "b": {
+      "name": "Republicans",
+      "parties": [
+        "Spanish Republic",
+        "International Brigades"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Francisco Franco"
+      },
+      {
+        "name": "Fidel Dávila"
+      },
+      {
+        "name": "Juan Yagüe"
+      }
+    ],
+    "b": [
+      {
+        "name": "Juan Modesto"
+      },
+      {
+        "name": "Enrique Líster"
+      },
+      {
+        "name": "Manuel Tagüeña"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Large; strengthened during the battle."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 80,000–100,000 in the Army of the Ebro."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Heavy on both sides; estimates of total casualties run to over 100,000, including many tens of thousands of Republicans."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Nationalist victory"
+  },
+  "cause": "The Republic launched a surprise crossing of the Ebro to reconnect its divided territory and win time and foreign support.",
+  "summary": "The Republican Army of the Ebro made a surprise crossing of the river and advanced until stopped at Gandesa. Franco answered with months of attacks backed by superior air power and artillery, and by November the Republicans had been driven back across the Ebro, their army ruined.",
+  "backstory": "By mid-1938 Franco's Nationalists had cut Republican Spain in two by reaching the Mediterranean. The Republic's prime minister Juan Negrín hoped a major offensive would restore the link and keep the war going until a European war drew in Britain and France.",
+  "phases": [
+    {
+      "title": "Crossing",
+      "time": "25 July",
+      "description": "The Army of the Ebro crossed the river at night in boats and on improvised bridges and advanced about 40 km, but was stopped at Gandesa."
+    },
+    {
+      "title": "Counter-offensives",
+      "time": "August–October",
+      "description": "Franco chose to destroy the Republican army in place. In intense summer heat, with air superiority and heavy artillery, the Nationalists made repeated attacks in the Sierra de Pàndols and Cavalls."
+    },
+    {
+      "title": "Withdrawal",
+      "time": "November",
+      "description": "The Republicans were pushed back across the Ebro by 16 November. The International Brigades had been withdrawn in September."
+    }
+  ],
+  "significance": "The Republic lost its best remaining army. The Munich Agreement in September ended hope of help from Britain and France. Franco's forces overran Catalonia in early 1939, and the war ended in April 1939.",
+  "sources": [
+    {
+      "title": "The Battle for Spain: The Spanish Civil War 1936–1939",
+      "author": "Antony Beevor",
+      "year": 2006,
+      "type": "secondary"
+    },
+    {
+      "title": "The Spanish Civil War",
+      "author": "Hugh Thomas",
+      "year": 1961,
+      "type": "secondary"
+    },
+    {
+      "title": "Spanish Civil War",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of the Ebro",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ebro",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of the Ebro"
+}

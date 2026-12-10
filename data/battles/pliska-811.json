@@ -1,0 +1,117 @@
+{
+  "id": "pliska-811",
+  "name": "Battle of Pliska",
+  "altNames": [
+    "Battle of the Varbitsa Pass"
+  ],
+  "date": {
+    "start": "0811-07-26",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 42.97,
+    "lng": 26.65,
+    "place": "A pass in the Balkan Mountains (probably the Varbitsa Pass)",
+    "modernCountry": "Bulgaria",
+    "confidence": "low",
+    "note": "Named after the Bulgarian capital, which the Byzantines had just sacked; the battle was fought in a mountain pass to the south."
+  },
+  "war": "Byzantine–Bulgarian wars",
+  "warId": "byzantine-bulgarian-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed Emperor Nikephoros I and destroyed his army, the worst Byzantine defeat for centuries.",
+  "belligerents": {
+    "a": {
+      "name": "Bulgars",
+      "parties": [
+        "First Bulgarian Empire"
+      ]
+    },
+    "b": {
+      "name": "Byzantine Empire",
+      "parties": [
+        "Byzantine Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Krum"
+      }
+    ],
+    "b": [
+      {
+        "name": "Nikephoros I",
+        "fate": "killed"
+      },
+      {
+        "name": "Staurakios",
+        "fate": "mortally wounded"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "A large army; no reliable figure."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Most of the army, including the emperor and many senior officials, was killed."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Bulgarian victory"
+  },
+  "cause": "Nikephoros I invaded Bulgaria to crush Khan Krum and sacked his capital Pliska, but was caught in the mountains on the way back.",
+  "summary": "After sacking the Bulgarian capital Pliska, Emperor Nikephoros I was trapped in a mountain pass by Khan Krum. A dawn attack destroyed the Byzantine army; the emperor was killed and his skull made into a drinking cup.",
+  "backstory": "Khan Krum had expanded Bulgaria and taken the Byzantine fortress of Serdica (Sofia). In 811 Nikephoros invaded with a large army, defeated the Bulgarians, sacked and burned Pliska and refused Krum's offers of peace. As the army withdrew through the Balkan Mountains, Krum blocked the passes with wooden walls.",
+  "phases": [
+    {
+      "title": "The trap closes",
+      "time": "24–25 July 811",
+      "description": "The Byzantine army entered a narrow pass and found it blocked by palisades at both ends."
+    },
+    {
+      "title": "Dawn attack",
+      "time": "26 July",
+      "description": "Bulgarian forces attacked the camp at dawn. Panic spread; troops fleeing into a ditch and against the burning palisade were killed in large numbers. Nikephoros died in the fighting."
+    },
+    {
+      "title": "Aftermath",
+      "description": "Krum had the emperor's skull lined with silver and used as a drinking cup. Nikephoros' son Staurakios, gravely wounded, reigned only briefly."
+    }
+  ],
+  "significance": "The first emperor killed in battle since Valens in 378. Bulgaria emerged as a great power, and Krum went on to threaten Constantinople itself in 813. Byzantium did not seriously attempt to destroy Bulgaria again for almost two centuries.",
+  "sources": [
+    {
+      "title": "Chronicle",
+      "author": "Theophanes the Confessor",
+      "type": "primary"
+    },
+    {
+      "title": "Krum",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Pliska",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pliska",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Pliska"
+}

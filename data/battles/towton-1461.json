@@ -1,0 +1,132 @@
+{
+  "id": "towton-1461",
+  "name": "Battle of Towton",
+  "date": {
+    "start": "1461-03-29",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 53.84,
+    "lng": -1.27,
+    "place": "Towton, near Tadcaster, Yorkshire",
+    "modernCountry": "United Kingdom",
+    "confidence": "high"
+  },
+  "war": "Wars of the Roses",
+  "warId": "wars-of-the-roses",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Probably the largest and bloodiest battle ever fought on English soil; it secured the throne for Edward IV.",
+  "belligerents": {
+    "a": {
+      "name": "House of York",
+      "parties": [
+        "House of York"
+      ]
+    },
+    "b": {
+      "name": "House of Lancaster",
+      "parties": [
+        "House of Lancaster"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Edward IV"
+      },
+      {
+        "name": "Richard Neville, Earl of Warwick"
+      },
+      {
+        "name": "Lord Fauconberg"
+      }
+    ],
+    "b": [
+      {
+        "name": "Henry Beaufort, Duke of Somerset"
+      },
+      {
+        "name": "Henry Percy, Earl of Northumberland",
+        "fate": "killed"
+      },
+      {
+        "name": "Andrew Trollope",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely; both armies were very large by English standards."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary widely."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Contemporary letters report about 28,000 dead, from the heralds' count; modern historians think the true figure much lower but still very high."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Yorkist victory"
+  },
+  "cause": "Edward of York had just proclaimed himself king in London; he marched north to destroy the Lancastrian army of Henry VI and Queen Margaret.",
+  "summary": "Two very large armies fought for hours in a snowstorm on Palm Sunday 1461. The Yorkist archers won the opening exchange with the wind behind them, and the Lancastrians broke after a long melee; many were killed in the rout.",
+  "backstory": "The struggle between Lancaster and York for the throne had seen Richard of York killed at Wakefield in December 1460. His son Edward won at Mortimer's Cross, entered London and was proclaimed Edward IV in March 1461. The Lancastrians held the north. Edward marched to meet them.",
+  "phases": [
+    {
+      "title": "Arrows in the snow",
+      "time": "29 March (Palm Sunday)",
+      "description": "In a snowstorm blowing into the Lancastrians' faces, Fauconberg's archers shot and then withdrew, leaving the Lancastrians to waste their arrows short."
+    },
+    {
+      "title": "Hours of melee",
+      "description": "The Lancastrians advanced and the two armies fought hand to hand for hours."
+    },
+    {
+      "title": "Rout at Cock Beck",
+      "time": "Late afternoon",
+      "description": "Norfolk's late-arriving troops reinforced the Yorkists; the Lancastrian line broke. Many were killed in the flight across the Cock Beck, which tradition says ran red."
+    }
+  ],
+  "significance": "Edward IV's hold on the throne was secured; Henry VI and Margaret fled to Scotland. The scale of the slaughter was remembered for generations, and mass graves on the site have confirmed its brutality.",
+  "related": [
+    "bosworth-1485"
+  ],
+  "sources": [
+    {
+      "title": "Towton 1461: England's Bloodiest Battle",
+      "author": "Christopher Gravett",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "The Wars of the Roses",
+      "author": "Charles Ross",
+      "year": 1976,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Towton",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Towton",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Towton",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Towton"
+}

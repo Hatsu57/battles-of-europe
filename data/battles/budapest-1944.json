@@ -1,0 +1,126 @@
+{
+  "id": "budapest-1944",
+  "name": "Siege of Budapest",
+  "date": {
+    "start": "1944-12-29",
+    "end": "1945-02-13",
+    "precision": "day",
+    "note": "The city was encircled on 26 December 1944; dates are from the start of the siege to the fall of Buda."
+  },
+  "location": {
+    "lat": 47.5,
+    "lng": 19.04,
+    "place": "Budapest",
+    "modernCountry": "Hungary",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "One of the longest and bloodiest city sieges of the war; its fall removed Germany's last ally and opened the way to Vienna.",
+  "belligerents": {
+    "a": {
+      "name": "Soviet Union and Romania",
+      "parties": [
+        "Soviet Union",
+        "Romania"
+      ]
+    },
+    "b": {
+      "name": "Germany and Hungary",
+      "parties": [
+        "Nazi Germany",
+        "Hungary (Arrow Cross regime)"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Rodion Malinovsky"
+      },
+      {
+        "name": "Fyodor Tolbukhin"
+      }
+    ],
+    "b": [
+      {
+        "name": "Karl Pfeffer-Wildenbruch",
+        "fate": "captured"
+      },
+      {
+        "name": "Iván Hindy",
+        "fate": "captured"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Large; varied over the siege."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 79,000 German and Hungarian troops were trapped in the city."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "low",
+      "note": "Very heavy: most of the garrison was killed or captured; about 38,000 civilians died. Soviet losses were also very heavy."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Soviet victory"
+  },
+  "cause": "Hitler ordered Budapest to be held as a fortress; Soviet forces surrounded it in December 1944.",
+  "summary": "Soviet and Romanian forces besieged Budapest for seven weeks. After savage street fighting in Pest and then in Buda, the trapped German and Hungarian garrison attempted a breakout, and almost all of it was killed or captured.",
+  "backstory": "In October 1944 Germany overthrew Hungary's regent Horthy, who was seeking an armistice, and installed the Arrow Cross. Soviet and Romanian forces advanced into Hungary, and on 26 December they encircled Budapest. Hitler refused to allow a breakout and launched relief attacks.",
+  "phases": [
+    {
+      "title": "Pest",
+      "time": "January 1945",
+      "description": "Street fighting in Pest; German relief attempts (Operation Konrad) failed. The Danube bridges were blown up as the defenders withdrew to Buda."
+    },
+    {
+      "title": "Buda",
+      "time": "Late January–February",
+      "description": "Fighting continued in the hills, castle and cellars of Buda; the Arrow Cross carried out mass killings of Jews."
+    },
+    {
+      "title": "Breakout",
+      "time": "11–13 February",
+      "description": "The garrison tried to break out through Soviet lines; almost all were killed or captured. Buda surrendered on 13 February."
+    }
+  ],
+  "significance": "Hungary, Germany's last European ally, was lost. Much of the city was destroyed. The siege tied down Soviet forces that might have advanced on Vienna or Berlin; Hitler's last offensive, at Lake Balaton in March 1945, also failed.",
+  "related": [
+    "vistula-oder-1945",
+    "berlin-1945"
+  ],
+  "sources": [
+    {
+      "title": "The Siege of Budapest: 100 Days in World War II",
+      "author": "Krisztián Ungváry",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Budapest",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Budapest",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Budapest",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Siege of Budapest"
+}

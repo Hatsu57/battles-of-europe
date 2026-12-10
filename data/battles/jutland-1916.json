@@ -1,0 +1,137 @@
+{
+  "id": "jutland-1916",
+  "name": "Battle of Jutland",
+  "altNames": [
+    "Skagerrakschlacht"
+  ],
+  "date": {
+    "start": "1916-05-31",
+    "end": "1916-06-01",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 56.7,
+    "lng": 5.9,
+    "place": "North Sea, off Jutland",
+    "modernCountry": "Denmark",
+    "confidence": "high",
+    "note": "Fought at sea about 100 km off the Danish coast."
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "naval",
+  "tier": 1,
+  "tierReason": "The largest naval battle of the First World War; the German fleet inflicted heavier losses but never again challenged British control of the North Sea.",
+  "belligerents": {
+    "a": {
+      "name": "United Kingdom",
+      "parties": [
+        "United Kingdom"
+      ]
+    },
+    "b": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "John Jellicoe"
+      },
+      {
+        "name": "David Beatty"
+      }
+    ],
+    "b": [
+      {
+        "name": "Reinhard Scheer"
+      },
+      {
+        "name": "Franz von Hipper"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 151,
+      "high": 151,
+      "kind": "ships",
+      "note": "151 warships, including 28 dreadnought battleships and 9 battlecruisers.",
+      "confidence": "high"
+    },
+    "b": {
+      "low": 99,
+      "high": 99,
+      "kind": "ships",
+      "note": "99 warships, including 16 dreadnoughts and 5 battlecruisers.",
+      "confidence": "high"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 6094,
+      "high": 6094,
+      "kind": "killed",
+      "note": "6,094 killed; 14 ships sunk, including 3 battlecruisers.",
+      "confidence": "high"
+    },
+    "b": {
+      "low": 2551,
+      "high": 2551,
+      "kind": "killed",
+      "note": "2,551 killed; 11 ships sunk, including a battlecruiser and a pre-dreadnought.",
+      "confidence": "high"
+    }
+  },
+  "result": {
+    "winner": "none",
+    "outcome": "inconclusive",
+    "label": "Inconclusive; British strategic advantage"
+  },
+  "cause": "The German High Seas Fleet tried to lure part of the British Grand Fleet into a trap; the British, reading German signals, put to sea in full strength.",
+  "summary": "The British Grand Fleet and the German High Seas Fleet met in the North Sea. The Germans sank more ships, including three British battlecruisers that blew up, but twice turned away from Jellicoe's battle line and escaped home in the night.",
+  "backstory": "Britain's blockade was slowly strangling Germany, and the German fleet was too small to break it in open battle. Scheer planned to draw out and destroy Beatty's battlecruisers. But British codebreakers had warned the Admiralty, and Jellicoe's Grand Fleet sailed too.",
+  "phases": [
+    {
+      "title": "Battlecruiser action",
+      "time": "31 May, afternoon",
+      "description": "Beatty's battlecruisers met Hipper's; Indefatigable and Queen Mary blew up. Beatty turned north, leading the Germans toward Jellicoe."
+    },
+    {
+      "title": "Fleets meet",
+      "time": "About 6:30 pm",
+      "description": "Jellicoe deployed and twice 'crossed the T' of the German line; Invincible blew up. Scheer turned away under cover of torpedo attacks."
+    },
+    {
+      "title": "Night escape",
+      "time": "Night of 31 May–1 June",
+      "description": "In confused night fighting the German fleet broke through the rear of the British fleet and returned to port."
+    }
+  ],
+  "significance": "Both sides claimed victory. Germany had inflicted greater losses, but its fleet stayed mostly in port for the rest of the war and the British blockade continued. Germany turned to unrestricted submarine warfare in 1917, which helped bring the United States into the war.",
+  "sources": [
+    {
+      "title": "The Rules of the Game: Jutland and British Naval Command",
+      "author": "Andrew Gordon",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Jutland",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Jutland",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "high"
+  },
+  "wikipedia": "Battle of Jutland"
+}

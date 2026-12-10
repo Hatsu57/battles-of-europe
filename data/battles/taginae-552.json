@@ -1,0 +1,120 @@
+{
+  "id": "taginae-552",
+  "name": "Battle of Taginae",
+  "altNames": [
+    "Battle of Busta Gallorum"
+  ],
+  "date": {
+    "start": "0552-07",
+    "precision": "approx",
+    "note": "Late June or July 552."
+  },
+  "location": {
+    "lat": 43.23,
+    "lng": 12.78,
+    "place": "Busta Gallorum, near Gualdo Tadino, Umbria",
+    "modernCountry": "Italy",
+    "confidence": "low"
+  },
+  "war": "Gothic War (535–554)",
+  "warId": "gothic-war-535-554",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed the army of the Ostrogothic king Totila and decided the long war for Italy in Byzantium's favour.",
+  "belligerents": {
+    "a": {
+      "name": "Byzantine Empire",
+      "parties": [
+        "Byzantine Empire",
+        "Lombard and Herul allies"
+      ]
+    },
+    "b": {
+      "name": "Ostrogoths",
+      "parties": [
+        "Ostrogothic Kingdom"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Narses"
+      }
+    ],
+    "b": [
+      {
+        "name": "Totila",
+        "fate": "killed"
+      },
+      {
+        "name": "Teia"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "No reliable figure; Narses' army is thought to have been considerably larger."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "No reliable figure."
+    }
+  },
+  "casualties": {
+    "b": {
+      "low": 6000,
+      "high": 6000,
+      "kind": "killed",
+      "note": "Procopius: about 6,000 Goths killed.",
+      "confidence": "low"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Byzantine victory"
+  },
+  "cause": "Justinian's reconquest of Italy had stalled as the Gothic king Totila retook most of the peninsula; Justinian sent the eunuch general Narses with a new army.",
+  "summary": "Narses met Totila in the Apennines with a larger, well-supplied army. He formed a strong dismounted centre with archers on the wings; the Gothic cavalry charged into the crossfire and was routed. Totila was mortally wounded.",
+  "backstory": "Byzantine forces under Belisarius had seemed to win Italy by 540, but under Totila the Goths reconquered most of it, taking Rome twice. In 551 Justinian gave the elderly court eunuch Narses the money and men to finish the war. Narses marched around the Adriatic coast with an army of Byzantine troops and Lombard, Herul and other allies, and headed for Rome along the Via Flaminia.",
+  "phases": [
+    {
+      "title": "Narses' trap",
+      "time": "Morning",
+      "description": "Narses dismounted his Lombard and Herul allies to form a solid centre and placed foot archers forward on both wings, forming a crescent."
+    },
+    {
+      "title": "Totila waits",
+      "description": "Totila delayed, waiting for 2,000 horsemen under Teia; Procopius describes him performing a display of horsemanship between the lines to buy time."
+    },
+    {
+      "title": "Charge and rout",
+      "time": "Afternoon",
+      "description": "The Gothic cavalry charged straight at the Byzantine centre and was shot down by the archers on its flanks. The Goths broke; Totila was mortally wounded in the flight."
+    }
+  ],
+  "significance": "The Ostrogothic kingdom's last field army was beaten again at Mons Lactarius later in 552, and Italy returned to Roman rule. But it was exhausted by twenty years of war, and the Lombards overran much of it from 568, ending Italy's political unity for 1,300 years.",
+  "sources": [
+    {
+      "title": "History of the Wars, Book VIII",
+      "author": "Procopius",
+      "type": "primary"
+    },
+    {
+      "title": "Battle of Taginae",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Taginae",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Taginae",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Taginae"
+}

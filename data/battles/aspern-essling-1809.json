@@ -1,0 +1,127 @@
+{
+  "id": "aspern-essling-1809",
+  "name": "Battle of Aspern-Essling",
+  "date": {
+    "start": "1809-05-21",
+    "end": "1809-05-22",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.21,
+    "lng": 16.5,
+    "place": "Aspern and Essling, east of Vienna",
+    "modernCountry": "Austria",
+    "confidence": "high"
+  },
+  "war": "War of the Fifth Coalition",
+  "warId": "war-of-the-fifth-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Archduke Charles inflicted Napoleon's first personal defeat in over a decade, showing that he could be beaten in the field.",
+  "belligerents": {
+    "a": {
+      "name": "Austrian Empire",
+      "parties": [
+        "Austrian Empire"
+      ]
+    },
+    "b": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Archduke Charles"
+      }
+    ],
+    "b": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Jean Lannes",
+        "fate": "mortally wounded"
+      },
+      {
+        "name": "André Masséna"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 95,000–100,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 66,000–77,000 across the river."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Very heavy: about 20,000–23,000 on each side."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Austrian victory"
+  },
+  "cause": "Napoleon crossed the Danube below Vienna to attack Archduke Charles' army on the Marchfeld.",
+  "summary": "Napoleon crossed the Danube and was attacked by Archduke Charles at the villages of Aspern and Essling. With the bridge behind him repeatedly broken by the flooded river, he could not bring over enough troops, and after two days of savage fighting he withdrew to the island of Lobau.",
+  "backstory": "Austria went to war again in 1809 hoping that Napoleon was tied down in Spain. Napoleon quickly took Vienna, but the Austrian army stood on the north bank of the Danube. He bridged the river via the island of Lobau and began crossing to the villages of Aspern and Essling.",
+  "phases": [
+    {
+      "title": "Bridges break",
+      "time": "21 May",
+      "description": "The Austrians attacked the French bridgehead; Aspern and Essling changed hands repeatedly. Floating mills and barges sent down the swollen river broke the bridge."
+    },
+    {
+      "title": "Lannes attacks",
+      "time": "22 May, morning",
+      "description": "With reinforcements across, Napoleon sent Lannes against the Austrian centre; Charles rallied his troops personally and the attack was stopped."
+    },
+    {
+      "title": "Withdrawal",
+      "time": "22 May, night",
+      "description": "The bridge broke again. Lannes was mortally wounded, and Napoleon withdrew to Lobau island."
+    }
+  ],
+  "significance": "Napoleon's first major defeat in person since 1799, and the death of Marshal Lannes, his close friend. It encouraged anti-French feeling across Germany. But six weeks later Napoleon crossed again, in strength, and won at Wagram.",
+  "related": [
+    "wagram-1809"
+  ],
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Thunder on the Danube: Napoleon's Defeat of the Habsburgs",
+      "author": "John H. Gill",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Aspern-Essling",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Aspern-Essling",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aspern-Essling",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Battle of Aspern-Essling"
+}

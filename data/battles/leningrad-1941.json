@@ -1,0 +1,143 @@
+{
+  "id": "leningrad-1941",
+  "name": "Siege of Leningrad",
+  "date": {
+    "start": "1941-09-08",
+    "end": "1944-01-27",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 59.94,
+    "lng": 30.31,
+    "place": "Leningrad (Saint Petersburg)",
+    "modernCountry": "Russia",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "A siege of almost 900 days in which perhaps a million civilians died, most of them from starvation; the city never fell.",
+  "belligerents": {
+    "a": {
+      "name": "Soviet Union",
+      "parties": [
+        "Soviet Union"
+      ]
+    },
+    "b": {
+      "name": "Germany and Finland",
+      "parties": [
+        "Nazi Germany",
+        "Finland",
+        "Spanish Blue Division"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Georgy Zhukov"
+      },
+      {
+        "name": "Leonid Govorov"
+      },
+      {
+        "name": "Kirill Meretskov"
+      },
+      {
+        "name": "Andrei Zhdanov"
+      }
+    ],
+    "b": [
+      {
+        "name": "Wilhelm von Leeb"
+      },
+      {
+        "name": "Georg von Küchler"
+      },
+      {
+        "name": "Carl Gustaf Emil Mannerheim"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied over the siege."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Varied over the siege."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "disputed",
+      "note": "Civilian deaths are estimated at about 800,000 to over 1,000,000, mostly from starvation; Soviet military losses on the Leningrad front were also very heavy."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Soviet victory"
+  },
+  "cause": "Germany aimed to capture or starve Leningrad, the Soviet Union's second city; Hitler chose to besiege rather than storm it.",
+  "summary": "German and Finnish forces cut Leningrad off for almost 900 days. In the first winter hundreds of thousands starved, while supplies trickled in across frozen Lake Ladoga. The city held until the siege was lifted in January 1944.",
+  "backstory": "Army Group North reached the shores of Lake Ladoga in September 1941, cutting Leningrad's land links, while the Finns advanced on the Karelian Isthmus. Hitler ordered that the city be starved into extinction rather than taken.",
+  "phases": [
+    {
+      "title": "Encirclement",
+      "time": "8 September 1941",
+      "description": "The fall of Shlisselburg cut the last land route; German shelling and bombing began."
+    },
+    {
+      "title": "The hunger winter",
+      "time": "1941–1942",
+      "description": "Rations fell to 125 grams of bread a day; hundreds of thousands died of hunger and cold. The 'Road of Life' across the ice of Lake Ladoga brought some supplies in and evacuated people."
+    },
+    {
+      "title": "Corridor opened",
+      "time": "January 1943",
+      "description": "Operation Iskra opened a narrow land corridor south of Lake Ladoga."
+    },
+    {
+      "title": "Siege lifted",
+      "time": "27 January 1944",
+      "description": "The Leningrad–Novgorod offensive drove the Germans back and ended the siege."
+    }
+  ],
+  "significance": "Leningrad never fell, but at a staggering human cost, perhaps the deadliest siege in history. Its endurance became a central symbol of Soviet resistance, and Shostakovich's Seventh Symphony was performed in the besieged city in 1942.",
+  "related": [
+    "moscow-1941",
+    "stalingrad-1942"
+  ],
+  "sources": [
+    {
+      "title": "Leningrad: Tragedy of a City Under Siege, 1941–44",
+      "author": "Anna Reid",
+      "year": 2011,
+      "type": "secondary"
+    },
+    {
+      "title": "The Battle for Leningrad, 1941–1944",
+      "author": "David M. Glantz",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Leningrad",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Leningrad",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Siege of Leningrad"
+}

@@ -1,40 +1,150 @@
 {
   "id": "waterloo-1815",
   "name": "Battle of Waterloo",
-  "date": { "start": "1815-06-18", "precision": "day" },
-  "location": { "lat": 50.679, "lng": 4.412, "place": "Mont-Saint-Jean, south of Waterloo", "modernCountry": "Belgium", "confidence": "high" },
+  "date": {
+    "start": "1815-06-18",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 50.679,
+    "lng": 4.412,
+    "place": "Mont-Saint-Jean, south of Waterloo",
+    "modernCountry": "Belgium",
+    "confidence": "high"
+  },
   "war": "War of the Seventh Coalition",
   "warId": "war-of-the-seventh-coalition",
   "type": "land",
   "tier": 1,
   "tierReason": "Napoleon's final defeat; it ended the Napoleonic Wars and his rule.",
   "belligerents": {
-    "a": { "name": "Seventh Coalition", "parties": ["United Kingdom", "Kingdom of Prussia", "United Kingdom of the Netherlands", "Hanover", "Brunswick", "Nassau"] },
-    "b": { "name": "French Empire", "parties": ["French Empire"] }
+    "a": {
+      "name": "Seventh Coalition",
+      "parties": [
+        "United Kingdom",
+        "Kingdom of Prussia",
+        "United Kingdom of the Netherlands",
+        "Hanover",
+        "Brunswick",
+        "Nassau"
+      ]
+    },
+    "b": {
+      "name": "French Empire",
+      "parties": [
+        "French Empire"
+      ]
+    }
   },
   "commanders": {
-    "a": [{ "name": "Duke of Wellington" }, { "name": "Gebhard Leberecht von Blücher" }, { "name": "William, Prince of Orange", "fate": "wounded" }],
-    "b": [{ "name": "Napoleon I" }, { "name": "Michel Ney" }]
+    "a": [
+      {
+        "name": "Duke of Wellington"
+      },
+      {
+        "name": "Gebhard Leberecht von Blücher"
+      },
+      {
+        "name": "William, Prince of Orange",
+        "fate": "wounded"
+      }
+    ],
+    "b": [
+      {
+        "name": "Napoleon I"
+      },
+      {
+        "name": "Michel Ney"
+      }
+    ]
   },
   "strength": {
-    "a": { "low": 118000, "high": 118000, "kind": "troops", "confidence": "medium", "note": "About 68,000 in Wellington's Anglo-allied army and about 50,000 Prussians engaged." },
-    "b": { "low": 72000, "high": 73000, "kind": "troops", "confidence": "medium" }
+    "a": {
+      "low": 118000,
+      "high": 118000,
+      "kind": "troops",
+      "confidence": "medium",
+      "note": "About 68,000 in Wellington's Anglo-allied army and about 50,000 Prussians engaged."
+    },
+    "b": {
+      "low": 72000,
+      "high": 73000,
+      "kind": "troops",
+      "confidence": "medium"
+    }
   },
   "casualties": {
-    "a": { "low": 24000, "high": 24000, "confidence": "medium", "note": "About 17,000 Anglo-allied and 7,000 Prussian." },
-    "b": { "low": 30000, "high": 33000, "confidence": "medium", "note": "24,000–26,000 killed and wounded plus 6,000–7,000 captured; thousands more deserted in the rout." }
+    "a": {
+      "low": 24000,
+      "high": 24000,
+      "confidence": "medium",
+      "note": "About 17,000 Anglo-allied and 7,000 Prussian."
+    },
+    "b": {
+      "low": 30000,
+      "high": 33000,
+      "confidence": "medium",
+      "note": "24,000–26,000 killed and wounded plus 6,000–7,000 captured; thousands more deserted in the rout."
+    }
   },
-  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Coalition victory" },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Coalition victory"
+  },
   "cause": "Napoleon returned from exile on Elba in March 1815; he struck at the Anglo-allied and Prussian armies in Belgium before the Coalition could unite against him.",
   "summary": "Napoleon delayed his attack on Wellington's ridge until late morning to let the ground dry. The fortified farm of Hougoumont absorbed a whole French corps; d'Erlon's infantry assault was thrown back by British heavy cavalry; Ney's massed cavalry charges broke against the infantry squares. As Blücher's Prussians pushed into Plancenoit on the French right, the final attack of the Imperial Guard was repulsed and the French army dissolved.",
+  "backstory": "Napoleon escaped from Elba in February 1815 and retook power. The Seventh Coalition mobilised. Napoleon struck first into Belgium, aiming to defeat Wellington's Anglo-allied army and Blücher's Prussians separately. On 16 June he beat the Prussians at Ligny while Ney held Wellington at Quatre Bras. Blücher retreated north, not east, keeping in touch with Wellington.",
+  "phases": [
+    {
+      "title": "Hougoumont",
+      "time": "18 June, about 11:30 am",
+      "description": "A diversionary attack on the walled farm of Hougoumont grew into a day-long fight."
+    },
+    {
+      "title": "D'Erlon's attack",
+      "time": "About 1:30 pm",
+      "description": "D'Erlon's corps attacked Wellington's left and was broken by British heavy cavalry, which then rode too far and was cut up."
+    },
+    {
+      "title": "Cavalry charges",
+      "time": "About 4–6 pm",
+      "description": "Ney led massed cavalry against the Allied squares without infantry support; La Haye Sainte fell. Prussians attacked Plancenoit on the French flank."
+    },
+    {
+      "title": "The Guard repulsed",
+      "time": "About 7:30 pm",
+      "description": "The Imperial Guard attacked and was repulsed; the French army broke as Wellington advanced and the Prussians pressed in."
+    }
+  ],
   "significance": "Napoleon abdicated four days later and was exiled to St Helena. The Congress of Vienna settlement held, and Europe saw no general war for a century. The battle became the most famous of the age.",
   "territorialChanges": "Second Treaty of Paris (1815): France reduced to its 1790 frontiers and placed under occupation.",
-  "related": ["austerlitz-1805", "borodino-1812"],
-  "sources": [
-    { "title": "The Battle: A New History of Waterloo", "author": "Alessandro Barbero", "year": 2005, "type": "secondary" },
-    { "title": "Waterloo: Napoleon's Last Gamble", "author": "Andrew Roberts", "year": 2005, "type": "secondary" },
-    { "title": "Battle of Waterloo", "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo", "type": "reference" }
+  "related": [
+    "austerlitz-1805",
+    "borodino-1812",
+    "leipzig-1813"
   ],
-  "confidence": { "figures": "medium" },
+  "sources": [
+    {
+      "title": "The Battle: A New History of Waterloo",
+      "author": "Alessandro Barbero",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Waterloo: Napoleon's Last Gamble",
+      "author": "Andrew Roberts",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Waterloo",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "medium"
+  },
   "wikipedia": "Battle of Waterloo"
 }

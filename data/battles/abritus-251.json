@@ -1,0 +1,126 @@
+{
+  "id": "abritus-251",
+  "name": "Battle of Abritus",
+  "altNames": [
+    "Battle of Forum Terebronii"
+  ],
+  "date": {
+    "start": "0251-06",
+    "precision": "approx",
+    "note": "June or July 251."
+  },
+  "location": {
+    "lat": 43.53,
+    "lng": 26.52,
+    "place": "Near Abritus (Razgrad), Moesia",
+    "modernCountry": "Bulgaria",
+    "confidence": "medium"
+  },
+  "war": "Gothic invasion of 250–251",
+  "warId": "gothic-invasion-250-251",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first time a Roman emperor was killed in battle by a foreign enemy; it exposed the empire's Danube frontier at the height of the third-century crisis.",
+  "belligerents": {
+    "a": {
+      "name": "Goths",
+      "parties": [
+        "Goths",
+        "Allied peoples under Cniva"
+      ]
+    },
+    "b": {
+      "name": "Roman Empire",
+      "parties": [
+        "Roman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Cniva"
+      }
+    ],
+    "b": [
+      {
+        "name": "Decius",
+        "fate": "killed"
+      },
+      {
+        "name": "Herennius Etruscus",
+        "fate": "killed"
+      },
+      {
+        "name": "Trebonianus Gallus"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Most of the Roman army was destroyed according to the ancient sources; no numbers survive."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Gothic victory"
+  },
+  "cause": "A Gothic army under Cniva crossed the Danube in 250 and sacked Philippopolis; Emperor Decius tried to trap it on its way home.",
+  "summary": "Pursuing a Gothic raiding army laden with plunder, Emperor Decius was lured onto marshy ground near Abritus, where his army was trapped and destroyed. Decius and his son died; the Goths went home with their booty.",
+  "backstory": "In 250 Gothic and allied war bands led by Cniva crossed the lower Danube, defeated Decius near Beroe and took the great city of Philippopolis in Thrace. Laden with booty and captives, they began to withdraw north in 251. Decius, determined to destroy them before they escaped, pursued with his son Herennius Etruscus.",
+  "phases": [
+    {
+      "title": "The trap",
+      "time": "Summer 251",
+      "description": "Cniva divided his army into three bodies and drew the Romans onto marshy ground near Abritus."
+    },
+    {
+      "title": "Death of Herennius",
+      "description": "Early in the fighting Decius' son Herennius was killed by an arrow. According to Jordanes, Decius told his troops that one soldier lost did not matter."
+    },
+    {
+      "title": "Destruction in the marsh",
+      "description": "Pursuing the retreating Goths into the swamp, the Romans became mired and were surrounded. Decius died and his body was never found."
+    }
+  ],
+  "significance": "Decius was the first emperor to die fighting a foreign enemy. His successor Trebonianus Gallus let the Goths leave with their prisoners and paid them to stay away, a humiliation that deepened the empire's crisis of invasions, plague and usurpations in the 250s and 260s.",
+  "sources": [
+    {
+      "title": "New History, Book 1",
+      "author": "Zosimus",
+      "type": "primary"
+    },
+    {
+      "title": "Getica 18",
+      "author": "Jordanes",
+      "type": "primary"
+    },
+    {
+      "title": "The Roman Empire at Bay, AD 180–395",
+      "author": "David S. Potter",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Abritus",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Abritus",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Abritus"
+}

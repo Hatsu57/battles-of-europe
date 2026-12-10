@@ -1,0 +1,117 @@
+{
+  "id": "kagul-1770",
+  "name": "Battle of Kagul",
+  "altNames": [
+    "Battle of Cahul"
+  ],
+  "date": {
+    "start": "1770-08-01",
+    "precision": "day",
+    "note": "1 August 1770 (Gregorian); 21 July Old Style."
+  },
+  "location": {
+    "lat": 45.68,
+    "lng": 28.4,
+    "place": "Near the Kagul river, Bessarabia",
+    "modernCountry": "Moldova",
+    "confidence": "high"
+  },
+  "war": "Russo-Turkish War (1768–1774)",
+  "warId": "russo-turkish-war-1768",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Rumyantsev's victory over a much larger Ottoman army, with the naval victory at Chesma, decided the war and led to Russia's breakthrough to the Black Sea.",
+  "belligerents": {
+    "a": {
+      "name": "Russian Empire",
+      "parties": [
+        "Russian Empire"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Pyotr Rumyantsev"
+      }
+    ],
+    "b": [
+      {
+        "name": "Ivazzade Halil Pasha"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "Usually given as about 17,000 men in the main army, plus detachments."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Russian accounts claim about 150,000, including Crimean Tatars nearby; certainly inflated."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 1,000 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Russian accounts claim about 20,000 Ottoman dead; uncertain."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Russian victory"
+  },
+  "cause": "The Ottoman grand vizier advanced with a large army to drive the Russians out of Moldavia.",
+  "summary": "Rumyantsev's small army advanced in divisional squares against the grand vizier's entrenched camp. After beating off a fierce janissary counter-attack, the Russians stormed the camp and the Ottoman army fled toward the Danube.",
+  "backstory": "War broke out in 1768 over Russian intervention in Poland. Rumyantsev's army in Moldavia had beaten Ottoman and Tatar forces at Larga in July 1770. The grand vizier crossed the Danube with the main Ottoman army and entrenched near the Kagul, while Crimean Tatars threatened Rumyantsev's rear.",
+  "phases": [
+    {
+      "title": "Divisional squares",
+      "time": "1 August, dawn",
+      "description": "Rumyantsev advanced in several large infantry squares against the Ottoman entrenched camp."
+    },
+    {
+      "title": "Janissary counter-attack",
+      "description": "Thousands of janissaries charged and broke into one square; Rumyantsev restored the line with reserves."
+    },
+    {
+      "title": "Storm of the camp",
+      "description": "The Russians stormed the Ottoman entrenchments; the army fled toward the Danube, abandoning its artillery and camp."
+    }
+  ],
+  "territorialChanges": "Treaty of Küçük Kaynarca, 1774: Russia gained Azov, Kerch, Kinburn and the coast between the Dnieper and Southern Bug; the Crimean Khanate became independent of the Ottomans.",
+  "significance": "Russia overran Moldavia and Wallachia. Combined with the destruction of the Ottoman fleet at Chesma, Kagul led to the Treaty of Küçük Kaynarca (1774), which gave Russia access to the Black Sea and made the Crimean Khanate independent, a step to its annexation in 1783.",
+  "sources": [
+    {
+      "title": "Ottoman Wars, 1700–1870: An Empire Besieged",
+      "author": "Virginia H. Aksan",
+      "year": 2007,
+      "type": "secondary"
+    },
+    {
+      "title": "Pyotr Aleksandrovich Rumyantsev",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Kagul",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kagul",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Kagul"
+}

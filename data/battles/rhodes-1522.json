@@ -1,0 +1,119 @@
+{
+  "id": "rhodes-1522",
+  "name": "Siege of Rhodes (1522)",
+  "date": {
+    "start": "1522-06-26",
+    "end": "1522-12-22",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 36.44,
+    "lng": 28.22,
+    "place": "Rhodes",
+    "modernCountry": "Greece",
+    "confidence": "high"
+  },
+  "war": "Ottoman–Hospitaller wars",
+  "warId": "ottoman-hospitaller-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Suleiman the Magnificent drove the Knights Hospitaller from Rhodes, giving the Ottomans control of the eastern Aegean.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire"
+      ]
+    },
+    "b": {
+      "name": "Knights Hospitaller",
+      "parties": [
+        "Knights of St John",
+        "Rhodian militia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Suleiman I"
+      },
+      {
+        "name": "Mustafa Pasha"
+      }
+    ],
+    "b": [
+      {
+        "name": "Philippe Villiers de L'Isle-Adam"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Contemporary figures are very large and not reliable."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 600–700 knights with several thousand soldiers and militia; uncertain."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Very heavy from assaults and disease; no reliable figure."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Ottoman victory; the Knights surrendered on terms"
+  },
+  "cause": "The Knights of St John used Rhodes as a base for raiding Ottoman shipping between Constantinople and Egypt.",
+  "summary": "Suleiman besieged the Knights of St John in their island fortress for six months. The knights beat off repeated assaults at great cost to the besiegers, but with no relief coming they surrendered on terms and left the island.",
+  "backstory": "The Hospitallers had held Rhodes since 1310 and beaten off an Ottoman siege in 1480. After conquering Belgrade in 1521, the young Sultan Suleiman sent a great fleet and army against the island. The knights, under Grand Master L'Isle-Adam, had strengthened the walls with modern bastions.",
+  "phases": [
+    {
+      "title": "Bombardment",
+      "time": "July–August",
+      "description": "Ottoman artillery pounded the walls while miners tunnelled under them; the defenders countermined."
+    },
+    {
+      "title": "General assaults",
+      "time": "September–November",
+      "description": "Repeated assaults, the greatest on 24 September, were driven back with very heavy losses."
+    },
+    {
+      "title": "Negotiated surrender",
+      "time": "December",
+      "description": "With no help coming from Christian Europe and the walls breached, the knights accepted honourable terms and sailed away on 1 January 1523."
+    }
+  ],
+  "territorialChanges": "Rhodes and the Dodecanese passed to the Ottoman Empire.",
+  "significance": "The eastern Mediterranean became an Ottoman sea. The knights wandered for seven years until Charles V gave them Malta in 1530, where they defeated Suleiman's next attack in 1565.",
+  "related": [
+    "malta-1565"
+  ],
+  "sources": [
+    {
+      "title": "Osman's Dream: The Story of the Ottoman Empire, 1300–1923",
+      "author": "Caroline Finkel",
+      "year": 2005,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Rhodes",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Rhodes (1522)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Siege of Rhodes (1522)"
+}

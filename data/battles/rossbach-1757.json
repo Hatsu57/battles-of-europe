@@ -1,0 +1,131 @@
+{
+  "id": "rossbach-1757",
+  "name": "Battle of Rossbach",
+  "date": {
+    "start": "1757-11-05",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.25,
+    "lng": 11.9,
+    "place": "Rossbach, Saxony",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "Seven Years' War",
+  "warId": "seven-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Frederick the Great routed a Franco-Imperial army twice his size in about 90 minutes, saving Prussia and making him a hero across Protestant Germany.",
+  "belligerents": {
+    "a": {
+      "name": "Kingdom of Prussia",
+      "parties": [
+        "Kingdom of Prussia"
+      ]
+    },
+    "b": {
+      "name": "France and the Holy Roman Empire",
+      "parties": [
+        "Kingdom of France",
+        "Reichsarmee"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Frederick II"
+      },
+      {
+        "name": "Friedrich Wilhelm von Seydlitz",
+        "fate": "wounded"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles de Rohan, Prince of Soubise"
+      },
+      {
+        "name": "Prince Joseph of Saxe-Hildburghausen"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 22,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 41,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 550 killed and wounded."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 10,000 killed, wounded and captured, including some 5,000 prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Prussian victory"
+  },
+  "cause": "A French and Imperial army advanced into Saxony to drive Frederick out; it tried to march round his flank.",
+  "summary": "As a Franco-Imperial army twice his size tried to march round his flank, Frederick hid his army behind a ridge. Seydlitz's cavalry crashed into the heads of the allied columns, Prussian infantry fired into the confused mass, and the allied army fled in about 90 minutes.",
+  "backstory": "In 1757 Prussia faced Austria, France, Russia, Sweden and the Holy Roman Empire. After defeat at Kolín in June, Frederick's position seemed desperate. A Franco-Imperial army under Soubise and Hildburghausen advanced into Saxony and tried to march round the Prussian left to cut Frederick off.",
+  "phases": [
+    {
+      "title": "The flank march",
+      "time": "5 November, afternoon",
+      "description": "The allied army marched in long columns to get round the Prussian flank. Frederick moved his army behind the Janus hill, out of sight."
+    },
+    {
+      "title": "Seydlitz charges",
+      "time": "About 3:30 pm",
+      "description": "Seydlitz's cavalry burst over the crest and smashed into the head of the allied columns, routing their cavalry."
+    },
+    {
+      "title": "Infantry and guns",
+      "description": "Prussian infantry and artillery fired into the disordered allied infantry, which broke and fled. Seydlitz's cavalry returned to complete the rout."
+    }
+  ],
+  "significance": "France did not attack Prussia directly again during the war, turning its main effort against Britain. Frederick became a German hero, and Britain increased its support for Prussia. A month later he turned east and won at Leuthen.",
+  "related": [
+    "leuthen-1757",
+    "kunersdorf-1759"
+  ],
+  "sources": [
+    {
+      "title": "Prussia's Glory: Rossbach and Leuthen 1757",
+      "author": "Christopher Duffy",
+      "year": 2003,
+      "type": "secondary"
+    },
+    {
+      "title": "The Seven Years War in Europe, 1756–1763",
+      "author": "Franz A. J. Szabo",
+      "year": 2008,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Rossbach",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Rossbach",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Rossbach"
+}

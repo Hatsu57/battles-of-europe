@@ -1,0 +1,122 @@
+{
+  "id": "gorlice-tarnow-1915",
+  "name": "Gorlice–Tarnów offensive",
+  "date": {
+    "start": "1915-05-02",
+    "end": "1915-06-22",
+    "precision": "day",
+    "note": "From the breakthrough to the recapture of Lemberg (Lviv)."
+  },
+  "location": {
+    "lat": 49.66,
+    "lng": 21.16,
+    "place": "Gorlice and Tarnów, Galicia",
+    "modernCountry": "Poland",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The German–Austrian breakthrough drove the Russians out of Galicia and Poland in the 'Great Retreat', one of the largest Central Powers victories of the war.",
+  "belligerents": {
+    "a": {
+      "name": "Central Powers",
+      "parties": [
+        "German Empire",
+        "Austria-Hungary"
+      ]
+    },
+    "b": {
+      "name": "Russian Empire",
+      "parties": [
+        "Russian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "August von Mackensen"
+      },
+      {
+        "name": "Hans von Seeckt"
+      },
+      {
+        "name": "Franz Conrad von Hötzendorf"
+      }
+    ],
+    "b": [
+      {
+        "name": "Radko Dimitriev"
+      },
+      {
+        "name": "Nikolai Ivanov"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "The attacking force at Gorlice was about 126,000, with heavy artillery."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 60,000 in the sector of the breakthrough."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "low",
+      "note": "Several hundred thousand over the campaign, including very large numbers of prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Central Powers victory"
+  },
+  "cause": "Austria-Hungary was near collapse after its defeats and the loss of Przemyśl; Germany sent an army to break the Russian front in Galicia.",
+  "summary": "After a short, intense bombardment, German and Austro-Hungarian forces broke through the thin Russian line between Gorlice and Tarnów. The Russians were driven out of Galicia, and the Great Retreat that followed cost them Poland and Lithuania.",
+  "backstory": "Russian armies had overrun Galicia and were pressing into the Carpathians, and Italy was about to join the Allies. Falkenhayn sent a new German Eleventh Army under Mackensen to attack between Gorlice and Tarnów, where the Russian line was thin and short of shells.",
+  "phases": [
+    {
+      "title": "Bombardment",
+      "time": "2 May",
+      "description": "A four-hour bombardment by massed German and Austrian artillery destroyed the Russian trenches."
+    },
+    {
+      "title": "Breakthrough",
+      "time": "2–10 May",
+      "description": "German and Austro-Hungarian infantry broke the Russian Third Army, which retreated to the San."
+    },
+    {
+      "title": "The Great Retreat",
+      "time": "June–September",
+      "description": "Przemyśl and Lemberg were retaken; in July–August the Russians abandoned Russian Poland, including Warsaw, and Lithuania."
+    }
+  ],
+  "significance": "Austria-Hungary was saved, and Russia lost a vast area and huge numbers of men and guns. The Tsar took personal command of the army, tying the monarchy to defeat. The front moved hundreds of kilometres east.",
+  "sources": [
+    {
+      "title": "Breakthrough: The Gorlice–Tarnow Campaign, 1915",
+      "author": "Richard L. DiNardo",
+      "year": 2010,
+      "type": "secondary"
+    },
+    {
+      "title": "Gorlice-Tarnów Offensive",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Gorlice–Tarnów offensive",
+      "url": "https://en.wikipedia.org/wiki/Gorlice%E2%80%93Tarn%C3%B3w_offensive",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Gorlice–Tarnów offensive"
+}

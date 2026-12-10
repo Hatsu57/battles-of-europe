@@ -1,0 +1,112 @@
+{
+  "id": "nancy-1477",
+  "name": "Battle of Nancy",
+  "date": {
+    "start": "1477-01-05",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.67,
+    "lng": 6.18,
+    "place": "Outside Nancy, Lorraine",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "Burgundian Wars",
+  "warId": "burgundian-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed Charles the Bold and ended the dream of an independent Burgundian state between France and the Empire.",
+  "belligerents": {
+    "a": {
+      "name": "Lorraine and the Swiss",
+      "parties": [
+        "Duchy of Lorraine",
+        "Old Swiss Confederacy",
+        "Lower Union"
+      ]
+    },
+    "b": {
+      "name": "Burgundian State",
+      "parties": [
+        "Burgundian State"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "René II of Lorraine"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles the Bold",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; the Swiss contingent was large."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "Modern estimates vary; Charles' army was much smaller and weakened by winter."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "unknown",
+      "note": "Heavy, including the duke himself; no reliable total."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Lorraine–Swiss victory"
+  },
+  "cause": "Charles the Bold, defeated twice by the Swiss in 1476, tried to retake Nancy and the Duchy of Lorraine, which linked his northern and southern lands.",
+  "summary": "René of Lorraine and his Swiss allies attacked Charles the Bold's weakened army outside Nancy in the snow. A flanking column broke the Burgundians, and Charles was killed in the rout.",
+  "backstory": "Charles the Bold ruled a rich collection of lands from the Low Countries to Burgundy and wanted to join them into a kingdom. He conquered Lorraine in 1475, but the Swiss crushed him at Grandson and Morat in 1476, and René II retook Nancy. Charles besieged it again in winter with a depleted army.",
+  "phases": [
+    {
+      "title": "Flanking march",
+      "time": "5 January",
+      "description": "In snow, René's army, mostly Swiss pikemen, sent a strong column through the woods round the Burgundian right."
+    },
+    {
+      "title": "Collapse",
+      "description": "Attacked in front and flank, the Burgundian army broke."
+    },
+    {
+      "title": "Death of the duke",
+      "description": "Charles was killed in the rout; his body, stripped and frozen in a pond, was identified two days later."
+    }
+  ],
+  "territorialChanges": "The Duchy of Burgundy passed to France; the Burgundian Netherlands and Franche-Comté went to the Habsburgs through Mary of Burgundy.",
+  "significance": "Charles left only a daughter, Mary. France seized the Duchy of Burgundy and Picardy, while Mary's marriage to Maximilian of Habsburg brought the Low Countries to the Habsburgs, setting up two centuries of Franco-Habsburg rivalry. The Swiss pikemen became the most sought-after soldiers in Europe.",
+  "sources": [
+    {
+      "title": "Charles the Bold: The Last Valois Duke of Burgundy",
+      "author": "Richard Vaughan",
+      "year": 1973,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Nancy",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Nancy",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nancy",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Battle of Nancy"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "market-garden-1944",
+  "name": "Operation Market Garden",
+  "altNames": [
+    "Battle of Arnhem"
+  ],
+  "date": {
+    "start": "1944-09-17",
+    "end": "1944-09-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.98,
+    "lng": 5.91,
+    "place": "Arnhem, Nijmegen and Eindhoven",
+    "modernCountry": "Netherlands",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The largest airborne operation to that date failed to seize the Rhine bridge at Arnhem, ending hopes of finishing the war in 1944.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    },
+    "b": {
+      "name": "Allies",
+      "parties": [
+        "United Kingdom",
+        "United States",
+        "Poland",
+        "Canada",
+        "Netherlands"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Walter Model"
+      },
+      {
+        "name": "Kurt Student"
+      },
+      {
+        "name": "Wilhelm Bittrich"
+      }
+    ],
+    "b": [
+      {
+        "name": "Bernard Montgomery"
+      },
+      {
+        "name": "Frederick Browning"
+      },
+      {
+        "name": "Roy Urquhart"
+      },
+      {
+        "name": "Brian Horrocks"
+      },
+      {
+        "name": "James Gavin"
+      },
+      {
+        "name": "Maxwell Taylor"
+      },
+      {
+        "name": "Stanisław Sosabowski"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Varied; included two SS panzer divisions refitting near Arnhem."
+    },
+    "b": {
+      "confidence": "medium",
+      "note": "About 35,000 airborne troops plus XXX Corps on the ground."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "disputed",
+      "note": "Estimates range from about 3,300 to over 10,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 15,000–17,000 casualties. Of about 10,000 men of the British 1st Airborne Division at Arnhem, only about 2,400 were withdrawn."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "German victory"
+  },
+  "cause": "Montgomery planned to use airborne troops to seize a corridor of bridges across the Dutch rivers so that ground forces could cross the Rhine and outflank the Siegfried Line.",
+  "summary": "Airborne divisions seized a chain of bridges across the Netherlands while ground forces drove north to link up. The bridges at Eindhoven and Nijmegen were taken, but at Arnhem British paratroopers held one end of the Rhine bridge for four days before being overwhelmed.",
+  "backstory": "After the breakout from Normandy, the Allies advanced rapidly but their supply lines were stretched. Montgomery persuaded Eisenhower to back a bold thrust: American airborne divisions would take bridges at Eindhoven and Nijmegen and the British 1st Airborne the Rhine bridge at Arnhem, while XXX Corps drove up a single road to link them.",
+  "phases": [
+    {
+      "title": "Drops",
+      "time": "17 September",
+      "description": "Airborne divisions landed by day. At Arnhem the British landed far from the bridge, and only one battalion under John Frost reached its northern end."
+    },
+    {
+      "title": "The corridor",
+      "time": "18–20 September",
+      "description": "XXX Corps fought up the narrow road. At Nijmegen, American paratroopers crossed the Waal in boats under fire to take the bridge."
+    },
+    {
+      "title": "Arnhem bridge falls",
+      "time": "21 September",
+      "description": "After four days, Frost's men were overwhelmed by SS panzer troops."
+    },
+    {
+      "title": "Withdrawal",
+      "time": "25–26 September",
+      "description": "The rest of the 1st Airborne, trapped at Oosterbeek, was withdrawn across the Rhine at night; most were killed or captured."
+    }
+  ],
+  "significance": "The Allies held a salient up to the Rhine, but the war did not end in 1944. In the 'Hunger Winter' that followed, about 20,000 Dutch civilians died in the German-held north. The battle became famous through the book and film 'A Bridge Too Far'.",
+  "related": [
+    "normandy-1944",
+    "bulge-1944"
+  ],
+  "sources": [
+    {
+      "title": "Arnhem 1944: The Airborne Battle",
+      "author": "Martin Middlebrook",
+      "year": 1994,
+      "type": "secondary"
+    },
+    {
+      "title": "A Bridge Too Far",
+      "author": "Cornelius Ryan",
+      "year": 1974,
+      "type": "secondary"
+    },
+    {
+      "title": "Operation Market Garden",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Operation Market Garden",
+      "url": "https://en.wikipedia.org/wiki/Operation_Market_Garden",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikipedia": "Operation Market Garden"
+}

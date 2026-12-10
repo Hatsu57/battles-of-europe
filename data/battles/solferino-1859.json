@@ -1,0 +1,136 @@
+{
+  "id": "solferino-1859",
+  "name": "Battle of Solferino",
+  "altNames": [
+    "Battle of Solferino and San Martino"
+  ],
+  "date": {
+    "start": "1859-06-24",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 45.37,
+    "lng": 10.57,
+    "place": "Solferino and San Martino, south of Lake Garda",
+    "modernCountry": "Italy",
+    "confidence": "high"
+  },
+  "war": "Second Italian War of Independence",
+  "warId": "second-italian-war-of-independence",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The decisive battle of the war that began Italian unification; its suffering inspired the founding of the Red Cross.",
+  "belligerents": {
+    "a": {
+      "name": "France and Sardinia",
+      "parties": [
+        "Second French Empire",
+        "Kingdom of Sardinia"
+      ]
+    },
+    "b": {
+      "name": "Austrian Empire",
+      "parties": [
+        "Austrian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon III"
+      },
+      {
+        "name": "Victor Emmanuel II"
+      },
+      {
+        "name": "Patrice de MacMahon"
+      }
+    ],
+    "b": [
+      {
+        "name": "Franz Joseph I"
+      },
+      {
+        "name": "Franz von Wimpffen"
+      },
+      {
+        "name": "Ludwig von Benedek"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 130,000–140,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 130,000–135,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 17,000 killed, wounded and missing."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 22,000 killed, wounded and missing."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Franco-Sardinian victory"
+  },
+  "cause": "France had allied with Piedmont-Sardinia to drive Austria out of northern Italy; the armies met south of Lake Garda.",
+  "summary": "Some 300,000 men fought along a 20-km front south of Lake Garda in the last great battle commanded by monarchs in person. The French broke the Austrian centre at Solferino and the Austrians withdrew.",
+  "backstory": "Cavour, prime minister of Piedmont-Sardinia, had secretly agreed with Napoleon III to provoke a war with Austria. After Austria invaded Piedmont in April 1859, the French arrived and won at Magenta. The Austrians fell back to the Mincio, then advanced again, and the armies ran into each other on a front of over 20 km.",
+  "phases": [
+    {
+      "title": "Encounter battle",
+      "time": "24 June, morning",
+      "description": "The armies met unexpectedly; fighting broke out along the whole front."
+    },
+    {
+      "title": "Solferino taken",
+      "time": "Afternoon",
+      "description": "French troops stormed the heights and the tower of Solferino, breaking the Austrian centre. The Sardinians fought a separate battle at San Martino."
+    },
+    {
+      "title": "Storm and retreat",
+      "time": "Evening",
+      "description": "A violent thunderstorm ended the fighting; the Austrians withdrew across the Mincio."
+    }
+  ],
+  "territorialChanges": "Lombardy passed from Austria to Piedmont-Sardinia; Savoy and Nice were later ceded to France (1860).",
+  "significance": "Napoleon III, shaken by the carnage and fearing Prussia, made a quick peace at Villafranca; Austria gave up Lombardy, which passed to Piedmont. Central Italy and then the South joined in 1860, creating the Kingdom of Italy. Henri Dunant, who saw the wounded, wrote 'A Memory of Solferino', leading to the Red Cross (1863) and the Geneva Convention (1864).",
+  "sources": [
+    {
+      "title": "A Memory of Solferino",
+      "author": "Henry Dunant",
+      "type": "primary"
+    },
+    {
+      "title": "The Risorgimento and the Unification of Italy",
+      "author": "Derek Beales and Eugenio F. Biagini",
+      "year": 2002,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Solferino",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Solferino",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Solferino",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Solferino"
+}

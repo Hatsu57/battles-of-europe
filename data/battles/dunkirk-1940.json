@@ -1,0 +1,139 @@
+{
+  "id": "dunkirk-1940",
+  "name": "Battle of Dunkirk",
+  "altNames": [
+    "Dunkirk evacuation",
+    "Operation Dynamo"
+  ],
+  "date": {
+    "start": "1940-05-26",
+    "end": "1940-06-04",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.03,
+    "lng": 2.37,
+    "place": "Dunkirk",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "More than 338,000 Allied soldiers were evacuated from Dunkirk, saving Britain's army and allowing it to fight on after the fall of France.",
+  "belligerents": {
+    "a": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    },
+    "b": {
+      "name": "Allies",
+      "parties": [
+        "United Kingdom",
+        "France",
+        "Belgium"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Gerd von Rundstedt"
+      },
+      {
+        "name": "Ewald von Kleist"
+      },
+      {
+        "name": "Georg von Küchler"
+      }
+    ],
+    "b": [
+      {
+        "name": "Lord Gort"
+      },
+      {
+        "name": "Bertram Ramsay"
+      },
+      {
+        "name": "Jean-Marie Abrial"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "Several German armies surrounded the pocket."
+    },
+    "b": {
+      "confidence": "unknown",
+      "note": "About 400,000 Allied troops were in the pocket."
+    }
+  },
+  "casualties": {
+    "b": {
+      "confidence": "high",
+      "note": "338,226 soldiers were evacuated; about 40,000 French troops of the rearguard were captured. The British lost most of their equipment."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "German victory; Allied evacuation of 338,000 troops"
+  },
+  "cause": "The German breakthrough at Sedan cut off the British Expeditionary Force and French and Belgian armies in Flanders.",
+  "summary": "As German armies closed in, more than 338,000 British and French soldiers were taken off the harbour and beaches of Dunkirk by warships and hundreds of small civilian boats, while a French rearguard held the perimeter.",
+  "backstory": "After the panzers reached the Channel on 20 May, the Allied armies in the north were surrounded. On 24 May Hitler confirmed an order halting the panzers before Dunkirk, giving the Allies time to strengthen a perimeter. Admiral Ramsay organised Operation Dynamo from Dover.",
+  "phases": [
+    {
+      "title": "The perimeter",
+      "time": "26–28 May",
+      "description": "British and French troops held a shrinking perimeter around Dunkirk; Belgium surrendered on 28 May."
+    },
+    {
+      "title": "Evacuation",
+      "time": "27 May–4 June",
+      "description": "Destroyers, ferries and hundreds of 'little ships' took troops from the harbour mole and beaches under air attack."
+    },
+    {
+      "title": "French rearguard",
+      "time": "1–4 June",
+      "description": "The French rearguard held the perimeter to the end; Dunkirk fell on 4 June."
+    }
+  ],
+  "significance": "Britain saved the core of its army, though it lost almost all its heavy equipment. Churchill warned that 'wars are not won by evacuations', but the rescue strengthened Britain's resolve to fight on alone. France fell three weeks later.",
+  "related": [
+    "sedan-1940",
+    "battle-of-britain-1940"
+  ],
+  "sources": [
+    {
+      "title": "Dunkirk: Fight to the Last Man",
+      "author": "Hugh Sebag-Montefiore",
+      "year": 2006,
+      "type": "secondary"
+    },
+    {
+      "title": "The Miracle of Dunkirk",
+      "author": "Walter Lord",
+      "year": 1982,
+      "type": "secondary"
+    },
+    {
+      "title": "Dunkirk evacuation",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Dunkirk",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dunkirk",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "medium"
+  },
+  "wikipedia": "Battle of Dunkirk"
+}

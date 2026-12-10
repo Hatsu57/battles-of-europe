@@ -1,0 +1,140 @@
+{
+  "id": "vistula-oder-1945",
+  "name": "Vistula–Oder offensive",
+  "date": {
+    "start": "1945-01-12",
+    "end": "1945-02-02",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 51.76,
+    "lng": 19.46,
+    "place": "Central and southern Poland, from the Vistula to the Oder",
+    "modernCountry": "Poland",
+    "confidence": "high",
+    "note": "A front of several hundred kilometres; the marker is at Łódź."
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The Red Army advanced about 500 km in three weeks, liberating most of Poland and reaching the Oder 70 km from Berlin.",
+  "belligerents": {
+    "a": {
+      "name": "Soviet Union",
+      "parties": [
+        "Soviet Union",
+        "Polish People's Army"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Georgy Zhukov"
+      },
+      {
+        "name": "Ivan Konev"
+      }
+    ],
+    "b": [
+      {
+        "name": "Josef Harpe"
+      },
+      {
+        "name": "Ferdinand Schörner"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 2.2 million."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 450,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 194,000 casualties, including about 43,000 killed and missing (Krivosheev)."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "Several hundred thousand, including many captured; figures vary."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Soviet victory"
+  },
+  "cause": "The Red Army opened its final offensive toward Germany from bridgeheads on the Vistula.",
+  "summary": "Zhukov's and Konev's fronts broke out of their Vistula bridgeheads and advanced about 500 km in three weeks. Warsaw and Kraków were liberated, Auschwitz was reached, and Soviet tanks stood on the Oder 70 km from Berlin.",
+  "backstory": "After Bagration the front settled on the Vistula. The Soviets built up overwhelming forces in bridgeheads at Magnuszew, Puławy and Sandomierz. Hitler, focused on the Ardennes and Hungary, left the German front thinly held.",
+  "phases": [
+    {
+      "title": "Breakthrough",
+      "time": "12–14 January",
+      "description": "Konev and then Zhukov attacked from the bridgeheads after enormous bombardments and broke through."
+    },
+    {
+      "title": "Liberation of Poland",
+      "time": "17–19 January",
+      "description": "Warsaw, Kraków and Łódź were liberated."
+    },
+    {
+      "title": "Auschwitz",
+      "time": "27 January",
+      "description": "Soviet troops reached Auschwitz-Birkenau, finding about 7,000 surviving prisoners."
+    },
+    {
+      "title": "To the Oder",
+      "time": "Late January–2 February",
+      "description": "Soviet tank armies reached the Oder and seized bridgeholds about 70 km from Berlin. Millions of German civilians fled west."
+    }
+  ],
+  "significance": "Most of Poland was freed from German occupation, which was soon replaced by Soviet-backed communist rule. The offensive set up the final assault on Berlin in April 1945.",
+  "related": [
+    "bagration-1944",
+    "berlin-1945",
+    "warsaw-uprising-1944"
+  ],
+  "sources": [
+    {
+      "title": "Red Storm on the Reich: The Soviet March on Germany, 1945",
+      "author": "Christopher Duffy",
+      "year": 1991,
+      "type": "secondary"
+    },
+    {
+      "title": "When Titans Clashed: How the Red Army Stopped Hitler",
+      "author": "David M. Glantz and Jonathan M. House",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Soviet Casualties and Combat Losses in the Twentieth Century",
+      "author": "G. F. Krivosheev (ed.)",
+      "year": 1997,
+      "type": "secondary"
+    },
+    {
+      "title": "Vistula–Oder offensive",
+      "url": "https://en.wikipedia.org/wiki/Vistula%E2%80%93Oder_offensive",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Vistula–Oder offensive"
+}

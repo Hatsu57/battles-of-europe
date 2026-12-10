@@ -1,0 +1,122 @@
+{
+  "id": "constantinople-626",
+  "name": "Siege of Constantinople (626)",
+  "date": {
+    "start": "0626-07-29",
+    "end": "0626-08-07",
+    "precision": "day",
+    "note": "The main siege lasted from late July to 7 August 626."
+  },
+  "location": {
+    "lat": 41.02,
+    "lng": 28.93,
+    "place": "Constantinople",
+    "modernCountry": "Turkey",
+    "confidence": "high"
+  },
+  "war": "Byzantine–Sasanian War of 602–628",
+  "warId": "byzantine-sasanian-war-602-628",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The combined Avar, Slav and Persian siege of Constantinople failed, saving the Byzantine Empire at its lowest point.",
+  "belligerents": {
+    "a": {
+      "name": "Byzantine Empire",
+      "parties": [
+        "Byzantine Empire"
+      ]
+    },
+    "b": {
+      "name": "Avars, Slavs and Persians",
+      "parties": [
+        "Avar Khaganate",
+        "Slavs",
+        "Sasanian Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Patriarch Sergius"
+      },
+      {
+        "name": "Bonus (magister)"
+      }
+    ],
+    "b": [
+      {
+        "name": "Avar Khagan"
+      },
+      {
+        "name": "Shahrbaraz"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "unknown",
+      "note": "The garrison's size is not known."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "The Chronicon Paschale gives about 80,000 for the Avar army; uncertain."
+    }
+  },
+  "casualties": {
+    "total": {
+      "confidence": "unknown",
+      "note": "Not recorded."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Byzantine victory"
+  },
+  "cause": "While Emperor Heraclius campaigned deep in Persia, the Avars and the Persians coordinated an attack on his capital from both sides of the Bosporus.",
+  "summary": "The only time Constantinople was attacked on both sides at once. Avar and Slav forces assaulted the Land Walls while a Persian army waited across the Bosporus, but the Byzantine navy kept them apart and destroyed the Slav canoe fleet. The siege collapsed within ten days.",
+  "backstory": "The war with Persia had gone disastrously for Byzantium: the Persians held Syria, Palestine and Egypt. Heraclius gambled on carrying the war into Persia itself, leaving the capital to Patriarch Sergius and the official Bonus. In 626 a Persian army under Shahrbaraz camped at Chalcedon across the Bosporus, while the Avar Khagan brought a huge army of Avars and Slavs to the Land Walls.",
+  "phases": [
+    {
+      "title": "Assault on the walls",
+      "time": "Late July–August",
+      "description": "The Avars attacked the Theodosian Walls with siege towers and engines, without success."
+    },
+    {
+      "title": "The fleet cannot cross",
+      "description": "Byzantine warships held the Bosporus, so the Persians at Chalcedon could not join the Avars."
+    },
+    {
+      "title": "Defeat in the Golden Horn",
+      "time": "7 August",
+      "description": "A fleet of Slav dugout canoes trying to ferry troops was trapped and destroyed in the Golden Horn. The Avars burned their siege engines and withdrew."
+    }
+  ],
+  "significance": "The survival of the capital let Heraclius win the war: he crushed the Persians at Nineveh in 627 and recovered the lost provinces. The Avar Khaganate never recovered its prestige. The deliverance was credited to the Virgin Mary, protector of the city.",
+  "sources": [
+    {
+      "title": "Chronicon Paschale",
+      "type": "primary"
+    },
+    {
+      "title": "Chronicle",
+      "author": "Theophanes the Confessor",
+      "type": "primary"
+    },
+    {
+      "title": "Siege of Constantinople (626)",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Siege of Constantinople (626)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "unknown"
+  },
+  "wikipedia": "Siege of Constantinople (626)"
+}

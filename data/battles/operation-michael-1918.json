@@ -1,0 +1,145 @@
+{
+  "id": "operation-michael-1918",
+  "name": "Operation Michael",
+  "altNames": [
+    "German Spring Offensive",
+    "Kaiserschlacht"
+  ],
+  "date": {
+    "start": "1918-03-21",
+    "end": "1918-04-05",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 49.85,
+    "lng": 3,
+    "place": "Between Arras and the Oise, around Saint-Quentin",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "World War I",
+  "warId": "world-war-i",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Germany's last great bid to win the war in the west before American troops arrived in strength; it gained more ground than any offensive since 1914 but failed strategically.",
+  "belligerents": {
+    "a": {
+      "name": "German Empire",
+      "parties": [
+        "German Empire"
+      ]
+    },
+    "b": {
+      "name": "Allies",
+      "parties": [
+        "British Empire",
+        "France"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Erich Ludendorff"
+      },
+      {
+        "name": "Oskar von Hutier"
+      },
+      {
+        "name": "Otto von Below"
+      },
+      {
+        "name": "Georg von der Marwitz"
+      }
+    ],
+    "b": [
+      {
+        "name": "Douglas Haig"
+      },
+      {
+        "name": "Hubert Gough"
+      },
+      {
+        "name": "Julian Byng"
+      },
+      {
+        "name": "Philippe Pétain"
+      },
+      {
+        "name": "Ferdinand Foch"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 72 divisions in the attack."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "The British Fifth and Third Armies, about 26 divisions in the front line, with French reinforcements."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 239,000 casualties."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 178,000 British (including some 75,000 prisoners) and about 77,000 French casualties."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "pyrrhic",
+    "label": "German tactical success, strategic failure"
+  },
+  "cause": "With Russia out of the war, Germany moved divisions west and tried to win before the Americans arrived in large numbers.",
+  "summary": "After a massive bombardment in fog, German storm troops broke through the British Fifth Army and advanced up to 60 km in two weeks. But exhausted and short of supplies, they were stopped short of Amiens.",
+  "backstory": "The Treaty of Brest-Litovsk freed German divisions from the east. Ludendorff planned a series of offensives, beginning with a blow against the British south of Arras. New tactics, with a short, intense bombardment and storm troops infiltrating through weak points, were meant to restore movement to the war.",
+  "phases": [
+    {
+      "title": "The bombardment",
+      "time": "21 March, 4:40 am",
+      "description": "Over 6,000 German guns fired a five-hour bombardment, with gas, in thick fog."
+    },
+    {
+      "title": "Breakthrough",
+      "time": "21–26 March",
+      "description": "Storm troops broke through Gough's Fifth Army, which fell back up to 60 km. On 26 March Foch was appointed to coordinate the Allied armies."
+    },
+    {
+      "title": "Halt before Amiens",
+      "time": "27 March–5 April",
+      "description": "Exhausted German troops, outrunning their supplies and stopping to loot Allied depots, were halted short of the rail centre of Amiens at Villers-Bretonneux."
+    }
+  ],
+  "significance": "Germany gained ground but no decisive objective and lost many of its best troops in this and later offensives. The crisis led the Allies to unify their command under Foch. By July the German army was spent, and the Allies' counter-offensive began in August.",
+  "related": [
+    "amiens-1918"
+  ],
+  "sources": [
+    {
+      "title": "The Kaiser's Battle",
+      "author": "Martin Middlebrook",
+      "year": 1978,
+      "type": "secondary"
+    },
+    {
+      "title": "The German 1918 Offensives: A Case Study in the Operational Level of War",
+      "author": "David T. Zabecki",
+      "year": 2006,
+      "type": "secondary"
+    },
+    {
+      "title": "Operation Michael",
+      "url": "https://en.wikipedia.org/wiki/Operation_Michael",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Operation Michael"
+}

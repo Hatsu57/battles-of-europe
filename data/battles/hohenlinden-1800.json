@@ -1,0 +1,120 @@
+{
+  "id": "hohenlinden-1800",
+  "name": "Battle of Hohenlinden",
+  "date": {
+    "start": "1800-12-03",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 48.16,
+    "lng": 12,
+    "place": "Hohenlinden, east of Munich",
+    "modernCountry": "Germany",
+    "confidence": "high"
+  },
+  "war": "War of the Second Coalition",
+  "warId": "war-of-the-second-coalition",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Moreau's destruction of the main Austrian army in Germany forced Austria out of the war and led to the Treaty of Lunéville.",
+  "belligerents": {
+    "a": {
+      "name": "French Republic",
+      "parties": [
+        "French Republic"
+      ]
+    },
+    "b": {
+      "name": "Habsburg Monarchy and Bavaria",
+      "parties": [
+        "Habsburg Monarchy",
+        "Electorate of Bavaria"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Jean Victor Moreau"
+      },
+      {
+        "name": "Antoine Richepanse"
+      }
+    ],
+    "b": [
+      {
+        "name": "Archduke John of Austria"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "low",
+      "note": "About 56,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 60,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 3,000."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 13,000–14,000, including some 9,000 prisoners."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "After an armistice ended, the young Archduke John advanced through the forests east of Munich to attack Moreau's army.",
+  "summary": "Archduke John's Austrian columns advanced through a snowy forest toward Hohenlinden. The main column was held in front while a French division marched through the woods to attack its rear, and the Austrian army collapsed.",
+  "backstory": "After Marengo, an armistice in Germany expired in November 1800. The 18-year-old Archduke John took the offensive against Moreau's Army of the Rhine. His columns advanced through the snowy Ebersberg forest along narrow roads, expecting the French to retreat.",
+  "phases": [
+    {
+      "title": "Columns in the forest",
+      "time": "3 December, morning",
+      "description": "The main Austrian column emerged from the forest at Hohenlinden and was held by Grouchy and Ney; the other columns were slowed by snow and bad roads."
+    },
+    {
+      "title": "Richepanse's march",
+      "description": "Moreau sent Richepanse's division through the forest to fall on the rear of the Austrian main column."
+    },
+    {
+      "title": "Collapse",
+      "time": "Afternoon",
+      "description": "Attacked from front and rear in the forest, the Austrian centre disintegrated; thousands surrendered."
+    }
+  ],
+  "significance": "Moreau advanced to within reach of Vienna, and Austria signed an armistice. The Treaty of Lunéville (1801) confirmed French control of the left bank of the Rhine and ended the Second Coalition on the Continent.",
+  "related": [
+    "marengo-1800"
+  ],
+  "sources": [
+    {
+      "title": "The French Revolutionary Wars, 1787–1802",
+      "author": "T. C. W. Blanning",
+      "year": 1996,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Hohenlinden",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Battle of Hohenlinden",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hohenlinden",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Battle of Hohenlinden"
+}

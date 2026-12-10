@@ -1,0 +1,163 @@
+{
+  "id": "normandy-1944",
+  "name": "Battle of Normandy",
+  "altNames": [
+    "Operation Overlord",
+    "D-Day landings"
+  ],
+  "date": {
+    "start": "1944-06-06",
+    "end": "1944-08-25",
+    "precision": "day",
+    "note": "From D-Day to the liberation of Paris."
+  },
+  "location": {
+    "lat": 49.34,
+    "lng": -0.6,
+    "place": "Normandy beaches and hinterland",
+    "modernCountry": "France",
+    "confidence": "high"
+  },
+  "war": "World War II",
+  "warId": "world-war-ii",
+  "type": "amphibious",
+  "tier": 1,
+  "tierReason": "The largest seaborne invasion in history opened a second front in western Europe and led to the liberation of France.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "United States",
+        "United Kingdom",
+        "Canada",
+        "Free France",
+        "Poland",
+        "other Allies"
+      ]
+    },
+    "b": {
+      "name": "Nazi Germany",
+      "parties": [
+        "Nazi Germany"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Dwight D. Eisenhower"
+      },
+      {
+        "name": "Bernard Montgomery"
+      },
+      {
+        "name": "Omar Bradley"
+      },
+      {
+        "name": "Miles Dempsey"
+      },
+      {
+        "name": "Harry Crerar"
+      }
+    ],
+    "b": [
+      {
+        "name": "Gerd von Rundstedt"
+      },
+      {
+        "name": "Erwin Rommel",
+        "fate": "wounded"
+      },
+      {
+        "name": "Günther von Kluge",
+        "fate": "suicide"
+      },
+      {
+        "name": "Walter Model"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "confidence": "medium",
+      "note": "About 156,000 landed on D-Day; over 2 million by the end of August."
+    },
+    "b": {
+      "confidence": "low",
+      "note": "About 380,000 in Normandy in June, rising to about 640,000."
+    }
+  },
+  "casualties": {
+    "a": {
+      "confidence": "low",
+      "note": "About 226,000 casualties, including about 73,000 killed and missing."
+    },
+    "b": {
+      "confidence": "disputed",
+      "note": "Estimates of about 240,000 killed and wounded and about 200,000 captured."
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Allied victory"
+  },
+  "cause": "The Western Allies invaded northern France to open a second front against Germany.",
+  "summary": "On 6 June 1944 Allied forces landed on five Normandy beaches after airborne drops in the night. Weeks of hard fighting in the hedgerows and around Caen followed, until the Americans broke out in late July. German armies were trapped at Falaise and Paris was liberated on 25 August.",
+  "backstory": "After years of planning, the Allies assembled huge forces in Britain. Deception operations convinced Hitler that the main landing would come at the Pas-de-Calais. Rommel had strengthened the Atlantic Wall, but the Germans disagreed over where to place their panzer reserves.",
+  "phases": [
+    {
+      "title": "D-Day",
+      "time": "6 June",
+      "description": "After airborne landings in the night, Allied troops landed on five beaches: Utah, Omaha, Gold, Juno and Sword. Losses were heaviest at Omaha."
+    },
+    {
+      "title": "The bocage",
+      "time": "June–July",
+      "description": "The Allies fought through hedgerow country. British and Canadian attacks around Caen drew in most of the German armour; the Americans took Cherbourg and Saint-Lô."
+    },
+    {
+      "title": "Breakout",
+      "time": "25 July–August",
+      "description": "Operation Cobra broke through at Saint-Lô, and Patton's Third Army swept into Brittany and east. A German counter-attack at Mortain failed."
+    },
+    {
+      "title": "Falaise and Paris",
+      "time": "August",
+      "description": "German forces were nearly encircled in the Falaise pocket. Paris was liberated on 25 August."
+    }
+  ],
+  "significance": "Germany now faced a major front in the west as well as the east. Most of France and Belgium were liberated by September. The battle cost about 20,000 French civilian lives in Normandy, where many towns were destroyed.",
+  "related": [
+    "market-garden-1944",
+    "bulge-1944"
+  ],
+  "sources": [
+    {
+      "title": "Overlord: D-Day and the Battle for Normandy",
+      "author": "Max Hastings",
+      "year": 1984,
+      "type": "secondary"
+    },
+    {
+      "title": "D-Day: The Battle for Normandy",
+      "author": "Antony Beevor",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Normandy Invasion",
+      "author": "Encyclopaedia Britannica",
+      "type": "reference"
+    },
+    {
+      "title": "Operation Overlord",
+      "url": "https://en.wikipedia.org/wiki/Operation_Overlord",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikipedia": "Operation Overlord"
+}

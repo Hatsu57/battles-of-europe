@@ -165,3 +165,71 @@ export interface ImportedBattle {
   origin: "wikidata" | "wikipedia-list";
   sources: Source[];
 }
+
+/* ── Animated battle maps (data/maps/<battle id>.json) ── */
+
+/**
+ * A schematic battle map: a fixed 1000 × 620 canvas, north up, not to scale.
+ * Only movements described consistently in the battle's cited sources are
+ * drawn; anything uncertain stays out.
+ */
+export interface BattleMapData {
+  id: string; // battle id
+  /** Shown under the map: what the drawing is based on and how far to trust it. */
+  note: string;
+  /** Optional level of the map, e.g. "Operational map" for campaigns. */
+  scope?: "tactical" | "operational";
+  terrain: TerrainFeature[];
+  units: MapUnit[];
+  steps: MapStep[];
+}
+
+export interface TerrainFeature {
+  kind: "river" | "stream" | "road" | "ridge" | "hill" | "wood" | "marsh" | "sea" | "lake" | "town" | "village" | "label" | "wall";
+  /** SVG path (rivers, roads, areas, walls). */
+  d?: string;
+  /** Point features and label anchors. */
+  x?: number;
+  y?: number;
+  label?: string;
+  /** Label offset from the anchor, in canvas units. */
+  lx?: number;
+  ly?: number;
+}
+
+export interface MapUnit {
+  id: string;
+  side: "a" | "b";
+  label: string;
+  kind: "inf" | "cav" | "art" | "mixed" | "ship" | "fleet" | "army";
+  /** Size in canvas units (default depends on kind). */
+  w?: number;
+  h?: number;
+}
+
+export interface UnitState {
+  x: number;
+  y: number;
+  /** Rotation in degrees (0 = long side horizontal). */
+  r?: number;
+  /** routed: faded and hatched; gone: removed; captured/surrendered: marked. */
+  s?: "ok" | "routed" | "gone" | "surrendered" | "hidden";
+}
+
+export interface MapArrow {
+  side: "a" | "b";
+  d: string;
+  kind?: "move" | "attack" | "retreat" | "fire";
+}
+
+export interface MapStep {
+  /** Index into the battle's phases; omitted for the opening deployment. */
+  phase?: number;
+  title: string;
+  caption: string;
+  /** Unit positions; units not listed keep their previous state. */
+  units: Record<string, UnitState>;
+  arrows?: MapArrow[];
+  /** Highlighted areas, e.g. an encirclement. */
+  zones?: { d: string; side: "a" | "b"; label?: string; lx?: number; ly?: number }[];
+}

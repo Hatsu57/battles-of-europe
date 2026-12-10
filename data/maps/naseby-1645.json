@@ -1,0 +1,282 @@
+{
+ "id": "naseby-1645",
+ "note": "Schematic, after Glenn Foard, Naseby: The Decisive Campaign (1995) and Trevor Royle, Civil War (2004). Positions are approximate and not to scale.",
+ "terrain": [
+  {
+   "kind": "ridge",
+   "d": "M180 100 C300 70 700 70 820 100 C800 140 700 150 500 150 C300 150 200 140 180 100 Z",
+   "x": 820,
+   "y": 75,
+   "label": "Dust Hill"
+  },
+  {
+   "kind": "ridge",
+   "d": "M180 430 C300 400 700 400 820 430 C800 470 700 480 500 480 C300 480 200 470 180 430 Z",
+   "x": 830,
+   "y": 500,
+   "label": "Mill Hill / Red Hill"
+  },
+  {
+   "kind": "label",
+   "x": 640,
+   "y": 290,
+   "label": "Broadmoor"
+  },
+  {
+   "kind": "wall",
+   "d": "M120 60 L120 560"
+  },
+  {
+   "kind": "label",
+   "x": 80,
+   "y": 300,
+   "label": "Sulby hedges"
+  },
+  {
+   "kind": "village",
+   "x": 500,
+   "y": 590,
+   "label": "Naseby",
+   "lx": 40,
+   "ly": 4
+  },
+  {
+   "kind": "road",
+   "d": "M500 600 L500 0",
+   "x": 540,
+   "y": 20,
+   "label": "to Market Harborough"
+  }
+ ],
+ "units": [
+  {
+   "id": "ir",
+   "side": "a",
+   "label": "Ireton's horse",
+   "kind": "cav",
+   "w": 70,
+   "h": 20
+  },
+  {
+   "id": "sk",
+   "side": "a",
+   "label": "Skippon's foot",
+   "kind": "inf",
+   "w": 110,
+   "h": 22
+  },
+  {
+   "id": "cr",
+   "side": "a",
+   "label": "Cromwell's horse",
+   "kind": "cav",
+   "w": 80,
+   "h": 20
+  },
+  {
+   "id": "ok",
+   "side": "a",
+   "label": "Okey's dragoons",
+   "kind": "cav",
+   "w": 50,
+   "h": 14
+  },
+  {
+   "id": "bg",
+   "side": "a",
+   "label": "Baggage train",
+   "kind": "inf",
+   "w": 46,
+   "h": 14
+  },
+  {
+   "id": "ru",
+   "side": "b",
+   "label": "Rupert & Maurice",
+   "kind": "cav",
+   "w": 70,
+   "h": 20
+  },
+  {
+   "id": "as",
+   "side": "b",
+   "label": "Astley's foot",
+   "kind": "inf",
+   "w": 100,
+   "h": 22
+  },
+  {
+   "id": "la",
+   "side": "b",
+   "label": "Langdale's horse",
+   "kind": "cav",
+   "w": 70,
+   "h": 20
+  },
+  {
+   "id": "kr",
+   "side": "b",
+   "label": "King's reserve",
+   "kind": "mixed",
+   "w": 60,
+   "h": 18
+  }
+ ],
+ "steps": [
+  {
+   "title": "14 June 1645",
+   "caption": "Fairfax's New Model Army drew up on the ridge north of Naseby, with Ireton's horse on the left, the foot in the centre and Cromwell's horse on the right. Okey's dragoons lined the Sulby hedges on the far left. The smaller Royalist army formed on Dust Hill opposite.",
+   "units": {
+    "ir": {
+     "x": 270,
+     "y": 440
+    },
+    "sk": {
+     "x": 490,
+     "y": 440
+    },
+    "cr": {
+     "x": 710,
+     "y": 440
+    },
+    "ok": {
+     "x": 150,
+     "y": 300,
+     "r": 90
+    },
+    "bg": {
+     "x": 380,
+     "y": 560
+    },
+    "ru": {
+     "x": 270,
+     "y": 110
+    },
+    "as": {
+     "x": 490,
+     "y": 110
+    },
+    "la": {
+     "x": 710,
+     "y": 110
+    },
+    "kr": {
+     "x": 490,
+     "y": 50
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "Rupert's charge",
+   "caption": "Prince Rupert's cavalry charged down the slope, through fire from Okey's dragoons, and routed most of Ireton's horse. Instead of turning on the Parliamentarian foot, they rode on to attack the baggage train.",
+   "units": {
+    "ru": {
+     "x": 330,
+     "y": 545
+    },
+    "ir": {
+     "x": 250,
+     "y": 580,
+     "s": "routed"
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M270 125 C275 250 285 360 300 520",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M160 280 C200 270 240 260 262 250",
+     "kind": "fire"
+    },
+    {
+     "side": "b",
+     "d": "M340 540 C350 550 360 556 370 560",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "The infantry battle",
+   "caption": "The veteran Royalist foot came down and pushed back the larger but less experienced New Model infantry in the centre.",
+   "units": {
+    "as": {
+     "x": 490,
+     "y": 330
+    },
+    "sk": {
+     "x": 490,
+     "y": 470
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M490 125 L490 310",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Cromwell decides it",
+   "caption": "On the right Cromwell's horse routed Langdale's cavalry. Keeping part of his force in hand, Cromwell turned it against the flank and rear of the Royalist foot, while Okey's dragoons mounted and attacked from the other side. The Royalist foot was surrounded and surrendered; the King's reserve and the returning Rupert could not restore the battle.",
+   "units": {
+    "la": {
+     "x": 760,
+     "y": 40,
+     "s": "routed"
+    },
+    "cr": {
+     "x": 620,
+     "y": 300
+    },
+    "ok": {
+     "x": 330,
+     "y": 300,
+     "r": 90
+    },
+    "as": {
+     "x": 490,
+     "y": 330,
+     "s": "surrendered"
+    },
+    "kr": {
+     "x": 500,
+     "y": 40,
+     "s": "routed"
+    },
+    "ru": {
+     "x": 250,
+     "y": 60,
+     "s": "routed"
+    },
+    "sk": {
+     "x": 490,
+     "y": 410
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M710 425 C720 300 730 180 750 70",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M700 300 C640 310 600 320 560 326",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M180 300 C240 300 300 305 400 320",
+     "kind": "attack"
+    }
+   ]
+  }
+ ]
+}

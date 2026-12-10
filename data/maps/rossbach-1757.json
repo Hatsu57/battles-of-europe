@@ -1,0 +1,250 @@
+{
+ "id": "rossbach-1757",
+ "note": "Schematic, after Christopher Duffy, Frederick the Great: A Military Life (1985) and Dennis Showalter, The Wars of Frederick the Great (1996). Positions are approximate and not to scale.",
+ "terrain": [
+  {
+   "kind": "hill",
+   "d": "M560 150 C610 120 680 130 700 170 C680 210 610 215 560 190 Z",
+   "x": 630,
+   "y": 120,
+   "label": "Janus Hill"
+  },
+  {
+   "kind": "hill",
+   "d": "M760 130 C820 110 900 130 910 180 C880 220 800 215 760 180 Z",
+   "x": 840,
+   "y": 105,
+   "label": "Polzen Hill"
+  },
+  {
+   "kind": "village",
+   "x": 470,
+   "y": 170,
+   "label": "Rossbach"
+  },
+  {
+   "kind": "village",
+   "x": 330,
+   "y": 130,
+   "label": "Bedra"
+  },
+  {
+   "kind": "village",
+   "x": 760,
+   "y": 340,
+   "label": "Reichardtswerben",
+   "lx": 0,
+   "ly": 22
+  },
+  {
+   "kind": "village",
+   "x": 120,
+   "y": 330,
+   "label": "Mücheln"
+  },
+  {
+   "kind": "village",
+   "x": 230,
+   "y": 520,
+   "label": "Zeuchfeld"
+  }
+ ],
+ "units": [
+  {
+   "id": "pi",
+   "side": "a",
+   "label": "Prussian infantry",
+   "kind": "inf",
+   "w": 140,
+   "h": 20
+  },
+  {
+   "id": "sd",
+   "side": "a",
+   "label": "Seydlitz's cavalry",
+   "kind": "cav",
+   "w": 70,
+   "h": 22
+  },
+  {
+   "id": "pg",
+   "side": "a",
+   "label": "Battery",
+   "kind": "art",
+   "w": 30,
+   "h": 14
+  },
+  {
+   "id": "ac",
+   "side": "b",
+   "label": "Allied cavalry (head of column)",
+   "kind": "cav",
+   "w": 90,
+   "h": 18
+  },
+  {
+   "id": "ai",
+   "side": "b",
+   "label": "Allied infantry columns",
+   "kind": "inf",
+   "w": 160,
+   "h": 22
+  },
+  {
+   "id": "sg",
+   "side": "b",
+   "label": "Saint-Germain (rearguard)",
+   "kind": "mixed",
+   "w": 60,
+   "h": 18
+  }
+ ],
+ "steps": [
+  {
+   "title": "5 November 1757",
+   "caption": "Frederick's small army was camped between Bedra and Rossbach. The much larger Franco-Imperial army under Soubise and Hildburghausen set out to march round the Prussian southern flank and cut it off.",
+   "units": {
+    "pi": {
+     "x": 400,
+     "y": 150
+    },
+    "sd": {
+     "x": 520,
+     "y": 110
+    },
+    "pg": {
+     "x": 470,
+     "y": 210,
+     "s": "hidden"
+    },
+    "ac": {
+     "x": 180,
+     "y": 380
+    },
+    "ai": {
+     "x": 150,
+     "y": 450,
+     "r": 90
+    },
+    "sg": {
+     "x": 200,
+     "y": 230
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "The flank march",
+   "caption": "The allies marched south and then turned east towards Reichardtswerben, expecting to find the Prussians retreating. In the early afternoon Frederick broke camp and moved east, hidden behind the Janus and Polzen hills.",
+   "units": {
+    "ac": {
+     "x": 470,
+     "y": 460
+    },
+    "ai": {
+     "x": 330,
+     "y": 470
+    },
+    "pi": {
+     "x": 600,
+     "y": 230
+    },
+    "sd": {
+     "x": 820,
+     "y": 220
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M180 400 C220 470 300 480 440 462",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M420 160 C480 180 540 200 580 222",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M540 110 C640 130 740 160 805 210",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Seydlitz charges",
+   "caption": "Seydlitz's cavalry came over the Polzen hill and charged into the head of the allied columns, which were still in march order. The allied cavalry was driven off the field in about half an hour.",
+   "units": {
+    "sd": {
+     "x": 660,
+     "y": 390
+    },
+    "ac": {
+     "x": 520,
+     "y": 580,
+     "s": "routed"
+    },
+    "pg": {
+     "x": 630,
+     "y": 170
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M820 230 C780 300 720 350 680 380",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M500 470 C510 520 515 550 520 570",
+     "kind": "retreat"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Infantry and guns",
+   "caption": "The Prussian battery on the Janus hill fired into the crowded columns, and the Prussian infantry advanced on them. The allied infantry, trying to deploy, broke and fled; Seydlitz's cavalry, reformed, joined the pursuit. The battle lasted about ninety minutes.",
+   "units": {
+    "pi": {
+     "x": 560,
+     "y": 330,
+     "r": -20
+    },
+    "ai": {
+     "x": 380,
+     "y": 520,
+     "s": "routed"
+    },
+    "sd": {
+     "x": 560,
+     "y": 470
+    },
+    "sg": {
+     "x": 250,
+     "y": 420
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M630 185 C580 280 520 380 450 460",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M560 345 C520 390 470 430 430 470",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M360 520 C300 560 240 580 180 590",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

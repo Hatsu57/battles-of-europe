@@ -1,0 +1,305 @@
+{
+ "id": "austerlitz-1805",
+ "note": "Schematic, after David Chandler, The Campaigns of Napoleon (1966) and Robert Goetz, 1805: Austerlitz (2005). Positions are approximate and not to scale.",
+ "terrain": [
+  {
+   "kind": "stream",
+   "d": "M300 40 C320 140 330 240 350 330 C365 400 380 460 400 520",
+   "x": 280,
+   "y": 200,
+   "label": "Goldbach"
+  },
+  {
+   "kind": "hill",
+   "d": "M470 180 C560 140 690 160 730 240 C720 320 620 360 520 340 C470 300 450 240 470 180 Z",
+   "x": 690,
+   "y": 160,
+   "label": "Pratzen Heights"
+  },
+  {
+   "kind": "hill",
+   "d": "M150 90 C180 70 220 80 225 110 C210 135 170 135 150 90 Z",
+   "x": 190,
+   "y": 70,
+   "label": "Santon"
+  },
+  {
+   "kind": "lake",
+   "d": "M430 540 C520 520 640 530 700 560 C660 600 520 610 440 590 Z",
+   "x": 560,
+   "y": 610,
+   "label": "Satschan & Menitz ponds (frozen)"
+  },
+  {
+   "kind": "village",
+   "x": 365,
+   "y": 430,
+   "label": "Telnitz",
+   "lx": 36,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 345,
+   "y": 340,
+   "label": "Sokolnitz",
+   "lx": 44,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 560,
+   "y": 220,
+   "label": "Pratzen",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "road",
+   "d": "M0 100 L1000 60",
+   "x": 820,
+   "y": 50,
+   "label": "Olmütz road"
+  }
+ ],
+ "units": [
+  {
+   "id": "dv",
+   "side": "a",
+   "label": "Davout",
+   "kind": "inf",
+   "w": 26,
+   "h": 70
+  },
+  {
+   "id": "so",
+   "side": "a",
+   "label": "Soult",
+   "kind": "inf",
+   "w": 30,
+   "h": 100
+  },
+  {
+   "id": "la",
+   "side": "a",
+   "label": "Lannes & Murat",
+   "kind": "mixed",
+   "w": 30,
+   "h": 80
+  },
+  {
+   "id": "gd",
+   "side": "a",
+   "label": "Guard & Bernadotte",
+   "kind": "mixed",
+   "w": 30,
+   "h": 70
+  },
+  {
+   "id": "c13",
+   "side": "b",
+   "label": "Allied columns 1–3",
+   "kind": "inf",
+   "w": 36,
+   "h": 110
+  },
+  {
+   "id": "ko",
+   "side": "b",
+   "label": "Kolowrat (4th column)",
+   "kind": "inf",
+   "w": 30,
+   "h": 70
+  },
+  {
+   "id": "ba",
+   "side": "b",
+   "label": "Bagration & Liechtenstein",
+   "kind": "mixed",
+   "w": 30,
+   "h": 80
+  },
+  {
+   "id": "rg",
+   "side": "b",
+   "label": "Russian Guard",
+   "kind": "mixed",
+   "w": 30,
+   "h": 60
+  }
+ ],
+ "steps": [
+  {
+   "phase": 0,
+   "title": "The bait",
+   "caption": "Napoleon had deliberately given up the Pratzen Heights and left his right weak, behind the Goldbach. The Russian and Austrian commanders planned to strike that flank and cut him off from Vienna. On the morning of 2 December most of their army stood on the heights.",
+   "units": {
+    "dv": {
+     "x": 260,
+     "y": 450
+    },
+    "so": {
+     "x": 220,
+     "y": 290
+    },
+    "la": {
+     "x": 250,
+     "y": 150
+    },
+    "gd": {
+     "x": 110,
+     "y": 230
+    },
+    "c13": {
+     "x": 600,
+     "y": 360
+    },
+    "ko": {
+     "x": 640,
+     "y": 250
+    },
+    "ba": {
+     "x": 480,
+     "y": 90
+    },
+    "rg": {
+     "x": 820,
+     "y": 240
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "The columns descend",
+   "caption": "Three allied columns came down off the heights against Telnitz and Sokolnitz. Davout's corps, arriving after a forced march from Vienna, held the villages in hard fighting.",
+   "units": {
+    "c13": {
+     "x": 480,
+     "y": 420
+    },
+    "dv": {
+     "x": 290,
+     "y": 420
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M460 380 C420 365 390 350 360 342",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M460 450 C430 440 400 434 375 432",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M262 470 L280 445",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "The sun of Austerlitz",
+   "caption": "As the morning fog lifted, Soult's corps, hidden in the valley, climbed the now weakly held Pratzen Heights and took them. The allied counterattacks, including a charge by the Russian Imperial Guard, were beaten off. In the north, Lannes and Murat fought Bagration along the Olmütz road.",
+   "units": {
+    "so": {
+     "x": 560,
+     "y": 270
+    },
+    "ko": {
+     "x": 740,
+     "y": 300,
+     "s": "routed"
+    },
+    "rg": {
+     "x": 680,
+     "y": 170
+    },
+    "gd": {
+     "x": 460,
+     "y": 200
+    },
+    "la": {
+     "x": 340,
+     "y": 120
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M240 280 C360 275 470 272 540 270",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M800 230 C760 205 720 185 697 175",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M480 195 C560 185 620 178 660 174",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M465 95 L360 115",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Collapse",
+   "caption": "Holding the heights, Napoleon turned south against the rear of the allied left, trapping it between the Goldbach and the frozen ponds. Some troops escaped across the ice; Napoleon's claim that thousands drowned there was greatly exaggerated. In the north Bagration withdrew. The allied army was broken.",
+   "units": {
+    "so": {
+     "x": 530,
+     "y": 400
+    },
+    "gd": {
+     "x": 600,
+     "y": 250
+    },
+    "c13": {
+     "x": 420,
+     "y": 500,
+     "s": "routed"
+    },
+    "rg": {
+     "x": 880,
+     "y": 250,
+     "s": "routed"
+    },
+    "ba": {
+     "x": 780,
+     "y": 90,
+     "s": "routed"
+    },
+    "la": {
+     "x": 560,
+     "y": 110
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M600 320 C585 345 565 370 548 385",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M440 530 C500 560 550 572 600 575",
+     "kind": "retreat"
+    },
+    {
+     "side": "b",
+     "d": "M500 90 C620 90 700 90 760 90",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

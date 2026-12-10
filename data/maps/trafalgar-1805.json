@@ -1,0 +1,202 @@
+{
+ "id": "trafalgar-1805",
+ "note": "Schematic, after Roy Adkins, Trafalgar: The Biography of a Battle (2004) and Collingwood's dispatch of 22 October 1805. Positions are approximate and not to scale; each block stands for a group of ships.",
+ "terrain": [
+  {
+   "kind": "sea",
+   "d": "M0 0 L860 0 C880 120 870 260 900 360 C920 450 880 540 900 620 L0 620 Z",
+   "x": 140,
+   "y": 590,
+   "label": "Atlantic"
+  },
+  {
+   "kind": "label",
+   "x": 950,
+   "y": 60,
+   "label": "to Cádiz"
+  },
+  {
+   "kind": "label",
+   "x": 950,
+   "y": 560,
+   "label": "Cape Trafalgar"
+  }
+ ],
+ "units": [
+  {
+   "id": "nv",
+   "side": "a",
+   "label": "Weather column (Nelson, Victory)",
+   "kind": "fleet",
+   "w": 130,
+   "h": 26
+  },
+  {
+   "id": "cl",
+   "side": "a",
+   "label": "Lee column (Collingwood, Royal Sovereign)",
+   "kind": "fleet",
+   "w": 140,
+   "h": 26
+  },
+  {
+   "id": "vn",
+   "side": "b",
+   "label": "Van (Dumanoir)",
+   "kind": "fleet",
+   "w": 26,
+   "h": 140
+  },
+  {
+   "id": "ce",
+   "side": "b",
+   "label": "Centre (Villeneuve, Bucentaure)",
+   "kind": "fleet",
+   "w": 26,
+   "h": 130
+  },
+  {
+   "id": "rr",
+   "side": "b",
+   "label": "Rear (Gravina, Santa Ana)",
+   "kind": "fleet",
+   "w": 26,
+   "h": 170
+  }
+ ],
+ "steps": [
+  {
+   "phase": 0,
+   "title": "Morning, 21 October 1805",
+   "caption": "The Franco-Spanish fleet under Villeneuve had turned back towards Cádiz and was strung out in a long, irregular line heading north. The British fleet bore down from the west in two columns, under light winds. Nelson signalled “England expects that every man will do his duty”.",
+   "units": {
+    "nv": {
+     "x": 240,
+     "y": 190
+    },
+    "cl": {
+     "x": 220,
+     "y": 420
+    },
+    "vn": {
+     "x": 700,
+     "y": 110
+    },
+    "ce": {
+     "x": 700,
+     "y": 270
+    },
+    "rr": {
+     "x": 710,
+     "y": 460
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M320 190 L560 230",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M310 420 L560 410",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Breaking the line",
+   "caption": "Around noon Collingwood's Royal Sovereign broke through the rear astern of the Santa Ana. Soon afterwards Nelson's Victory cut through astern of Villeneuve's Bucentaure. The British ships following them split the Combined Fleet into isolated groups.",
+   "units": {
+    "nv": {
+     "x": 640,
+     "y": 270,
+     "r": 15
+    },
+    "cl": {
+     "x": 640,
+     "y": 440
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M560 255 C620 265 680 275 740 280",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M570 440 C630 440 690 435 760 430",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "The mêlée and Nelson's death",
+   "caption": "The battle became a series of close-range fights between individual ships. Nelson was shot by a marksman from the Redoutable and died that afternoon, after hearing the battle was won. Dumanoir's van was slow to turn back and four of its ships left the battle.",
+   "units": {
+    "ce": {
+     "x": 720,
+     "y": 280,
+     "s": "surrendered"
+    },
+    "rr": {
+     "x": 730,
+     "y": 460,
+     "s": "routed"
+    },
+    "vn": {
+     "x": 760,
+     "y": 50
+    },
+    "nv": {
+     "x": 680,
+     "y": 280,
+     "r": 15
+    },
+    "cl": {
+     "x": 690,
+     "y": 450
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M720 120 C700 160 680 190 660 210",
+     "kind": "move"
+    },
+    {
+     "side": "b",
+     "d": "M760 100 C800 60 840 30 880 10",
+     "kind": "retreat"
+    }
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "The storm",
+   "caption": "About eighteen French and Spanish ships were taken or destroyed in the battle, without the loss of a British ship. A storm in the following days wrecked or forced the scuttling of most of the prizes; some escaped back to Cádiz.",
+   "units": {
+    "rr": {
+     "x": 890,
+     "y": 200,
+     "s": "gone"
+    },
+    "ce": {
+     "x": 740,
+     "y": 300,
+     "s": "gone"
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M740 470 C800 380 850 250 900 120",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

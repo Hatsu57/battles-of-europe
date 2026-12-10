@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getAllBattles, getBattle, getImportedBattle, getImportedBattles, getRelated, getRelatedForImported } from "@/lib/battles";
+import { getAllBattles, getBattle, getBattleMap, getImportedBattle, getImportedBattles, getRelated, getRelatedForImported } from "@/lib/battles";
 import { formatDate } from "@/lib/format";
 import { TIER_LABEL, TYPE_LABEL } from "@/lib/labels";
 import { locatorPosition } from "@/lib/projection";
@@ -9,6 +9,7 @@ import type { Battle } from "@/lib/types";
 import Reveal from "@/components/battle/Reveal";
 import ShareButton from "@/components/battle/ShareButton";
 import ImportedView from "@/components/battle/ImportedView";
+import BattleAnimation from "@/components/battle/BattleAnimation";
 import { Commanders, FigureCell, FigureInline, Locator, Prose, Row, Section, SideHead, SourcesSection } from "@/components/battle/parts";
 
 export function generateStaticParams() {
@@ -50,6 +51,7 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
   }
 
   const related = getRelated(b);
+  const map = b.tier === 1 ? getBattleMap(b.id) : undefined;
   const rich = b.tier <= 2; // Tier 1 and 2 pages get the full treatment
   const pos = locatorPosition(b.location.lng, b.location.lat);
   const { a, b: sideB } = b.belligerents;
@@ -161,6 +163,11 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
         {/* ── How it unfolded ── */}
         {rich && b.phases?.length ? (
           <Section title="How the battle unfolded">
+            {map && (
+              <div className="mb-12">
+                <BattleAnimation map={map} sides={{ a: a.name, b: sideB.name }} phases={b.phases} />
+              </div>
+            )}
             <ol className="relative ml-2 border-l border-gold/25">
               {b.phases.map((ph, i) => (
                 <li key={i} className="relative pb-8 pl-8 last:pb-0">

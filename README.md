@@ -53,3 +53,9 @@ Key rules:
    - **Tier 1** is assigned only by hand.
 
 Imported records keep only what the sources state. Participants are not split into sides, a winner appears only if Wikidata gives one (`P1346`), and casualty counts (`P1120`/`P1590`) are shown as estimates. Each record cites its Wikidata item and Wikipedia article. None of it has been reviewed by hand.
+
+## Animated battle maps
+
+Fourteen Tier 1 battles have an animated schematic map on their page: Hastings, Crécy, Agincourt, Lepanto, Naseby, Blenheim, Culloden, Rossbach, Leuthen, Austerlitz, Trafalgar, Waterloo, plus operational sketches of Tannenberg and Stalingrad. These are battles whose deployments and movements are well documented in standard histories. Each map cites its sources in a note under the figure, and says that positions are approximate and not to scale. Every other Tier 1 battle keeps the phase timeline.
+
+The maps live in `data/maps/<battle-id>.json` (types in `src/lib/types.ts`, validated by `npm run data`). They are written with the small helpers in `scripts/maps/`; run `node scripts/maps/<file>.mjs` to regenerate them.

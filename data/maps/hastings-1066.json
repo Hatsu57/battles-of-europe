@@ -1,0 +1,336 @@
+{
+ "id": "hastings-1066",
+ "note": "Schematic, after William of Poitiers, the Anglo-Saxon Chronicle and Stephen Morillo (ed.), The Battle of Hastings (1996). It follows the traditional site at Battle Abbey; some historians propose other sites. Positions are approximate and not to scale.",
+ "terrain": [
+  {
+   "kind": "ridge",
+   "d": "M250 250 C330 190 670 185 760 245 C730 285 600 290 500 288 C390 290 290 288 250 250 Z",
+   "x": 290,
+   "y": 185,
+   "label": "Senlac ridge"
+  },
+  {
+   "kind": "hill",
+   "d": "M420 560 C470 530 600 530 640 565 L640 620 L420 620 Z",
+   "x": 600,
+   "y": 600,
+   "label": "Telham Hill"
+  },
+  {
+   "kind": "marsh",
+   "d": "M130 360 C200 330 290 350 300 400 C280 450 180 460 130 430 Z",
+   "x": 205,
+   "y": 480,
+   "label": "wet ground"
+  },
+  {
+   "kind": "stream",
+   "d": "M110 330 C180 380 240 420 300 430 C380 440 420 450 470 470"
+  },
+  {
+   "kind": "road",
+   "d": "M505 0 L505 230 C510 330 520 450 530 620",
+   "x": 545,
+   "y": 20,
+   "label": "to London"
+  },
+  {
+   "kind": "village",
+   "x": 505,
+   "y": 228,
+   "label": "Harold's standard (Battle Abbey)",
+   "lx": 0,
+   "ly": -28
+  }
+ ],
+ "units": [
+  {
+   "id": "ew",
+   "side": "b",
+   "label": "Shield wall (west)",
+   "kind": "inf",
+   "w": 110,
+   "h": 18
+  },
+  {
+   "id": "hc",
+   "side": "b",
+   "label": "Harold & housecarls",
+   "kind": "inf",
+   "w": 80,
+   "h": 20
+  },
+  {
+   "id": "ee",
+   "side": "b",
+   "label": "Shield wall (east)",
+   "kind": "inf",
+   "w": 110,
+   "h": 18
+  },
+  {
+   "id": "ep",
+   "side": "b",
+   "label": "English pursuers",
+   "kind": "inf",
+   "w": 44,
+   "h": 16
+  },
+  {
+   "id": "na",
+   "side": "a",
+   "label": "Archers",
+   "kind": "inf",
+   "w": 220,
+   "h": 10
+  },
+  {
+   "id": "br",
+   "side": "a",
+   "label": "Bretons",
+   "kind": "mixed"
+  },
+  {
+   "id": "wn",
+   "side": "a",
+   "label": "Normans (William)",
+   "kind": "mixed",
+   "w": 64,
+   "h": 22
+  },
+  {
+   "id": "ff",
+   "side": "a",
+   "label": "French & Flemings (Eustace)",
+   "kind": "mixed"
+  }
+ ],
+ "steps": [
+  {
+   "title": "14 October 1066",
+   "caption": "Harold's army, tired from the march south after Stamford Bridge, stood in a dense shield wall along the ridge. William's army formed below in three divisions: Bretons on the left, Normans in the centre, French and Flemings on the right, with archers in front.",
+   "units": {
+    "ew": {
+     "x": 370,
+     "y": 248
+    },
+    "hc": {
+     "x": 505,
+     "y": 245
+    },
+    "ee": {
+     "x": 640,
+     "y": 248
+    },
+    "ep": {
+     "x": 370,
+     "y": 250,
+     "s": "hidden"
+    },
+    "na": {
+     "x": 505,
+     "y": 420
+    },
+    "br": {
+     "x": 355,
+     "y": 470
+    },
+    "wn": {
+     "x": 505,
+     "y": 480
+    },
+    "ff": {
+     "x": 660,
+     "y": 470
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "The shield wall holds",
+   "caption": "Norman archers shot uphill, then infantry and mounted knights attacked the ridge. The shield wall held, and the attackers fell back down the slope.",
+   "units": {
+    "na": {
+     "x": 505,
+     "y": 360
+    },
+    "br": {
+     "x": 370,
+     "y": 330
+    },
+    "wn": {
+     "x": 505,
+     "y": 330
+    },
+    "ff": {
+     "x": 640,
+     "y": 330
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M420 350 C430 320 440 300 445 280",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M590 350 C580 320 570 300 565 280",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M370 315 L370 275",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M505 315 L505 275",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M640 315 L640 275",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Panic on the left",
+   "caption": "The Bretons on the Norman left gave way, and a rumour spread that William had been killed. Some of the English broke ranks to chase them down the slope. William raised his helmet to show he was alive and rallied his men.",
+   "units": {
+    "br": {
+     "x": 300,
+     "y": 480,
+     "s": "routed"
+    },
+    "wn": {
+     "x": 500,
+     "y": 420
+    },
+    "ff": {
+     "x": 650,
+     "y": 420
+    },
+    "na": {
+     "x": 505,
+     "y": 470
+    },
+    "ep": {
+     "x": 330,
+     "y": 385
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M370 345 C340 400 320 440 305 465",
+     "kind": "retreat"
+    },
+    {
+     "side": "b",
+     "d": "M370 265 C355 310 340 345 333 370",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Feigned flights",
+   "caption": "Norman horsemen turned on the English who had left the ridge and cut them off. Later in the day the Normans repeated the trick with deliberate feigned retreats, each time thinning the English line.",
+   "units": {
+    "ep": {
+     "x": 330,
+     "y": 385,
+     "s": "gone"
+    },
+    "br": {
+     "x": 360,
+     "y": 400
+    },
+    "ew": {
+     "x": 380,
+     "y": 252
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M470 410 C420 400 380 392 352 388",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M300 470 C310 440 320 420 326 402",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Death of Harold",
+   "caption": "Late in the afternoon a combined attack of archers, infantry and cavalry broke into the weakened line. Harold was killed beside his standard; his housecarls died around him and the rest of the English fled north.",
+   "units": {
+    "na": {
+     "x": 505,
+     "y": 380
+    },
+    "br": {
+     "x": 350,
+     "y": 300
+    },
+    "wn": {
+     "x": 505,
+     "y": 290
+    },
+    "ff": {
+     "x": 670,
+     "y": 300
+    },
+    "hc": {
+     "x": 505,
+     "y": 220,
+     "s": "routed"
+    },
+    "ew": {
+     "x": 380,
+     "y": 150,
+     "s": "routed"
+    },
+    "ee": {
+     "x": 640,
+     "y": 150,
+     "s": "routed"
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M350 345 L350 318",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M505 365 L505 310",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M670 345 L670 318",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M400 140 C420 90 460 50 490 20",
+     "kind": "retreat"
+    },
+    {
+     "side": "b",
+     "d": "M620 140 C600 90 560 50 520 20",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

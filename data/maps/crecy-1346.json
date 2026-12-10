@@ -1,0 +1,277 @@
+{
+ "id": "crecy-1346",
+ "note": "Schematic, after Andrew Ayton and Philip Preston, The Battle of Crécy, 1346 (2005) and Jonathan Sumption, Trial by Battle (1990), with Froissart for the sequence. Positions are approximate and not to scale; the exact placement of the English archers is debated.",
+ "terrain": [
+  {
+   "kind": "ridge",
+   "d": "M210 500 C300 400 520 260 720 160 C760 190 740 230 690 260 C520 360 340 470 260 540 Z",
+   "x": 650,
+   "y": 140,
+   "label": "Ridge"
+  },
+  {
+   "kind": "label",
+   "x": 560,
+   "y": 410,
+   "label": "Vallée des Clercs"
+  },
+  {
+   "kind": "stream",
+   "d": "M60 560 C140 540 200 520 255 498",
+   "x": 110,
+   "y": 590,
+   "label": "river Maye"
+  },
+  {
+   "kind": "wood",
+   "d": "M0 300 C80 290 140 330 150 400 C130 460 60 470 0 450 Z",
+   "x": 70,
+   "y": 490,
+   "label": "Forest of Crécy"
+  },
+  {
+   "kind": "village",
+   "x": 255,
+   "y": 505,
+   "label": "Crécy",
+   "lx": -32,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 735,
+   "y": 170,
+   "label": "Wadicourt",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "village",
+   "x": 420,
+   "y": 300,
+   "label": "windmill",
+   "lx": 0,
+   "ly": 20
+  },
+  {
+   "kind": "road",
+   "d": "M1000 600 C900 560 820 520 760 480",
+   "x": 930,
+   "y": 610,
+   "label": "from Abbeville"
+  }
+ ],
+ "units": [
+  {
+   "id": "pr",
+   "side": "a",
+   "label": "Black Prince's division",
+   "kind": "inf",
+   "w": 70,
+   "h": 20
+  },
+  {
+   "id": "no",
+   "side": "a",
+   "label": "Northampton & Arundel",
+   "kind": "inf",
+   "w": 70,
+   "h": 20
+  },
+  {
+   "id": "ki",
+   "side": "a",
+   "label": "Edward III (reserve)",
+   "kind": "inf",
+   "w": 56,
+   "h": 18
+  },
+  {
+   "id": "ar1",
+   "side": "a",
+   "label": "Archers",
+   "kind": "inf",
+   "w": 60,
+   "h": 9
+  },
+  {
+   "id": "ar2",
+   "side": "a",
+   "label": "Archers",
+   "kind": "inf",
+   "w": 60,
+   "h": 9
+  },
+  {
+   "id": "ge",
+   "side": "b",
+   "label": "Genoese crossbowmen",
+   "kind": "inf",
+   "w": 80,
+   "h": 16
+  },
+  {
+   "id": "al",
+   "side": "b",
+   "label": "Alençon & the French horse",
+   "kind": "cav",
+   "w": 90,
+   "h": 22
+  },
+  {
+   "id": "ph",
+   "side": "b",
+   "label": "Philip VI",
+   "kind": "cav",
+   "w": 70,
+   "h": 22
+  }
+ ],
+ "steps": [
+  {
+   "title": "Evening, 26 August",
+   "caption": "Edward III's army waited on a ridge between Crécy and Wadicourt, dismounted, with archers on the flanks and in front. The French army arrived late in the day from the direction of Abbeville, strung out from its march.",
+   "units": {
+    "pr": {
+     "x": 370,
+     "y": 430,
+     "r": -33
+    },
+    "no": {
+     "x": 590,
+     "y": 290,
+     "r": -33
+    },
+    "ki": {
+     "x": 440,
+     "y": 235,
+     "r": -33
+    },
+    "ar1": {
+     "x": 400,
+     "y": 470,
+     "r": -33
+    },
+    "ar2": {
+     "x": 640,
+     "y": 320,
+     "r": -33
+    },
+    "ge": {
+     "x": 760,
+     "y": 480
+    },
+    "al": {
+     "x": 830,
+     "y": 530
+    },
+    "ph": {
+     "x": 925,
+     "y": 480
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "The crossbow duel",
+   "caption": "The Genoese crossbowmen advanced after a rain shower. They were outranged and outshot by the English longbowmen, and fell back.",
+   "units": {
+    "ge": {
+     "x": 580,
+     "y": 470
+    },
+    "al": {
+     "x": 760,
+     "y": 520
+    },
+    "ph": {
+     "x": 880,
+     "y": 580
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M780 510 C700 490 640 480 600 474",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M420 460 C470 470 510 470 540 470",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M620 340 C610 380 600 420 592 455",
+     "kind": "fire"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "The French charges",
+   "caption": "The French knights rode through the retreating Genoese and charged uphill again and again into the arrows and the dismounted men-at-arms, especially against the Prince's division. The blind King John of Bohemia was led into the fight and killed.",
+   "units": {
+    "ge": {
+     "x": 640,
+     "y": 560,
+     "s": "routed"
+    },
+    "al": {
+     "x": 510,
+     "y": 500
+    },
+    "ph": {
+     "x": 800,
+     "y": 520
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M560 490 C500 470 450 455 405 442",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M560 460 C580 400 590 360 595 318",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M410 485 C440 480 460 478 470 476",
+     "kind": "fire"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Philip leaves the field",
+   "caption": "After dark the wounded Philip VI was led away. The French army broke up; troops arriving the next morning were also destroyed.",
+   "units": {
+    "al": {
+     "x": 720,
+     "y": 540,
+     "s": "routed"
+    },
+    "ph": {
+     "x": 900,
+     "y": 560,
+     "s": "routed"
+    },
+    "ge": {
+     "x": 820,
+     "y": 590,
+     "s": "gone"
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M720 540 C800 560 880 590 960 610",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

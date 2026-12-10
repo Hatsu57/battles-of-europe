@@ -1,0 +1,305 @@
+{
+ "id": "lepanto-1571",
+ "note": "Schematic, after Niccolò Capponi, Victory of the West (2006) and Jack Beeching, The Galleys at Lepanto (1982). Positions are approximate and not to scale; each block stands for a squadron of galleys.",
+ "terrain": [
+  {
+   "kind": "sea",
+   "d": "M0 150 C120 120 240 150 360 120 C480 90 600 130 720 100 C820 80 920 110 1000 95 L1000 620 L0 620 Z",
+   "x": 500,
+   "y": 590,
+   "label": "Gulf of Patras approaches"
+  },
+  {
+   "kind": "label",
+   "x": 300,
+   "y": 70,
+   "label": "Coast of Aetolia"
+  },
+  {
+   "kind": "lake",
+   "d": "M120 175 C145 165 170 175 165 195 C150 210 125 205 120 175 Z",
+   "x": 145,
+   "y": 228,
+   "label": "Curzolari islands"
+  },
+  {
+   "kind": "label",
+   "x": 900,
+   "y": 70,
+   "label": "to Lepanto"
+  }
+ ],
+ "units": [
+  {
+   "id": "ba",
+   "side": "a",
+   "label": "Left (Barbarigo)",
+   "kind": "fleet",
+   "w": 46,
+   "h": 110
+  },
+  {
+   "id": "dj",
+   "side": "a",
+   "label": "Centre (Don John)",
+   "kind": "fleet",
+   "w": 46,
+   "h": 130
+  },
+  {
+   "id": "do",
+   "side": "a",
+   "label": "Right (Doria)",
+   "kind": "fleet",
+   "w": 46,
+   "h": 110
+  },
+  {
+   "id": "bz",
+   "side": "a",
+   "label": "Reserve (Santa Cruz)",
+   "kind": "fleet",
+   "w": 40,
+   "h": 80
+  },
+  {
+   "id": "g1",
+   "side": "a",
+   "label": "Galleasses",
+   "kind": "ship",
+   "w": 30,
+   "h": 14
+  },
+  {
+   "id": "g2",
+   "side": "a",
+   "label": "Galleasses",
+   "kind": "ship",
+   "w": 30,
+   "h": 14
+  },
+  {
+   "id": "si",
+   "side": "b",
+   "label": "Right (Siroco)",
+   "kind": "fleet",
+   "w": 46,
+   "h": 110
+  },
+  {
+   "id": "al",
+   "side": "b",
+   "label": "Centre (Ali Pasha)",
+   "kind": "fleet",
+   "w": 46,
+   "h": 140
+  },
+  {
+   "id": "ul",
+   "side": "b",
+   "label": "Left (Uluç Ali)",
+   "kind": "fleet",
+   "w": 46,
+   "h": 120
+  },
+  {
+   "id": "mt",
+   "side": "a",
+   "label": "Maltese flagship",
+   "kind": "ship",
+   "w": 26,
+   "h": 12
+  }
+ ],
+ "steps": [
+  {
+   "title": "Morning, 7 October 1571",
+   "caption": "The Holy League fleet under Don John of Austria formed a line several kilometres long, its left near the shore. The Ottoman fleet under Ali Pasha came out to meet it. Galleasses, heavily gunned merchant galleys, were towed ahead of the Christian left and centre.",
+   "units": {
+    "ba": {
+     "x": 260,
+     "y": 230
+    },
+    "dj": {
+     "x": 280,
+     "y": 370
+    },
+    "do": {
+     "x": 300,
+     "y": 510
+    },
+    "bz": {
+     "x": 170,
+     "y": 380
+    },
+    "g1": {
+     "x": 350,
+     "y": 230
+    },
+    "g2": {
+     "x": 370,
+     "y": 360
+    },
+    "si": {
+     "x": 780,
+     "y": 220
+    },
+    "al": {
+     "x": 790,
+     "y": 370
+    },
+    "ul": {
+     "x": 800,
+     "y": 520
+    },
+    "mt": {
+     "x": 300,
+     "y": 470,
+     "s": "hidden"
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "The galleasses open fire",
+   "caption": "As the Ottoman line advanced it passed the galleasses, whose guns did heavy damage and broke up its formation before the main fleets met.",
+   "units": {
+    "si": {
+     "x": 520,
+     "y": 220
+    },
+    "al": {
+     "x": 530,
+     "y": 370
+    },
+    "ul": {
+     "x": 560,
+     "y": 530
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M760 220 L560 220",
+     "kind": "move"
+    },
+    {
+     "side": "b",
+     "d": "M770 370 L570 370",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M365 235 C420 230 460 225 495 222",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M385 365 C430 368 470 370 505 370",
+     "kind": "fire"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Centre and northern wing",
+   "caption": "In the north, Siroco tried to slip round Barbarigo along the shallows; the Venetians pinned his galleys against the coast, and many crews ran them ashore. Barbarigo and Siroco were both killed. In the centre the flagships fought hand to hand until Ali Pasha's Sultana was taken and he was killed.",
+   "units": {
+    "ba": {
+     "x": 360,
+     "y": 215
+    },
+    "si": {
+     "x": 460,
+     "y": 165,
+     "s": "routed"
+    },
+    "g1": {
+     "x": 520,
+     "y": 280
+    },
+    "dj": {
+     "x": 370,
+     "y": 340
+    },
+    "al": {
+     "x": 490,
+     "y": 400,
+     "s": "routed"
+    },
+    "bz": {
+     "x": 250,
+     "y": 380
+    },
+    "g2": {
+     "x": 580,
+     "y": 340
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M520 215 C500 190 485 175 475 170",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M380 225 C410 200 430 185 440 178",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M395 350 C430 370 450 385 465 392",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Uluç Ali escapes",
+   "caption": "In the south Doria moved further out to sea to avoid being outflanked, opening a gap. Uluç Ali turned into it, captured the flagship of the Knights of Malta, and then escaped with part of his squadron when the reserve came up.",
+   "units": {
+    "do": {
+     "x": 330,
+     "y": 590
+    },
+    "ul": {
+     "x": 820,
+     "y": 560,
+     "s": "routed"
+    },
+    "mt": {
+     "x": 380,
+     "y": 460,
+     "s": "gone"
+    },
+    "bz": {
+     "x": 400,
+     "y": 450
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M300 510 C305 545 315 570 325 580",
+     "kind": "move"
+    },
+    {
+     "side": "b",
+     "d": "M560 530 C500 520 440 480 395 465",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M310 390 C340 420 370 440 390 448",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M420 470 C560 520 700 560 800 565",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

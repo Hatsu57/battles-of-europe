@@ -1,0 +1,289 @@
+{
+ "id": "stalingrad-1942",
+ "scope": "operational",
+ "note": "Operational sketch, after David Glantz and Jonathan House, When Titans Clashed (1995; rev. 2015) and Antony Beevor, Stalingrad (1998). Positions are approximate; armies and fronts are shown as blocks, not frontages.",
+ "terrain": [
+  {
+   "kind": "river",
+   "d": "M780 0 C800 100 830 200 850 300 C870 400 900 500 960 620",
+   "x": 920,
+   "y": 520,
+   "label": "Volga"
+  },
+  {
+   "kind": "river",
+   "d": "M0 140 C150 130 260 150 360 190 C450 230 520 280 560 330 C540 400 480 470 380 540 C300 600 200 620 120 620",
+   "x": 120,
+   "y": 125,
+   "label": "Don"
+  },
+  {
+   "kind": "stream",
+   "d": "M520 520 C580 500 640 495 720 500",
+   "x": 640,
+   "y": 485,
+   "label": "Myshkova"
+  },
+  {
+   "kind": "town",
+   "x": 835,
+   "y": 310,
+   "label": "Stalingrad",
+   "lx": 0,
+   "ly": 28
+  },
+  {
+   "kind": "town",
+   "x": 560,
+   "y": 330,
+   "label": "Kalach",
+   "lx": -40,
+   "ly": 22
+  },
+  {
+   "kind": "village",
+   "x": 280,
+   "y": 160,
+   "label": "Serafimovich",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "village",
+   "x": 420,
+   "y": 210,
+   "label": "Kletskaya",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "town",
+   "x": 600,
+   "y": 600,
+   "label": "Kotelnikovo",
+   "lx": -60,
+   "ly": 4
+  }
+ ],
+ "units": [
+  {
+   "id": "p6",
+   "side": "b",
+   "label": "German Sixth Army (Paulus)",
+   "kind": "army",
+   "w": 110,
+   "h": 40
+  },
+  {
+   "id": "r3",
+   "side": "b",
+   "label": "Romanian Third Army",
+   "kind": "army",
+   "w": 120,
+   "h": 26
+  },
+  {
+   "id": "r4",
+   "side": "b",
+   "label": "Romanian Fourth Army",
+   "kind": "army",
+   "w": 100,
+   "h": 26
+  },
+  {
+   "id": "hg",
+   "side": "b",
+   "label": "Hoth's relief force",
+   "kind": "army",
+   "w": 80,
+   "h": 28
+  },
+  {
+   "id": "62",
+   "side": "a",
+   "label": "62nd Army (Chuikov)",
+   "kind": "army",
+   "w": 40,
+   "h": 26
+  },
+  {
+   "id": "nw",
+   "side": "a",
+   "label": "Southwestern & Don Fronts",
+   "kind": "army",
+   "w": 120,
+   "h": 30
+  },
+  {
+   "id": "sf",
+   "side": "a",
+   "label": "Stalingrad Front",
+   "kind": "army",
+   "w": 100,
+   "h": 30
+  }
+ ],
+ "steps": [
+  {
+   "phase": 0,
+   "title": "Bombing and street fighting",
+   "caption": "From late August 1942 the German Sixth Army fought its way into Stalingrad after heavy bombing. Chuikov's 62nd Army clung to a narrowing strip along the Volga. The long flanks along the Don and south of the city were held mainly by Romanian armies.",
+   "units": {
+    "62": {
+     "x": 835,
+     "y": 260,
+     "r": 70
+    },
+    "p6": {
+     "x": 740,
+     "y": 280
+    },
+    "r3": {
+     "x": 330,
+     "y": 160,
+     "r": 15
+    },
+    "r4": {
+     "x": 720,
+     "y": 430,
+     "r": -10
+    },
+    "hg": {
+     "x": 600,
+     "y": 600,
+     "s": "hidden"
+    },
+    "nw": {
+     "x": 330,
+     "y": 100,
+     "r": 15
+    },
+    "sf": {
+     "x": 860,
+     "y": 470
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M690 290 C730 280 770 270 805 262",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Operation Uranus",
+   "caption": "On 19 November Soviet fronts attacked the Romanian Third Army from bridgeheads on the Don; the next day the Stalingrad Front struck south of the city. The two pincers met near Kalach on 23 November, encircling the Sixth Army and parts of other formations.",
+   "units": {
+    "r3": {
+     "x": 260,
+     "y": 260,
+     "r": 15,
+     "s": "routed"
+    },
+    "r4": {
+     "x": 660,
+     "y": 520,
+     "r": -10,
+     "s": "routed"
+    },
+    "nw": {
+     "x": 500,
+     "y": 270
+    },
+    "sf": {
+     "x": 600,
+     "y": 390
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M330 110 C400 180 450 230 490 255",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M860 450 C780 430 690 410 640 398",
+     "kind": "attack"
+    }
+   ],
+   "zones": [
+    {
+     "d": "M600 230 C680 200 800 220 840 260 C850 320 820 360 760 370 C690 380 620 360 600 320 C590 290 590 250 600 230 Z",
+     "side": "b",
+     "label": "the Kessel",
+     "lx": 700,
+     "ly": 220
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "The relief fails",
+   "caption": "In December Manstein sent a relief attack from Kotelnikovo. It reached the Myshkova river, still well short of the pocket, and stopped. The Sixth Army did not break out, and a new Soviet offensive on the middle Don forced the relief force to withdraw.",
+   "units": {
+    "hg": {
+     "x": 620,
+     "y": 530
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M600 590 C610 570 615 555 618 545",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M700 420 C680 470 660 500 640 515",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "Surrender",
+   "caption": "In January 1943 the Don Front attacked the pocket and split it in two. Paulus surrendered the southern pocket on 31 January; the northern pocket gave up on 2 February.",
+   "units": {
+    "p6": {
+     "x": 760,
+     "y": 290,
+     "s": "surrendered"
+    },
+    "hg": {
+     "x": 560,
+     "y": 620,
+     "s": "gone"
+    },
+    "nw": {
+     "x": 590,
+     "y": 230
+    },
+    "sf": {
+     "x": 690,
+     "y": 400
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M620 245 C660 260 690 272 715 280",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M700 375 C720 345 735 325 745 312",
+     "kind": "attack"
+    }
+   ],
+   "zones": [
+    {
+     "d": "M720 260 C760 250 810 255 830 280 C835 310 810 330 770 330 C735 330 715 310 720 260 Z",
+     "side": "b"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "id": "tannenberg-1914",
+ "scope": "operational",
+ "note": "Operational sketch, after Dennis Showalter, Tannenberg: Clash of Empires (1991) and Holger Herwig, The First World War: Germany and Austria-Hungary (1997). Town positions are approximate; corps are shown as blocks, not frontages.",
+ "terrain": [
+  {
+   "kind": "lake",
+   "d": "M560 190 C600 180 620 220 600 260 C580 290 550 270 555 230 Z"
+  },
+  {
+   "kind": "lake",
+   "d": "M640 300 C680 290 700 330 680 360 C660 380 630 360 640 300 Z"
+  },
+  {
+   "kind": "lake",
+   "d": "M300 250 C330 240 350 270 335 300 C315 320 290 300 300 250 Z"
+  },
+  {
+   "kind": "wood",
+   "d": "M420 380 C500 360 600 380 640 440 C600 480 480 480 420 440 Z",
+   "x": 530,
+   "y": 430,
+   "label": "forests"
+  },
+  {
+   "kind": "wall",
+   "d": "M0 560 C200 550 400 565 600 555 C800 545 900 560 1000 555"
+  },
+  {
+   "kind": "label",
+   "x": 820,
+   "y": 590,
+   "label": "Russian frontier"
+  },
+  {
+   "kind": "town",
+   "x": 520,
+   "y": 110,
+   "label": "Allenstein"
+  },
+  {
+   "kind": "town",
+   "x": 230,
+   "y": 180,
+   "label": "Osterode"
+  },
+  {
+   "kind": "village",
+   "x": 430,
+   "y": 260,
+   "label": "Hohenstein",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "village",
+   "x": 370,
+   "y": 310,
+   "label": "Tannenberg",
+   "lx": -10,
+   "ly": -12
+  },
+  {
+   "kind": "village",
+   "x": 260,
+   "y": 330,
+   "label": "Gilgenburg",
+   "lx": -46,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 210,
+   "y": 420,
+   "label": "Usdau",
+   "lx": -30,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 160,
+   "y": 510,
+   "label": "Soldau",
+   "lx": -32,
+   "ly": 4
+  },
+  {
+   "kind": "town",
+   "x": 420,
+   "y": 500,
+   "label": "Neidenburg"
+  },
+  {
+   "kind": "village",
+   "x": 690,
+   "y": 270,
+   "label": "Passenheim",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "town",
+   "x": 800,
+   "y": 380,
+   "label": "Ortelsburg"
+  },
+  {
+   "kind": "village",
+   "x": 690,
+   "y": 500,
+   "label": "Willenberg",
+   "lx": 0,
+   "ly": 20
+  },
+  {
+   "kind": "village",
+   "x": 790,
+   "y": 130,
+   "label": "Bischofsburg",
+   "lx": 0,
+   "ly": -12
+  }
+ ],
+ "units": [
+  {
+   "id": "fr",
+   "side": "a",
+   "label": "I Corps (François)",
+   "kind": "army",
+   "w": 70,
+   "h": 30
+  },
+  {
+   "id": "sc",
+   "side": "a",
+   "label": "XX Corps (Scholtz)",
+   "kind": "army",
+   "w": 70,
+   "h": 30
+  },
+  {
+   "id": "mk",
+   "side": "a",
+   "label": "XVII Corps (Mackensen)",
+   "kind": "army",
+   "w": 70,
+   "h": 30
+  },
+  {
+   "id": "bw",
+   "side": "a",
+   "label": "I Reserve Corps (Below)",
+   "kind": "army",
+   "w": 70,
+   "h": 30
+  },
+  {
+   "id": "r1",
+   "side": "b",
+   "label": "I Corps",
+   "kind": "army",
+   "w": 60,
+   "h": 28
+  },
+  {
+   "id": "rc",
+   "side": "b",
+   "label": "XV, XIII & XXIII Corps (Samsonov)",
+   "kind": "army",
+   "w": 130,
+   "h": 34
+  },
+  {
+   "id": "r6",
+   "side": "b",
+   "label": "VI Corps",
+   "kind": "army",
+   "w": 60,
+   "h": 28
+  }
+ ],
+ "steps": [
+  {
+   "title": "Late August 1914",
+   "caption": "Samsonov's Russian Second Army was advancing north into East Prussia, out of touch with Rennenkampf's First Army to the north-east. The German Eighth Army, now under Hindenburg and Ludendorff, left only a screen facing Rennenkampf and brought its corps south against Samsonov by rail and road.",
+   "units": {
+    "fr": {
+     "x": 140,
+     "y": 330
+    },
+    "sc": {
+     "x": 330,
+     "y": 230
+    },
+    "mk": {
+     "x": 900,
+     "y": 60
+    },
+    "bw": {
+     "x": 760,
+     "y": 40
+    },
+    "r1": {
+     "x": 200,
+     "y": 470
+    },
+    "rc": {
+     "x": 470,
+     "y": 340
+    },
+    "r6": {
+     "x": 820,
+     "y": 240
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M470 400 L470 360",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M880 60 C850 70 830 80 810 95",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 0,
+   "title": "The trap is set",
+   "caption": "Scholtz's XX Corps held the Russian centre around Hohenstein and Tannenberg while the Russian corps pressed forward. To the north-east, Mackensen and Below struck the Russian VI Corps near Bischofsburg on 26 August and drove it back.",
+   "units": {
+    "rc": {
+     "x": 420,
+     "y": 290
+    },
+    "sc": {
+     "x": 330,
+     "y": 210
+    },
+    "mk": {
+     "x": 800,
+     "y": 160
+    },
+    "bw": {
+     "x": 700,
+     "y": 130
+    },
+    "r6": {
+     "x": 910,
+     "y": 300,
+     "s": "routed"
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M470 330 L430 300",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M820 140 C840 200 850 260 855 310",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M840 250 C870 270 890 280 902 290",
+     "kind": "retreat"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Flanks broken",
+   "caption": "On 27 August François's I Corps broke the Russian I Corps at Usdau and pushed it back towards the frontier. On both flanks the way round the Russian centre was now open.",
+   "units": {
+    "fr": {
+     "x": 240,
+     "y": 420
+    },
+    "r1": {
+     "x": 140,
+     "y": 580,
+     "s": "routed"
+    },
+    "mk": {
+     "x": 700,
+     "y": 300
+    },
+    "bw": {
+     "x": 560,
+     "y": 170
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M160 340 C190 380 210 400 225 412",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M190 470 C170 520 155 550 145 570",
+     "kind": "retreat"
+    },
+    {
+     "side": "a",
+     "d": "M790 180 C760 230 730 270 710 290",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M690 140 C640 150 600 160 575 168",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Encirclement",
+   "caption": "François drove east through Neidenburg towards Willenberg, while Mackensen came south through Passenheim and Ortelsburg. By 29–30 August the two arms had met, sealing most of the Russian centre in the forests. Samsonov shot himself; most of the trapped corps surrendered.",
+   "units": {
+    "fr": {
+     "x": 560,
+     "y": 520
+    },
+    "mk": {
+     "x": 720,
+     "y": 440
+    },
+    "rc": {
+     "x": 470,
+     "y": 360,
+     "s": "surrendered"
+    },
+    "sc": {
+     "x": 330,
+     "y": 200
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M260 430 C340 480 420 510 540 520",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M700 310 C710 360 715 400 718 425",
+     "kind": "attack"
+    }
+   ],
+   "zones": [
+    {
+     "d": "M360 280 C420 250 560 260 620 320 C650 380 620 460 540 480 C450 490 370 450 350 390 C340 340 340 300 360 280 Z",
+     "side": "b",
+     "label": "pocket",
+     "lx": 600,
+     "ly": 300
+    }
+   ]
+  }
+ ]
+}

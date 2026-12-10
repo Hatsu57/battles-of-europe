@@ -1,0 +1,289 @@
+{
+ "id": "leuthen-1757",
+ "note": "Schematic, after Christopher Duffy, Frederick the Great: A Military Life (1985) and Dennis Showalter, The Wars of Frederick the Great (1996). Positions are approximate and not to scale.",
+ "terrain": [
+  {
+   "kind": "hill",
+   "d": "M300 300 C340 280 400 300 410 360 C400 430 360 460 320 450 C290 410 280 350 300 300 Z",
+   "x": 350,
+   "y": 290,
+   "label": "low hills"
+  },
+  {
+   "kind": "village",
+   "x": 170,
+   "y": 262,
+   "label": "Borne",
+   "lx": 34,
+   "ly": 18
+  },
+  {
+   "kind": "village",
+   "x": 600,
+   "y": 60,
+   "label": "Nippern",
+   "lx": 40,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 600,
+   "y": 190,
+   "label": "Frobelwitz",
+   "lx": -50,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 610,
+   "y": 360,
+   "label": "Leuthen",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "village",
+   "x": 600,
+   "y": 520,
+   "label": "Sagschütz",
+   "lx": 0,
+   "ly": 22
+  },
+  {
+   "kind": "village",
+   "x": 470,
+   "y": 230,
+   "label": "Radaxdorf",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "road",
+   "d": "M0 260 L1000 300",
+   "x": 900,
+   "y": 285,
+   "label": "Breslau road"
+  }
+ ],
+ "units": [
+  {
+   "id": "ar",
+   "side": "b",
+   "label": "Austrian right (Lucchesi)",
+   "kind": "mixed",
+   "w": 40,
+   "h": 140
+  },
+  {
+   "id": "ac",
+   "side": "b",
+   "label": "Austrian centre",
+   "kind": "inf",
+   "w": 40,
+   "h": 140
+  },
+  {
+   "id": "al",
+   "side": "b",
+   "label": "Austrian left (Württembergers)",
+   "kind": "inf",
+   "w": 40,
+   "h": 100
+  },
+  {
+   "id": "pv",
+   "side": "a",
+   "label": "Advance guard",
+   "kind": "mixed",
+   "w": 60,
+   "h": 22
+  },
+  {
+   "id": "pi",
+   "side": "a",
+   "label": "Prussian infantry",
+   "kind": "inf",
+   "w": 140,
+   "h": 40
+  },
+  {
+   "id": "zi",
+   "side": "a",
+   "label": "Zieten's cavalry",
+   "kind": "cav",
+   "w": 70,
+   "h": 20
+  },
+  {
+   "id": "dr",
+   "side": "a",
+   "label": "Driesen's cavalry",
+   "kind": "cav",
+   "w": 70,
+   "h": 20
+  }
+ ],
+ "steps": [
+  {
+   "title": "5 December 1757",
+   "caption": "Prince Charles of Lorraine's Austrian army, much larger than Frederick's, stood in a line about seven kilometres long from Nippern to Sagschütz. The Prussians came from the west along the Breslau road and brushed aside an outpost at Borne.",
+   "units": {
+    "ar": {
+     "x": 660,
+     "y": 110
+    },
+    "ac": {
+     "x": 660,
+     "y": 290
+    },
+    "al": {
+     "x": 660,
+     "y": 450
+    },
+    "pv": {
+     "x": 250,
+     "y": 220
+    },
+    "pi": {
+     "x": 110,
+     "y": 340
+    },
+    "zi": {
+     "x": 120,
+     "y": 420
+    },
+    "dr": {
+     "x": 90,
+     "y": 170
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "The feint",
+   "caption": "Prussian troops showed themselves opposite the Austrian right. Lucchesi, commanding there, called for reinforcements, and the Austrian reserves moved north.",
+   "units": {
+    "pv": {
+     "x": 430,
+     "y": 110
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M270 205 C320 160 370 130 405 116",
+     "kind": "move"
+    },
+    {
+     "side": "b",
+     "d": "M700 360 C705 280 705 220 700 190",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "The oblique attack",
+   "caption": "Meanwhile the main Prussian army marched south, hidden by the low hills, and turned to attack the Austrian left at Sagschütz in echelon, each battalion slightly behind the one to its right. The Württembergers there broke.",
+   "units": {
+    "pi": {
+     "x": 520,
+     "y": 420,
+     "r": 90
+    },
+    "zi": {
+     "x": 440,
+     "y": 560
+    },
+    "al": {
+     "x": 760,
+     "y": 470,
+     "s": "routed"
+    },
+    "dr": {
+     "x": 400,
+     "y": 210
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M180 350 C260 420 380 470 490 460",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M545 460 C580 460 610 458 630 456",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M480 555 C560 530 610 510 640 495",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M110 190 C200 200 300 205 370 208",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Leuthen and Driesen's charge",
+   "caption": "The Austrians formed a new line around Leuthen, where the churchyard was fiercely defended. Lucchesi led his cavalry against the open Prussian left, but Driesen's cavalry, waiting behind Radaxdorf, struck his flank and rear. The Austrian army collapsed in the dusk.",
+   "units": {
+    "ac": {
+     "x": 680,
+     "y": 330
+    },
+    "ar": {
+     "x": 760,
+     "y": 160,
+     "s": "routed"
+    },
+    "dr": {
+     "x": 470,
+     "y": 215
+    },
+    "pi": {
+     "x": 540,
+     "y": 330,
+     "r": 90
+    },
+    "al": {
+     "x": 820,
+     "y": 470,
+     "s": "gone"
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M640 190 C615 215 595 240 575 262",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M410 210 C470 220 520 235 560 250",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M600 235 C650 205 690 185 725 170",
+     "kind": "retreat"
+    },
+    {
+     "side": "a",
+     "d": "M565 330 L655 330",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M705 330 C780 325 860 318 940 312",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

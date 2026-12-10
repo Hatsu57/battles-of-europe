@@ -1,0 +1,520 @@
+{
+ "id": "waterloo-1815",
+ "note": "Schematic, after Alessandro Barbero, The Battle (2005) and Andrew Roberts, Waterloo (2005). Positions are approximate and not to scale; each block stands for a formation, not its frontage.",
+ "terrain": [
+  {
+   "kind": "ridge",
+   "d": "M120 232 C300 192 650 186 870 214 C890 236 860 252 800 252 C600 244 300 252 140 262 Z",
+   "x": 230,
+   "y": 190,
+   "label": "Mont-Saint-Jean ridge"
+  },
+  {
+   "kind": "ridge",
+   "d": "M200 472 C350 440 650 440 810 470 C790 498 600 494 500 494 C350 498 230 504 200 472 Z",
+   "x": 330,
+   "y": 520,
+   "label": "La Belle Alliance ridge"
+  },
+  {
+   "kind": "road",
+   "d": "M520 0 L520 620",
+   "x": 548,
+   "y": 30,
+   "label": "to Brussels"
+  },
+  {
+   "kind": "road",
+   "d": "M505 150 L120 600"
+  },
+  {
+   "kind": "wood",
+   "d": "M248 338 C290 330 338 342 336 382 C312 404 268 398 250 372 Z"
+  },
+  {
+   "kind": "wood",
+   "d": "M880 420 C930 400 1000 410 1000 470 L1000 540 C950 540 900 520 880 480 Z",
+   "x": 940,
+   "y": 560,
+   "label": "Bois de Paris"
+  },
+  {
+   "kind": "village",
+   "x": 295,
+   "y": 322,
+   "label": "Hougoumont"
+  },
+  {
+   "kind": "village",
+   "x": 506,
+   "y": 262,
+   "label": "La Haye Sainte",
+   "lx": -48,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 790,
+   "y": 300,
+   "label": "Papelotte"
+  },
+  {
+   "kind": "village",
+   "x": 545,
+   "y": 470,
+   "label": "La Belle Alliance",
+   "lx": 58,
+   "ly": 4
+  },
+  {
+   "kind": "village",
+   "x": 730,
+   "y": 552,
+   "label": "Plancenoit"
+  },
+  {
+   "kind": "village",
+   "x": 520,
+   "y": 92,
+   "label": "Mont-Saint-Jean",
+   "lx": 56,
+   "ly": 4
+  },
+  {
+   "kind": "label",
+   "x": 960,
+   "y": 395,
+   "label": "from Wavre →"
+  }
+ ],
+ "units": [
+  {
+   "id": "wr",
+   "side": "a",
+   "label": "Allied right (Guards)",
+   "kind": "inf"
+  },
+  {
+   "id": "wc",
+   "side": "a",
+   "label": "Allied centre (Alten)",
+   "kind": "inf"
+  },
+  {
+   "id": "wl",
+   "side": "a",
+   "label": "Allied left (Picton)",
+   "kind": "inf"
+  },
+  {
+   "id": "ux",
+   "side": "a",
+   "label": "Uxbridge's heavy cavalry",
+   "kind": "cav"
+  },
+  {
+   "id": "hg",
+   "side": "a",
+   "label": "Hougoumont garrison",
+   "kind": "inf",
+   "w": 26,
+   "h": 14
+  },
+  {
+   "id": "lhs",
+   "side": "a",
+   "label": "KGL at La Haye Sainte",
+   "kind": "inf",
+   "w": 26,
+   "h": 14
+  },
+  {
+   "id": "bu",
+   "side": "a",
+   "label": "Bülow (Prussian IV Corps)",
+   "kind": "army",
+   "w": 80,
+   "h": 26
+  },
+  {
+   "id": "zi",
+   "side": "a",
+   "label": "Zieten (Prussian I Corps)",
+   "kind": "army",
+   "w": 80,
+   "h": 26
+  },
+  {
+   "id": "re",
+   "side": "b",
+   "label": "Reille (II Corps)",
+   "kind": "inf"
+  },
+  {
+   "id": "de",
+   "side": "b",
+   "label": "d'Erlon (I Corps)",
+   "kind": "inf"
+  },
+  {
+   "id": "gb",
+   "side": "b",
+   "label": "Grand battery",
+   "kind": "art"
+  },
+  {
+   "id": "cv",
+   "side": "b",
+   "label": "Cavalry (Milhaud, Kellermann)",
+   "kind": "cav"
+  },
+  {
+   "id": "lo",
+   "side": "b",
+   "label": "Lobau (VI Corps)",
+   "kind": "inf"
+  },
+  {
+   "id": "ig",
+   "side": "b",
+   "label": "Imperial Guard",
+   "kind": "inf",
+   "w": 60,
+   "h": 22
+  }
+ ],
+ "steps": [
+  {
+   "title": "Morning, 18 June",
+   "caption": "Wellington held the ridge of Mont-Saint-Jean, with outposts in the farms of Hougoumont and La Haye Sainte. Napoleon formed up on the ridge opposite. Blücher's Prussians were marching from Wavre, to the east.",
+   "units": {
+    "wr": {
+     "x": 330,
+     "y": 216
+    },
+    "wc": {
+     "x": 450,
+     "y": 212
+    },
+    "wl": {
+     "x": 640,
+     "y": 214
+    },
+    "ux": {
+     "x": 545,
+     "y": 168
+    },
+    "hg": {
+     "x": 296,
+     "y": 342
+    },
+    "lhs": {
+     "x": 506,
+     "y": 280
+    },
+    "bu": {
+     "x": 990,
+     "y": 380,
+     "s": "hidden"
+    },
+    "zi": {
+     "x": 990,
+     "y": 230,
+     "s": "hidden"
+    },
+    "re": {
+     "x": 330,
+     "y": 452
+    },
+    "de": {
+     "x": 660,
+     "y": 452
+    },
+    "gb": {
+     "x": 620,
+     "y": 400
+    },
+    "cv": {
+     "x": 430,
+     "y": 508
+    },
+    "lo": {
+     "x": 590,
+     "y": 520
+    },
+    "ig": {
+     "x": 525,
+     "y": 570
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M990 360 C960 380 940 400 920 420",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 0,
+   "title": "Hougoumont",
+   "caption": "From about 11.30 Reille's corps attacked the walled farm of Hougoumont. The Guards inside held it all day, and the fight drew in more and more French infantry.",
+   "units": {
+    "re": {
+     "x": 325,
+     "y": 405
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M330 392 C320 375 310 365 300 352",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M370 400 C360 380 335 360 312 348",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "D'Erlon's attack",
+   "caption": "After a bombardment by the grand battery, d'Erlon's corps advanced in dense columns against Wellington's left, east of the Brussels road.",
+   "units": {
+    "de": {
+     "x": 650,
+     "y": 285
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M620 392 C630 340 640 300 645 270",
+     "kind": "fire"
+    },
+    {
+     "side": "b",
+     "d": "M660 440 C655 380 650 330 650 300",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M560 440 C540 360 525 310 515 292",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "The heavy cavalry charge",
+   "caption": "The Household and Union brigades charged and broke d'Erlon's columns, then rode on into the grand battery and were cut up by French lancers and cuirassiers.",
+   "units": {
+    "ux": {
+     "x": 630,
+     "y": 400
+    },
+    "de": {
+     "x": 665,
+     "y": 430,
+     "s": "routed"
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M545 180 C580 240 610 300 625 380",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M660 300 C665 360 668 400 665 420",
+     "kind": "retreat"
+    },
+    {
+     "side": "b",
+     "d": "M450 500 C520 460 580 430 610 410",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Ney's cavalry and La Haye Sainte",
+   "caption": "Ney led massed cavalry against the Allied infantry squares west of the road, without infantry support. Around 6 pm La Haye Sainte fell. To the east, Bülow's Prussians attacked Plancenoit and drew in Lobau and the Young Guard.",
+   "units": {
+    "ux": {
+     "x": 560,
+     "y": 175
+    },
+    "de": {
+     "x": 705,
+     "y": 360
+    },
+    "cv": {
+     "x": 400,
+     "y": 318
+    },
+    "lhs": {
+     "x": 506,
+     "y": 280,
+     "s": "gone"
+    },
+    "bu": {
+     "x": 850,
+     "y": 525
+    },
+    "lo": {
+     "x": 655,
+     "y": 505
+    },
+    "ig": {
+     "x": 560,
+     "y": 575
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M430 500 C420 440 410 380 404 340",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M380 500 C372 440 374 380 382 340",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M680 350 C620 320 560 295 522 285",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M880 500 C820 520 780 535 745 548",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "The Guard is repulsed",
+   "caption": "Around 7.30 pm battalions of the Imperial Guard attacked Wellington's right-centre and were driven back by volleys and a flank attack. Zieten's Prussians were now arriving on Wellington's left.",
+   "units": {
+    "ig": {
+     "x": 425,
+     "y": 285
+    },
+    "cv": {
+     "x": 430,
+     "y": 480
+    },
+    "zi": {
+     "x": 800,
+     "y": 250
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M525 550 C470 450 440 360 428 305",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M330 230 C365 250 390 265 402 278",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M990 230 C930 236 870 244 840 248",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "Rout",
+   "caption": "As the Guard fell back, Wellington ordered a general advance and the Prussians broke into Plancenoit and the French right. The French army dissolved southwards.",
+   "units": {
+    "ig": {
+     "x": 500,
+     "y": 470,
+     "s": "routed"
+    },
+    "re": {
+     "x": 340,
+     "y": 520,
+     "s": "routed"
+    },
+    "de": {
+     "x": 640,
+     "y": 520,
+     "s": "routed"
+    },
+    "cv": {
+     "x": 420,
+     "y": 560,
+     "s": "routed"
+    },
+    "lo": {
+     "x": 640,
+     "y": 580,
+     "s": "routed"
+    },
+    "gb": {
+     "x": 600,
+     "y": 450,
+     "s": "gone"
+    },
+    "wr": {
+     "x": 360,
+     "y": 330
+    },
+    "wc": {
+     "x": 470,
+     "y": 320
+    },
+    "wl": {
+     "x": 640,
+     "y": 330
+    },
+    "ux": {
+     "x": 560,
+     "y": 290
+    },
+    "zi": {
+     "x": 740,
+     "y": 380
+    },
+    "bu": {
+     "x": 760,
+     "y": 560
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M360 240 C365 280 365 300 362 318",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M470 240 C470 280 472 300 472 308",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M800 260 C770 300 750 340 745 365",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M500 490 C505 540 510 590 515 615",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

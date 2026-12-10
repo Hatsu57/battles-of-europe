@@ -1,0 +1,337 @@
+{
+ "id": "agincourt-1415",
+ "note": "Schematic, after Anne Curry, Agincourt: A New History (2005) and Juliet Barker, Agincourt (2005), with the Gesta Henrici Quinti. Positions are approximate and not to scale; the numbers and exact formation of both armies are debated.",
+ "terrain": [
+  {
+   "kind": "wood",
+   "d": "M0 120 C120 130 220 200 300 300 C330 360 330 440 300 520 L0 520 Z",
+   "x": 120,
+   "y": 340,
+   "label": "Azincourt wood"
+  },
+  {
+   "kind": "wood",
+   "d": "M1000 120 C880 130 780 200 700 300 C670 360 670 440 700 520 L1000 520 Z",
+   "x": 880,
+   "y": 340,
+   "label": "Tramecourt wood"
+  },
+  {
+   "kind": "village",
+   "x": 150,
+   "y": 110,
+   "label": "Azincourt"
+  },
+  {
+   "kind": "village",
+   "x": 860,
+   "y": 110,
+   "label": "Tramecourt"
+  },
+  {
+   "kind": "village",
+   "x": 500,
+   "y": 600,
+   "label": "Maisoncelle",
+   "lx": 52,
+   "ly": 4
+  },
+  {
+   "kind": "label",
+   "x": 500,
+   "y": 300,
+   "label": "ploughed, waterlogged ground"
+  },
+  {
+   "kind": "road",
+   "d": "M500 0 L500 70",
+   "x": 540,
+   "y": 20,
+   "label": "to Calais"
+  }
+ ],
+ "units": [
+  {
+   "id": "ca",
+   "side": "a",
+   "label": "Camoys",
+   "kind": "inf",
+   "w": 50,
+   "h": 16
+  },
+  {
+   "id": "he",
+   "side": "a",
+   "label": "Henry V",
+   "kind": "inf",
+   "w": 50,
+   "h": 16
+  },
+  {
+   "id": "yo",
+   "side": "a",
+   "label": "York",
+   "kind": "inf",
+   "w": 50,
+   "h": 16
+  },
+  {
+   "id": "aw",
+   "side": "a",
+   "label": "Archers",
+   "kind": "inf",
+   "w": 44,
+   "h": 12
+  },
+  {
+   "id": "ae",
+   "side": "a",
+   "label": "Archers",
+   "kind": "inf",
+   "w": 44,
+   "h": 12
+  },
+  {
+   "id": "vg",
+   "side": "b",
+   "label": "Vanguard (dismounted)",
+   "kind": "inf",
+   "w": 200,
+   "h": 24
+  },
+  {
+   "id": "mb",
+   "side": "b",
+   "label": "Main battle (dismounted)",
+   "kind": "inf",
+   "w": 200,
+   "h": 22
+  },
+  {
+   "id": "rg",
+   "side": "b",
+   "label": "Rearguard (mounted)",
+   "kind": "cav",
+   "w": 180,
+   "h": 20
+  },
+  {
+   "id": "cw",
+   "side": "b",
+   "label": "Cavalry",
+   "kind": "cav",
+   "w": 50,
+   "h": 16
+  },
+  {
+   "id": "ce",
+   "side": "b",
+   "label": "Cavalry",
+   "kind": "cav",
+   "w": 50,
+   "h": 16
+  },
+  {
+   "id": "rd",
+   "side": "b",
+   "label": "Raiders",
+   "kind": "cav",
+   "w": 30,
+   "h": 12
+  }
+ ],
+ "steps": [
+  {
+   "phase": 0,
+   "title": "Between the woods",
+   "caption": "On 25 October the small English army formed a single line across a narrow field between two woods, archers on the flanks behind sharpened stakes. The much larger French army stood to the north in three successive lines, with cavalry on the wings.",
+   "units": {
+    "ca": {
+     "x": 420,
+     "y": 490
+    },
+    "he": {
+     "x": 500,
+     "y": 490
+    },
+    "yo": {
+     "x": 580,
+     "y": 490
+    },
+    "aw": {
+     "x": 352,
+     "y": 490
+    },
+    "ae": {
+     "x": 648,
+     "y": 490
+    },
+    "vg": {
+     "x": 500,
+     "y": 210
+    },
+    "mb": {
+     "x": 500,
+     "y": 150
+    },
+    "rg": {
+     "x": 500,
+     "y": 90
+    },
+    "cw": {
+     "x": 340,
+     "y": 220
+    },
+    "ce": {
+     "x": 660,
+     "y": 220
+    },
+    "rd": {
+     "x": 840,
+     "y": 560,
+     "s": "hidden"
+    }
+   }
+  },
+  {
+   "phase": 1,
+   "title": "Henry advances",
+   "caption": "After hours of waiting Henry moved his line forward into longbow range and replanted the stakes. The French cavalry on the wings charged, but the narrow front, the stakes and the arrows broke them, and they fell back into their own advancing men.",
+   "units": {
+    "ca": {
+     "x": 420,
+     "y": 410
+    },
+    "he": {
+     "x": 500,
+     "y": 410
+    },
+    "yo": {
+     "x": 580,
+     "y": 410
+    },
+    "aw": {
+     "x": 352,
+     "y": 410
+    },
+    "ae": {
+     "x": 648,
+     "y": 410
+    },
+    "cw": {
+     "x": 380,
+     "y": 230,
+     "s": "routed"
+    },
+    "ce": {
+     "x": 620,
+     "y": 230,
+     "s": "routed"
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M500 480 L500 430",
+     "kind": "move"
+    },
+    {
+     "side": "b",
+     "d": "M340 235 C345 300 350 350 352 385",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M660 235 C655 300 650 350 648 385",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M360 395 C380 330 400 280 420 240",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M640 395 C620 330 600 280 580 240",
+     "kind": "fire"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "The crush in the mud",
+   "caption": "The dismounted French vanguard struggled forward through the mud under arrow fire, funnelling towards the English men-at-arms. They packed so tightly that many could not raise their weapons; the archers joined in with mallets and swords. Much of the main battle followed it in.",
+   "units": {
+    "vg": {
+     "x": 500,
+     "y": 360,
+     "s": "routed"
+    },
+    "mb": {
+     "x": 500,
+     "y": 270
+    },
+    "cw": {
+     "x": 330,
+     "y": 130,
+     "s": "gone"
+    },
+    "ce": {
+     "x": 670,
+     "y": 130,
+     "s": "gone"
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M500 230 C500 290 500 320 500 345",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M352 400 C390 380 420 370 440 364",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M648 400 C610 380 580 370 560 364",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "The killing of the prisoners",
+   "caption": "With many French prisoners taken, a raid on the English baggage at Maisoncelle and the French rearguard still on the field, Henry feared a renewed attack and ordered the prisoners killed. The attack never came.",
+   "units": {
+    "vg": {
+     "x": 500,
+     "y": 360,
+     "s": "surrendered"
+    },
+    "mb": {
+     "x": 500,
+     "y": 250,
+     "s": "routed"
+    },
+    "rd": {
+     "x": 600,
+     "y": 555
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M720 500 C680 530 650 545 625 552",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M500 110 L500 150",
+     "kind": "move"
+    }
+   ]
+  }
+ ]
+}

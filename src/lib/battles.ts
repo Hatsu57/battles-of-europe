@@ -5,7 +5,7 @@
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
-import type { Battle, ImportedBattle } from "./types";
+import type { Battle, BattleMapData, ImportedBattle } from "./types";
 
 const DIR = path.join(process.cwd(), "data", "battles");
 
@@ -87,4 +87,13 @@ export function getRelatedForImported(b: ImportedBattle, max = 8): RelatedCard[]
     .map((o) => ({ id: o.id, name: o.name, date: o.date, war: o.war, warId: o.warId, label: o.result ?? (o.winners.length ? `Winner: ${o.winners.join(", ")}` : ""), tier: o.tier }));
   const pool = [...curated, ...imported].sort((x, y) => x.tier - y.tier || dist(x.date.start) - dist(y.date.start)).slice(0, max);
   return pool.sort((x, y) => x.date.start.localeCompare(y.date.start));
+}
+
+/* ── Animated battle maps ── */
+
+const MAPS = path.join(process.cwd(), "data", "maps");
+
+export function getBattleMap(id: string): BattleMapData | undefined {
+  const file = path.join(MAPS, `${id}.json`);
+  return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as BattleMapData) : undefined;
 }

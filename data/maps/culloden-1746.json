@@ -1,0 +1,318 @@
+{
+ "id": "culloden-1746",
+ "note": "Schematic, after Murray Pittock, Culloden (2016) and Stuart Reid, Culloden Moor 1746 (2005). Positions are approximate and not to scale.",
+ "terrain": [
+  {
+   "kind": "wall",
+   "d": "M160 110 L560 110"
+  },
+  {
+   "kind": "label",
+   "x": 360,
+   "y": 95,
+   "label": "Culloden Parks wall"
+  },
+  {
+   "kind": "wall",
+   "d": "M280 480 L780 470 L780 600"
+  },
+  {
+   "kind": "label",
+   "x": 560,
+   "y": 520,
+   "label": "Culwhiniac enclosures"
+  },
+  {
+   "kind": "marsh",
+   "d": "M380 150 C460 140 540 170 540 230 C520 280 430 280 390 250 Z",
+   "x": 465,
+   "y": 205,
+   "label": "boggy ground"
+  },
+  {
+   "kind": "village",
+   "x": 600,
+   "y": 455,
+   "label": "Leanach",
+   "lx": -34,
+   "ly": 4
+  },
+  {
+   "kind": "label",
+   "x": 500,
+   "y": 40,
+   "label": "Drummossie Moor"
+  }
+ ],
+ "units": [
+  {
+   "id": "jl",
+   "side": "b",
+   "label": "MacDonalds",
+   "kind": "inf",
+   "w": 90,
+   "h": 20
+  },
+  {
+   "id": "jc",
+   "side": "b",
+   "label": "Clan regiments",
+   "kind": "inf",
+   "w": 100,
+   "h": 20
+  },
+  {
+   "id": "jr",
+   "side": "b",
+   "label": "Atholl Brigade, Camerons",
+   "kind": "inf",
+   "w": 100,
+   "h": 20
+  },
+  {
+   "id": "j2",
+   "side": "b",
+   "label": "Second line",
+   "kind": "inf",
+   "w": 120,
+   "h": 18
+  },
+  {
+   "id": "g1",
+   "side": "a",
+   "label": "Government front line",
+   "kind": "inf",
+   "w": 190,
+   "h": 18
+  },
+  {
+   "id": "ba",
+   "side": "a",
+   "label": "Barrell's & Munro's",
+   "kind": "inf",
+   "w": 80,
+   "h": 18
+  },
+  {
+   "id": "gg",
+   "side": "a",
+   "label": "Guns",
+   "kind": "art",
+   "w": 30,
+   "h": 14
+  },
+  {
+   "id": "g2",
+   "side": "a",
+   "label": "Second line",
+   "kind": "inf",
+   "w": 200,
+   "h": 18
+  },
+  {
+   "id": "wo",
+   "side": "a",
+   "label": "Wolfe's",
+   "kind": "inf",
+   "w": 40,
+   "h": 14
+  },
+  {
+   "id": "dr",
+   "side": "a",
+   "label": "Dragoons & Argyll militia",
+   "kind": "cav",
+   "w": 70,
+   "h": 18
+  }
+ ],
+ "steps": [
+  {
+   "title": "16 April 1746",
+   "caption": "The tired, hungry Jacobite army, after a failed night march, drew up across Drummossie Moor between two sets of walls. Cumberland's army formed about 500 metres to the east in two lines, with guns between the front-line regiments.",
+   "units": {
+    "jl": {
+     "x": 300,
+     "y": 175,
+     "r": 90
+    },
+    "jc": {
+     "x": 310,
+     "y": 305,
+     "r": 90
+    },
+    "jr": {
+     "x": 330,
+     "y": 420,
+     "r": 90
+    },
+    "j2": {
+     "x": 210,
+     "y": 300,
+     "r": 90
+    },
+    "g1": {
+     "x": 720,
+     "y": 250,
+     "r": 90
+    },
+    "ba": {
+     "x": 720,
+     "y": 405,
+     "r": 90
+    },
+    "gg": {
+     "x": 695,
+     "y": 330
+    },
+    "g2": {
+     "x": 810,
+     "y": 320,
+     "r": 90
+    },
+    "wo": {
+     "x": 810,
+     "y": 450,
+     "r": 90
+    },
+    "dr": {
+     "x": 860,
+     "y": 540
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "The cannonade",
+   "caption": "The government guns opened fire on the Jacobite lines, which stood under it for about 20 to 30 minutes before Charles Edward Stuart ordered the attack.",
+   "units": {},
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M680 330 C560 330 440 320 335 310",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M690 300 C560 260 430 210 320 180",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M690 360 C560 380 440 400 345 415",
+     "kind": "fire"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "The Highland charge",
+   "caption": "The Jacobite right and centre charged. Pushed off course by the boggy ground and the walls, they veered to their right and crashed into Barrell's and Munro's regiments, some breaking through, before being stopped by the second line. Wolfe's regiment fired into their flank from along the enclosure wall. On the left the MacDonalds, with further to go over wetter ground, never closed.",
+   "units": {
+    "jr": {
+     "x": 640,
+     "y": 368,
+     "r": 90
+    },
+    "jc": {
+     "x": 590,
+     "y": 290,
+     "r": 90
+    },
+    "jl": {
+     "x": 430,
+     "y": 175,
+     "r": 90
+    },
+    "wo": {
+     "x": 720,
+     "y": 500
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M350 420 C450 420 560 400 630 388",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M330 305 C430 300 510 295 570 292",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M320 175 L415 175",
+     "kind": "move"
+    },
+    {
+     "side": "a",
+     "d": "M705 488 C690 470 680 455 670 440",
+     "kind": "fire"
+    },
+    {
+     "side": "a",
+     "d": "M790 340 C760 360 720 375 690 385",
+     "kind": "fire"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Rout and pursuit",
+   "caption": "Within an hour the charge had failed. The Jacobites fell back; government dragoons, who had passed through the enclosures to the south, rode down the fugitives, and many wounded were killed on the field afterwards.",
+   "units": {
+    "jr": {
+     "x": 240,
+     "y": 440,
+     "r": 90,
+     "s": "routed"
+    },
+    "jc": {
+     "x": 220,
+     "y": 320,
+     "r": 90,
+     "s": "routed"
+    },
+    "jl": {
+     "x": 220,
+     "y": 180,
+     "r": 90,
+     "s": "routed"
+    },
+    "j2": {
+     "x": 140,
+     "y": 300,
+     "r": 90,
+     "s": "routed"
+    },
+    "dr": {
+     "x": 330,
+     "y": 560
+    },
+    "ba": {
+     "x": 700,
+     "y": 405,
+     "r": 90
+    }
+   },
+   "arrows": [
+    {
+     "side": "b",
+     "d": "M600 380 C450 370 330 360 250 340",
+     "kind": "retreat"
+    },
+    {
+     "side": "a",
+     "d": "M860 560 C700 580 500 580 360 565",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M330 550 C290 510 260 480 250 460",
+     "kind": "attack"
+    }
+   ]
+  }
+ ]
+}

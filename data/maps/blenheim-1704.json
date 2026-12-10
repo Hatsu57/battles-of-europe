@@ -1,0 +1,309 @@
+{
+ "id": "blenheim-1704",
+ "note": "Schematic, after David Chandler, Marlborough as Military Commander (1973) and Charles Spencer, Blenheim (2004). Positions are approximate and not to scale; each block stands for a group of formations.",
+ "terrain": [
+  {
+   "kind": "river",
+   "d": "M0 560 C200 575 400 560 600 580 C800 595 900 585 1000 590",
+   "x": 160,
+   "y": 600,
+   "label": "Danube"
+  },
+  {
+   "kind": "stream",
+   "d": "M560 40 C540 150 560 260 545 380 C535 470 550 530 560 578",
+   "x": 590,
+   "y": 60,
+   "label": "Nebel"
+  },
+  {
+   "kind": "marsh",
+   "d": "M520 300 C550 290 580 300 580 360 C570 420 540 430 520 410 Z"
+  },
+  {
+   "kind": "hill",
+   "d": "M150 0 C300 0 420 20 480 60 C440 100 300 100 150 60 Z",
+   "x": 290,
+   "y": 30,
+   "label": "wooded hills"
+  },
+  {
+   "kind": "village",
+   "x": 470,
+   "y": 520,
+   "label": "Blindheim",
+   "lx": 0,
+   "ly": -34
+  },
+  {
+   "kind": "village",
+   "x": 470,
+   "y": 290,
+   "label": "Oberglauheim",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "village",
+   "x": 440,
+   "y": 110,
+   "label": "Lutzingen",
+   "lx": 0,
+   "ly": -12
+  },
+  {
+   "kind": "village",
+   "x": 150,
+   "y": 490,
+   "label": "Höchstädt",
+   "lx": 0,
+   "ly": -12
+  }
+ ],
+ "units": [
+  {
+   "id": "bl",
+   "side": "b",
+   "label": "Blindheim garrison",
+   "kind": "inf",
+   "w": 60,
+   "h": 40
+  },
+  {
+   "id": "tc",
+   "side": "b",
+   "label": "Tallard's cavalry",
+   "kind": "cav",
+   "w": 50,
+   "h": 130
+  },
+  {
+   "id": "ma",
+   "side": "b",
+   "label": "Marsin",
+   "kind": "mixed",
+   "w": 50,
+   "h": 110
+  },
+  {
+   "id": "el",
+   "side": "b",
+   "label": "Elector of Bavaria",
+   "kind": "mixed",
+   "w": 50,
+   "h": 80
+  },
+  {
+   "id": "cu",
+   "side": "a",
+   "label": "Cutts",
+   "kind": "inf",
+   "w": 40,
+   "h": 70
+  },
+  {
+   "id": "mc",
+   "side": "a",
+   "label": "Marlborough's centre",
+   "kind": "mixed",
+   "w": 50,
+   "h": 150
+  },
+  {
+   "id": "hb",
+   "side": "a",
+   "label": "Holstein-Beck",
+   "kind": "inf",
+   "w": 40,
+   "h": 60
+  },
+  {
+   "id": "eu",
+   "side": "a",
+   "label": "Eugene",
+   "kind": "mixed",
+   "w": 50,
+   "h": 110
+  }
+ ],
+ "steps": [
+  {
+   "title": "13 August 1704",
+   "caption": "The Franco-Bavarian army under Tallard, Marsin and the Elector of Bavaria camped behind the Nebel stream between the Danube and the wooded hills. Marlborough and Eugene, marching from the east, attacked. Eugene took the northern flank, which meant a long approach through broken ground.",
+   "units": {
+    "bl": {
+     "x": 470,
+     "y": 525
+    },
+    "tc": {
+     "x": 380,
+     "y": 400
+    },
+    "ma": {
+     "x": 400,
+     "y": 270
+    },
+    "el": {
+     "x": 380,
+     "y": 150
+    },
+    "cu": {
+     "x": 690,
+     "y": 500
+    },
+    "mc": {
+     "x": 700,
+     "y": 360
+    },
+    "hb": {
+     "x": 690,
+     "y": 250
+    },
+    "eu": {
+     "x": 850,
+     "y": 140
+    }
+   }
+  },
+  {
+   "phase": 0,
+   "title": "Holding attacks",
+   "caption": "Cutts's British infantry attacked Blindheim and was thrown back. The French commander there, fearing for the village, drew in more and more battalions, until a large part of Tallard's infantry was packed uselessly inside it. Holstein-Beck's attack on Oberglauheim was repulsed until Marlborough sent help.",
+   "units": {
+    "cu": {
+     "x": 560,
+     "y": 470
+    },
+    "hb": {
+     "x": 590,
+     "y": 260
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M670 500 C620 495 560 505 510 515",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M670 260 C620 270 580 280 545 288",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M400 470 C420 490 440 505 450 512",
+     "kind": "move"
+    }
+   ]
+  },
+  {
+   "phase": 1,
+   "title": "Eugene on the right",
+   "caption": "Eugene reached his position late and attacked Lutzingen several times. He could not break through, but kept Marsin and the Elector fully occupied.",
+   "units": {
+    "eu": {
+     "x": 580,
+     "y": 150
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M540 110 C500 110 470 112 450 115",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M540 160 C500 180 470 200 450 230",
+     "kind": "attack"
+    }
+   ]
+  },
+  {
+   "phase": 2,
+   "title": "Breakthrough in the centre",
+   "caption": "Marlborough crossed the Nebel with infantry and cavalry in several lines. Late in the afternoon his cavalry broke Tallard's. Some of the French horse were driven into the Danube; Tallard himself was captured.",
+   "units": {
+    "mc": {
+     "x": 450,
+     "y": 380
+    },
+    "tc": {
+     "x": 250,
+     "y": 520,
+     "s": "routed"
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M680 370 L485 380",
+     "kind": "attack"
+    },
+    {
+     "side": "a",
+     "d": "M420 420 C370 450 310 480 280 500",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M300 520 C250 560 210 575 180 580",
+     "kind": "retreat"
+    }
+   ]
+  },
+  {
+   "phase": 3,
+   "title": "Blindheim surrenders",
+   "caption": "With Tallard's cavalry gone, the troops in Blindheim were surrounded. They surrendered in the evening. Marsin and the Elector withdrew westwards in good order.",
+   "units": {
+    "bl": {
+     "x": 470,
+     "y": 525,
+     "s": "surrendered"
+    },
+    "tc": {
+     "x": 200,
+     "y": 520,
+     "s": "gone"
+    },
+    "ma": {
+     "x": 220,
+     "y": 280,
+     "s": "routed"
+    },
+    "el": {
+     "x": 200,
+     "y": 150,
+     "s": "routed"
+    },
+    "mc": {
+     "x": 330,
+     "y": 420
+    },
+    "eu": {
+     "x": 480,
+     "y": 190
+    }
+   },
+   "arrows": [
+    {
+     "side": "a",
+     "d": "M360 440 C390 470 420 495 440 510",
+     "kind": "attack"
+    },
+    {
+     "side": "b",
+     "d": "M380 270 L250 278",
+     "kind": "retreat"
+    },
+    {
+     "side": "b",
+     "d": "M360 150 L230 150",
+     "kind": "retreat"
+    }
+   ]
+  }
+ ]
+}

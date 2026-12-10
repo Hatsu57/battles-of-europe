@@ -1,0 +1,39 @@
+{
+  "id": "kursk-1943",
+  "name": "Battle of Kursk",
+  "date": { "start": "1943-07-05", "end": "1943-08-23", "precision": "day", "note": "Includes the German Operation Citadel (5–16 July) and the Soviet counter-offensives Kutuzov and Polkovodets Rumyantsev." },
+  "location": { "lat": 51.5, "lng": 36.3, "place": "Kursk salient (incl. Prokhorovka, Ponyri, Oryol and Belgorod)", "modernCountry": "Russia", "confidence": "high" },
+  "war": "Second World War",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The last major German strategic offensive in the East; the Red Army held the initiative for the rest of the war.",
+  "belligerents": {
+    "a": { "name": "Soviet Union", "parties": ["Soviet Union"] },
+    "b": { "name": "Germany", "parties": ["Germany"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Georgy Zhukov" }, { "name": "Aleksandr Vasilevsky" }, { "name": "Konstantin Rokossovsky" }, { "name": "Nikolai Vatutin" }, { "name": "Ivan Konev" }],
+    "b": [{ "name": "Erich von Manstein" }, { "name": "Günther von Kluge" }, { "name": "Walter Model" }, { "name": "Hermann Hoth" }]
+  },
+  "strength": {
+    "a": { "low": 1900000, "high": 1900000, "kind": "troops", "confidence": "medium", "note": "About 1.9 million in the defensive phase, excluding the Steppe Front reserve." },
+    "b": { "low": 780000, "high": 780000, "kind": "troops", "confidence": "medium", "note": "About 780,000 committed to Operation Citadel." }
+  },
+  "casualties": {
+    "a": { "low": 863000, "high": 863000, "confidence": "medium", "note": "Krivosheev, whole battle including counter-offensives; about 178,000 in the defensive phase alone." },
+    "b": { "low": 165000, "high": 203000, "confidence": "disputed", "note": "Whole battle; about 54,000 during Citadel." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Soviet victory" },
+  "cause": "After Stalingrad, Hitler sought to pinch off the large Soviet salient around Kursk; Soviet intelligence learned of the plan and built deep defences.",
+  "summary": "The Germans attacked the salient from north and south with new Tiger and Panther tanks. Model's northern pincer stalled within days in the minefields and anti-tank belts around Ponyri. In the south Hoth's panzers came closer and met Soviet tank reserves around Prokhorovka on 12 July. With the Allies landing in Sicily and the Soviets attacking at Oryol, Hitler called off Citadel. Soviet counter-offensives retook Oryol and Belgorod, and Kharkov fell on 23 August.",
+  "significance": "Germany never again launched a strategic offensive in the East. The Red Army moved to continuous offensives that carried it to the Dnieper by autumn. It is often called the largest tank battle in history.",
+  "related": ["stalingrad-1942", "berlin-1945"],
+  "sources": [
+    { "title": "The Battle of Kursk", "author": "David M. Glantz and Jonathan M. House", "year": 1999, "type": "secondary" },
+    { "title": "Soviet Casualties and Combat Losses in the Twentieth Century", "author": "G. F. Krivosheev (ed.)", "year": 1997, "type": "secondary" },
+    { "title": "Battle of Kursk", "url": "https://en.wikipedia.org/wiki/Battle_of_Kursk", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Battle of Kursk"
+}

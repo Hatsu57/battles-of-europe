@@ -1,0 +1,39 @@
+{
+  "id": "berlin-1945",
+  "name": "Battle of Berlin",
+  "date": { "start": "1945-04-16", "end": "1945-05-02", "precision": "day" },
+  "location": { "lat": 52.52, "lng": 13.4, "place": "Berlin and the Oder–Neisse approaches (Seelow Heights)", "modernCountry": "Germany", "confidence": "high" },
+  "war": "Second World War",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Captured the capital of Nazi Germany; Hitler's suicide and Germany's surrender followed within days.",
+  "belligerents": {
+    "a": { "name": "Soviet Union and Poland", "parties": ["Soviet Union", "Polish People's Army"] },
+    "b": { "name": "Germany", "parties": ["Germany"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Georgy Zhukov" }, { "name": "Ivan Konev" }, { "name": "Konstantin Rokossovsky" }, { "name": "Vasily Chuikov" }],
+    "b": [{ "name": "Adolf Hitler", "fate": "suicide" }, { "name": "Gotthard Heinrici" }, { "name": "Theodor Busse" }, { "name": "Helmuth Weidling", "fate": "captured" }]
+  },
+  "strength": {
+    "a": { "low": 2300000, "high": 2500000, "kind": "troops", "confidence": "medium", "note": "Three Soviet fronts with Polish forces." },
+    "b": { "confidence": "disputed", "note": "Estimates vary; many were poorly trained Volkssturm and Hitler Youth." }
+  },
+  "casualties": {
+    "a": { "low": 361367, "high": 361367, "confidence": "medium", "note": "Krivosheev: 81,116 killed or missing and 280,251 wounded or sick (Soviet only)." },
+    "b": { "low": 92000, "high": 100000, "kind": "killed", "confidence": "disputed", "note": "Killed; estimates also give about 220,000 wounded and about 480,000 captured." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Soviet victory" },
+  "cause": "The final Soviet offensive of the war, launched from the Oder to take the German capital before the Western Allies could reach it.",
+  "summary": "Zhukov's frontal assault on the Seelow Heights met fierce resistance, while Konev broke through further south and the two raced for the city. By 25 April Berlin was encircled. Street fighting moved toward the government district; Hitler shot himself in the Führerbunker on 30 April, as the Reichstag was being stormed. General Weidling surrendered the city garrison on 2 May.",
+  "significance": "The fall of Berlin ended the Third Reich. Germany surrendered unconditionally on 8 May 1945. The city was later divided among the four Allied powers and became the focal point of the Cold War in Europe.",
+  "related": ["stalingrad-1942", "kursk-1943"],
+  "sources": [
+    { "title": "Berlin: The Downfall 1945", "author": "Antony Beevor", "year": 2002, "type": "secondary" },
+    { "title": "Soviet Casualties and Combat Losses in the Twentieth Century", "author": "G. F. Krivosheev (ed.)", "year": 1997, "type": "secondary" },
+    { "title": "Battle of Berlin", "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Battle of Berlin"
+}

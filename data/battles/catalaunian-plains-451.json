@@ -1,0 +1,38 @@
+{
+  "id": "catalaunian-plains-451",
+  "name": "Battle of the Catalaunian Plains",
+  "altNames": ["Battle of Châlons", "Battle of the Locus Mauriacus"],
+  "date": { "start": "0451-06-20", "precision": "approx", "note": "Traditional date of 20 June 451; some historians place it in September." },
+  "location": { "lat": 48.83, "lng": 4.2, "place": "Catalaunian Plains, Champagne", "modernCountry": "France", "confidence": "low", "note": "The site is unknown; proposals lie between Châlons-en-Champagne and Troyes." },
+  "war": "Hunnic invasion of Gaul",
+  "warId": "hunnic-invasion-gaul-451",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The last great campaign of the Western Roman army; it forced Attila to abandon his invasion of Gaul.",
+  "belligerents": {
+    "a": { "name": "Romans and Visigoths", "parties": ["Western Roman Empire", "Visigoths", "Alans", "Franks", "Burgundians"] },
+    "b": { "name": "Huns and allies", "parties": ["Hunnic Empire", "Ostrogoths", "Gepids"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Flavius Aetius" }, { "name": "Theodoric I", "fate": "killed" }, { "name": "Thorismund" }, { "name": "Sangiban" }],
+    "b": [{ "name": "Attila" }, { "name": "Valamir" }, { "name": "Ardaric" }]
+  },
+  "strength": {
+    "a": { "confidence": "unknown", "note": "No reliable figures." },
+    "b": { "confidence": "unknown", "note": "No reliable figures." }
+  },
+  "casualties": {
+    "total": { "confidence": "unknown", "note": "Jordanes gives 165,000 dead, a number modern historians reject as impossible. Real losses are unknown." }
+  },
+  "result": { "winner": "a", "outcome": "victory", "label": "Roman–Visigothic tactical victory; Attila withdraws" },
+  "cause": "Attila invaded Gaul in 451; Aetius assembled a coalition of Romans and Germanic federates to relieve Orléans and confront him.",
+  "summary": "After the Huns' siege of Orléans failed, Attila withdrew east and turned to fight. The Visigoths took a dominating ridge and broke the Hunnic attack, but their king Theodoric was killed. Attila retreated into his fortified wagon laager; Aetius let him leave Gaul rather than destroy him, perhaps to keep the Huns as a counterweight to the Visigoths.",
+  "significance": "The battle ended Attila's campaign in Gaul. He invaded Italy the next year, but died in 453 and his empire fell apart soon after. It was the last major victory of a Western Roman general in Gaul.",
+  "sources": [
+    { "title": "Getica (The Origin and Deeds of the Goths), 36–41", "author": "Jordanes", "type": "primary" },
+    { "title": "The Fall of the Roman Empire: A New History", "author": "Peter Heather", "year": 2005, "type": "secondary" },
+    { "title": "Battle of the Catalaunian Plains", "url": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains", "type": "reference" }
+  ],
+  "confidence": { "figures": "unknown", "note": "Date, site and numbers are all uncertain." },
+  "wikipedia": "Battle of the Catalaunian Plains"
+}

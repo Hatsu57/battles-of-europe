@@ -1,0 +1,38 @@
+{
+  "id": "breitenfeld-1631",
+  "name": "Battle of Breitenfeld",
+  "altNames": ["First Battle of Breitenfeld"],
+  "date": { "start": "1631-09-17", "precision": "day", "note": "7 September in the Julian calendar used by Protestant states." },
+  "location": { "lat": 51.4, "lng": 12.33, "place": "Breitenfeld, north of Leipzig", "modernCountry": "Germany", "confidence": "high" },
+  "war": "Thirty Years' War",
+  "warId": "thirty-years-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first great Protestant victory of the Thirty Years' War; it saved the Protestant cause and made Sweden a great power.",
+  "belligerents": {
+    "a": { "name": "Sweden and Saxony", "parties": ["Swedish Empire", "Electorate of Saxony"] },
+    "b": { "name": "Imperial–Catholic League", "parties": ["Holy Roman Empire", "Catholic League"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Gustavus Adolphus" }, { "name": "John George I of Saxony" }, { "name": "Gustav Horn" }, { "name": "Johan Banér" }],
+    "b": [{ "name": "Count of Tilly", "fate": "wounded" }, { "name": "Gottfried Heinrich zu Pappenheim" }]
+  },
+  "strength": {
+    "a": { "low": 41000, "high": 42000, "kind": "troops", "confidence": "medium", "note": "About 23,000 Swedes and 18,000 Saxons." },
+    "b": { "low": 31000, "high": 35000, "kind": "troops", "confidence": "medium" }
+  },
+  "casualties": {
+    "a": { "confidence": "disputed", "note": "Swedish losses were light; the Saxons, who fled early, lost more. Figures vary between sources." },
+    "b": { "confidence": "disputed", "note": "Very heavy losses in killed, wounded and captured, plus all of Tilly's artillery. Figures vary between sources." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Swedish–Saxon victory" },
+  "cause": "Gustavus Adolphus landed in Germany in 1630; after Tilly's army sacked Magdeburg and invaded Saxony, the Elector of Saxony joined the Swedes.",
+  "summary": "Early in the battle the Saxon army on the allied left broke and fled, leaving the Swedes alone. Gustavus's flexible formations of musketeers, pikes and light regimental guns turned to cover the open flank, beat off Pappenheim's cavalry, then captured Tilly's guns and turned them on his veteran infantry. The Imperial–League army was routed.",
+  "significance": "After a decade of Catholic victories the Protestant cause was saved. Sweden became the leading Protestant power in Germany and overran much of the Empire within a year. Gustavus's combined-arms tactics were studied across Europe.",
+  "sources": [
+    { "title": "Europe's Tragedy: A History of the Thirty Years War", "author": "Peter H. Wilson", "year": 2009, "type": "secondary" },
+    { "title": "Battle of Breitenfeld (1631)", "url": "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1631)", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Battle of Breitenfeld (1631)"
+}

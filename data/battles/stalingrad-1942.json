@@ -1,0 +1,39 @@
+{
+  "id": "stalingrad-1942",
+  "name": "Battle of Stalingrad",
+  "date": { "start": "1942-08-23", "end": "1943-02-02", "precision": "day" },
+  "location": { "lat": 48.71, "lng": 44.51, "place": "Stalingrad (Volgograd), on the Volga", "modernCountry": "Russia", "confidence": "high" },
+  "war": "Second World War",
+  "warId": "world-war-ii",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed the German 6th Army; the turning point of the war in the East and one of the deadliest battles in history.",
+  "belligerents": {
+    "a": { "name": "Soviet Union", "parties": ["Soviet Union"] },
+    "b": { "name": "Axis", "parties": ["Germany", "Romania", "Italy", "Hungary", "Croatia"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Georgy Zhukov" }, { "name": "Aleksandr Vasilevsky" }, { "name": "Andrey Yeryomenko" }, { "name": "Konstantin Rokossovsky" }, { "name": "Nikolai Vatutin" }, { "name": "Vasily Chuikov" }],
+    "b": [{ "name": "Friedrich Paulus", "fate": "captured" }, { "name": "Erich von Manstein" }, { "name": "Hermann Hoth" }, { "name": "Maximilian von Weichs" }, { "name": "Petre Dumitrescu" }]
+  },
+  "strength": {
+    "a": { "confidence": "disputed", "note": "Over a million men over the course of the battle; figures depend on the phase counted." },
+    "b": { "confidence": "disputed", "note": "Figures depend on the phase counted." }
+  },
+  "casualties": {
+    "a": { "low": 1129619, "high": 1129619, "confidence": "medium", "note": "Krivosheev: 478,741 killed or missing and 650,878 wounded or sick." },
+    "b": { "low": 500000, "high": 850000, "confidence": "disputed", "note": "Estimates for Germany and its allies vary widely. About 91,000 men surrendered in the pocket at the end." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Soviet victory" },
+  "cause": "Germany's 1942 summer offensive drove toward the Caucasus oilfields; Hitler made capturing the Volga city bearing Stalin's name a goal in itself.",
+  "summary": "The 6th Army fought its way into Stalingrad in a block-by-block battle that reduced the city to ruins, while Chuikov's 62nd Army clung to the riverbank. On 19 November Operation Uranus smashed the Romanian armies on the flanks and within four days encircled more than 250,000 Axis troops. Manstein's relief attempt failed in December, the airlift could not supply the pocket, and Paulus surrendered at the beginning of February 1943.",
+  "significance": "The first surrender of an entire German field army. The strategic initiative in the East passed to the Red Army, and Germany's allies began to waver. Stalingrad became a symbol worldwide of the turning of the war against Nazi Germany.",
+  "related": ["kursk-1943", "berlin-1945"],
+  "sources": [
+    { "title": "Stalingrad", "author": "Antony Beevor", "year": 1998, "type": "secondary" },
+    { "title": "Soviet Casualties and Combat Losses in the Twentieth Century", "author": "G. F. Krivosheev (ed.)", "year": 1997, "type": "secondary" },
+    { "title": "Battle of Stalingrad", "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed", "note": "Soviet figures from archival research; Axis totals are estimates." },
+  "wikipedia": "Battle of Stalingrad"
+}

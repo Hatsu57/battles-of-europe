@@ -1,0 +1,38 @@
+{
+  "id": "poltava-1709",
+  "name": "Battle of Poltava",
+  "date": { "start": "1709-07-08", "precision": "day", "note": "27 June in the Russian (Julian) calendar; 28 June in the Swedish calendar of the time." },
+  "location": { "lat": 49.63, "lng": 34.55, "place": "North of Poltava", "modernCountry": "Ukraine", "confidence": "high" },
+  "war": "Great Northern War",
+  "warId": "great-northern-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed Sweden's main army and made Russia, not Sweden, the great power of northern Europe.",
+  "belligerents": {
+    "a": { "name": "Tsardom of Russia", "parties": ["Tsardom of Russia"] },
+    "b": { "name": "Sweden", "parties": ["Swedish Empire", "Cossacks of Hetman Mazepa"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Peter the Great" }, { "name": "Alexander Menshikov" }, { "name": "Boris Sheremetev" }],
+    "b": [{ "name": "Charles XII", "fate": "wounded" }, { "name": "Carl Gustaf Rehnskiöld", "fate": "captured" }, { "name": "Adam Ludwig Lewenhaupt" }, { "name": "Ivan Mazepa" }]
+  },
+  "strength": {
+    "a": { "low": 40000, "high": 50000, "kind": "troops", "confidence": "disputed", "note": "Regulars on the field, with about 100 guns." },
+    "b": { "low": 16000, "high": 19000, "kind": "troops", "confidence": "disputed", "note": "Swedish troops committed to the attack, with only four guns." }
+  },
+  "casualties": {
+    "a": { "low": 4635, "high": 4635, "confidence": "medium", "note": "Official Russian figures: 1,345 killed and 3,290 wounded." },
+    "b": { "low": 9700, "high": 9700, "confidence": "medium", "note": "About 6,900 killed and wounded and 2,800 captured. Most of the rest of the army surrendered at Perevolochna three days later." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Russian victory" },
+  "cause": "Charles XII invaded Russia to force Peter the Great out of the war and turned south into Ukraine to join Hetman Mazepa and besiege Poltava.",
+  "summary": "With Charles wounded and carried on a litter, the Swedish infantry attacked at dawn through a line of Russian redoubts. The advance became disordered and units lost contact with each other. Peter brought his main army out of its fortified camp and the outnumbered Swedish infantry was overwhelmed in the open field. Charles escaped to Ottoman territory.",
+  "significance": "Sweden never recovered its position. The Treaty of Nystad (1721) gave Russia Livonia, Estonia, Ingria and part of Karelia, and Peter took the title of emperor. The Baltic balance of power moved for good from Stockholm to St Petersburg.",
+  "territorialChanges": "Indirect: Treaty of Nystad (1721) transferred Sweden's eastern Baltic provinces to Russia.",
+  "sources": [
+    { "title": "The Battle that Shook Europe: Poltava and the Birth of the Russian Empire", "author": "Peter Englund", "year": 2003, "type": "secondary" },
+    { "title": "Battle of Poltava", "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava", "type": "reference" }
+  ],
+  "confidence": { "figures": "medium" },
+  "wikipedia": "Battle of Poltava"
+}

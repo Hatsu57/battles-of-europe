@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://battles-of-europe/battle.schema.json",
+  "title": "Battle",
+  "description": "One battle fought in Europe between 100 and 1945. Side 'a' is the winner when there is one. Numbers are never invented: omit unknown values and explain them in 'note'.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "date", "location", "war", "warId", "type", "tier", "belligerents", "commanders", "strength", "casualties", "result", "cause", "summary", "sources", "confidence"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-[0-9]{3,4}$", "description": "URL slug ending in the start year, e.g. waterloo-1815" },
+    "name": { "type": "string", "minLength": 3 },
+    "altNames": { "type": "array", "items": { "type": "string" } },
+    "date": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start", "precision"],
+      "properties": {
+        "start": { "$ref": "#/$defs/isoDate" },
+        "end": { "$ref": "#/$defs/isoDate" },
+        "precision": { "enum": ["day", "month", "year", "approx"] },
+        "note": { "type": "string" }
+      }
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lat", "lng", "place", "modernCountry", "confidence"],
+      "properties": {
+        "lat": { "type": "number", "minimum": 30, "maximum": 72 },
+        "lng": { "type": "number", "minimum": -25, "maximum": 66 },
+        "place": { "type": "string" },
+        "modernCountry": { "type": "string" },
+        "confidence": { "$ref": "#/$defs/confidence" },
+        "note": { "type": "string" }
+      }
+    },
+    "war": { "type": "string" },
+    "warId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "type": { "enum": ["land", "siege", "naval", "amphibious", "air"] },
+    "tier": { "enum": [1, 2, 3] },
+    "tierReason": { "type": "string" },
+    "belligerents": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["a", "b"],
+      "properties": { "a": { "$ref": "#/$defs/side" }, "b": { "$ref": "#/$defs/side" } }
+    },
+    "commanders": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["a", "b"],
+      "properties": {
+        "a": { "type": "array", "items": { "$ref": "#/$defs/commander" } },
+        "b": { "type": "array", "items": { "$ref": "#/$defs/commander" } }
+      }
+    },
+    "strength": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "a": { "$ref": "#/$defs/figure" }, "b": { "$ref": "#/$defs/figure" } }
+    },
+    "casualties": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "a": { "$ref": "#/$defs/figure" }, "b": { "$ref": "#/$defs/figure" }, "total": { "$ref": "#/$defs/figure" } }
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["winner", "outcome", "label"],
+      "properties": {
+        "winner": { "enum": ["a", "b", "none"] },
+        "outcome": { "enum": ["decisive", "victory", "pyrrhic", "inconclusive"] },
+        "label": { "type": "string" }
+      }
+    },
+    "cause": { "type": "string", "maxLength": 240, "description": "One line: why the battle happened" },
+    "summary": { "type": "string" },
+    "backstory": { "type": "string" },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "description"],
+        "properties": { "title": { "type": "string" }, "time": { "type": "string" }, "description": { "type": "string" } }
+      }
+    },
+    "territorialChanges": { "type": "string" },
+    "significance": { "type": "string" },
+    "related": { "type": "array", "items": { "type": "string" } },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "type"],
+        "properties": {
+          "title": { "type": "string" },
+          "author": { "type": "string" },
+          "year": { "type": "integer" },
+          "url": { "type": "string", "format": "uri" },
+          "type": { "enum": ["primary", "secondary", "reference", "database"] }
+        }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["figures"],
+      "properties": { "figures": { "$ref": "#/$defs/confidence" }, "note": { "type": "string" } }
+    },
+    "wikidata": { "type": "string", "pattern": "^Q[0-9]+$" },
+    "wikipedia": { "type": "string" }
+  },
+  "if": { "properties": { "tier": { "const": 1 } } },
+  "then": { "required": ["tierReason", "significance"] },
+  "$defs": {
+    "isoDate": { "type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
+    "confidence": { "enum": ["high", "medium", "low", "disputed", "unknown"] },
+    "side": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "parties"],
+      "properties": { "name": { "type": "string" }, "parties": { "type": "array", "minItems": 1, "items": { "type": "string" } } }
+    },
+    "commander": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "fate": { "enum": ["killed", "mortally wounded", "wounded", "captured", "executed", "suicide"] }
+      }
+    },
+    "figure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["confidence"],
+      "properties": {
+        "low": { "type": "integer", "minimum": 0 },
+        "high": { "type": "integer", "minimum": 0 },
+        "kind": { "enum": ["total", "killed", "killed-wounded", "troops", "ships"] },
+        "note": { "type": "string" },
+        "confidence": { "$ref": "#/$defs/confidence" }
+      }
+    }
+  }
+}

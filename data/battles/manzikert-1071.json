@@ -1,0 +1,37 @@
+{
+  "id": "manzikert-1071",
+  "name": "Battle of Manzikert",
+  "date": { "start": "1071-08-26", "precision": "day" },
+  "location": { "lat": 39.14, "lng": 42.54, "place": "Near Manzikert (Malazgirt), Armenia", "modernCountry": "Turkey", "confidence": "medium", "note": "In eastern Anatolia, beyond geographic Europe; included for its decisive effect on the Byzantine Empire." },
+  "war": "Byzantine–Seljuk wars",
+  "warId": "byzantine-seljuk-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "A Byzantine emperor was captured; Anatolia was opened to Turkish settlement, which set the stage for the Crusades.",
+  "belligerents": {
+    "a": { "name": "Seljuk Empire", "parties": ["Seljuk Empire"] },
+    "b": { "name": "Byzantine Empire", "parties": ["Byzantine Empire"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Alp Arslan" }],
+    "b": [{ "name": "Romanos IV Diogenes", "fate": "captured" }, { "name": "Nikephoros Bryennios" }, { "name": "Andronikos Doukas" }]
+  },
+  "strength": {
+    "a": { "low": 20000, "high": 30000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates." },
+    "b": { "low": 40000, "high": 70000, "kind": "troops", "confidence": "disputed", "note": "Estimates for the whole campaign army; a large part, under Joseph Tarchaneiotes, was not present at the battle." }
+  },
+  "casualties": {
+    "total": { "confidence": "unknown", "note": "Byzantine losses in the battle itself seem to have been moderate; the army dispersed rather than being annihilated. No reliable figures." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Seljuk victory" },
+  "cause": "Romanos IV led a large army east to secure the Armenian frontier against Turkish raids and recapture fortresses such as Manzikert.",
+  "summary": "Romanos rejected Alp Arslan's offer of a truce and advanced across the plain. Seljuk horse archers withdrew before him all day without giving battle. When the emperor turned back toward camp at dusk, the order was misread, the rearguard under his rival Andronikos Doukas left the field, and the Turks closed in. Romanos was captured, the first Byzantine emperor taken prisoner by a Muslim ruler.",
+  "significance": "Alp Arslan released Romanos on lenient terms, but civil war followed in Constantinople and the eastern frontier collapsed. Within a decade Turkish groups had settled across most of Anatolia. Emperor Alexios I's appeal for Western help in 1095 led to the First Crusade.",
+  "sources": [
+    { "title": "History", "author": "Michael Attaleiates", "type": "primary" },
+    { "title": "Turkish Myth and Muslim Symbol: The Battle of Manzikert", "author": "Carole Hillenbrand", "year": 2007, "type": "secondary" },
+    { "title": "Battle of Manzikert", "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Battle of Manzikert"
+}

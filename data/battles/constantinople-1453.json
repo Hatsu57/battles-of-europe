@@ -1,0 +1,40 @@
+{
+  "id": "constantinople-1453",
+  "name": "Fall of Constantinople",
+  "altNames": ["Siege of Constantinople (1453)"],
+  "date": { "start": "1453-04-06", "end": "1453-05-29", "precision": "day" },
+  "location": { "lat": 41.02, "lng": 28.93, "place": "Constantinople (Theodosian Walls)", "modernCountry": "Turkey", "confidence": "high" },
+  "war": "Byzantine–Ottoman wars",
+  "warId": "byzantine-ottoman-wars",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "Ended the Byzantine (Eastern Roman) Empire; Constantinople became the Ottoman capital.",
+  "belligerents": {
+    "a": { "name": "Ottoman Empire", "parties": ["Ottoman Empire"] },
+    "b": { "name": "Byzantine Empire", "parties": ["Byzantine Empire", "Genoese volunteers", "Venetians"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Mehmed II" }, { "name": "Zagan Pasha" }, { "name": "Süleyman Baltoğlu" }],
+    "b": [{ "name": "Constantine XI Palaiologos", "fate": "killed" }, { "name": "Giovanni Giustiniani", "fate": "mortally wounded" }, { "name": "Loukas Notaras", "fate": "executed" }]
+  },
+  "strength": {
+    "a": { "low": 50000, "high": 80000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates; contemporary Christian sources give much larger figures. Supported by a fleet and heavy cannon." },
+    "b": { "low": 7000, "high": 10000, "kind": "troops", "confidence": "medium", "note": "Sphrantzes counted just under 5,000 Greek defenders plus about 2,000 foreigners." }
+  },
+  "casualties": {
+    "b": { "low": 4000, "high": 4000, "kind": "killed", "confidence": "low", "note": "About 4,000 killed in the final assault per contemporary accounts; some 30,000 inhabitants were enslaved." },
+    "a": { "confidence": "unknown", "note": "Not reliably recorded." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Ottoman victory" },
+  "cause": "The young Sultan Mehmed II set out to take the last remnant of the Byzantine Empire, which divided Ottoman lands in Europe and Asia.",
+  "summary": "Mehmed sealed the Bosporus, brought up giant bronze cannon and blockaded the city by land and sea. When the boom across the Golden Horn held, he dragged ships overland into the harbour. After seven weeks of bombardment, mining and failed assaults, a final attack before dawn on 29 May broke through after Giustiniani was wounded. Constantine XI died fighting and the city was sacked.",
+  "significance": "The end of an empire that traced its line back to Augustus. Istanbul became the Ottoman capital and the Ottomans the dominant power of south-eastern Europe and the eastern Mediterranean. The event became a symbolic turning point between the Middle Ages and the early modern period.",
+  "territorialChanges": "Constantinople annexed by the Ottoman Empire; the remaining Byzantine territories (Morea, Trebizond) fell by 1461.",
+  "sources": [
+    { "title": "Diary of the Siege of Constantinople", "author": "Nicolò Barbaro", "type": "primary" },
+    { "title": "The Fall of Constantinople 1453", "author": "Steven Runciman", "year": 1965, "type": "secondary" },
+    { "title": "Fall of Constantinople", "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Fall of Constantinople"
+}

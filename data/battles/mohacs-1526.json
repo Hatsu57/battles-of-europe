@@ -1,0 +1,38 @@
+{
+  "id": "mohacs-1526",
+  "name": "Battle of Mohács",
+  "date": { "start": "1526-08-29", "precision": "day" },
+  "location": { "lat": 45.937, "lng": 18.65, "place": "Mohács plain, near the Danube", "modernCountry": "Hungary", "confidence": "high", "note": "Mass graves were found at Sátorhely, now a national memorial." },
+  "war": "Ottoman–Hungarian wars",
+  "warId": "ottoman-hungarian-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "King Louis II died in the battle; Hungary was then split between the Habsburgs and the Ottomans for 150 years.",
+  "belligerents": {
+    "a": { "name": "Ottoman Empire", "parties": ["Ottoman Empire"] },
+    "b": { "name": "Kingdom of Hungary", "parties": ["Kingdom of Hungary", "Kingdom of Croatia", "Bohemian, German and Polish contingents"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Suleiman the Magnificent" }, { "name": "Pargalı Ibrahim Pasha" }],
+    "b": [{ "name": "Louis II of Hungary and Bohemia", "fate": "killed" }, { "name": "Pál Tomori", "fate": "killed" }, { "name": "György Zápolya", "fate": "killed" }]
+  },
+  "strength": {
+    "a": { "low": 50000, "high": 60000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates for the troops engaged; higher if irregulars are counted." },
+    "b": { "low": 25000, "high": 28000, "kind": "troops", "confidence": "medium" }
+  },
+  "casualties": {
+    "b": { "confidence": "disputed", "note": "Most of the Hungarian infantry and a large part of the nobility and senior clergy were killed; estimates differ widely." },
+    "a": { "confidence": "unknown", "note": "Not reliably recorded." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Ottoman victory" },
+  "cause": "Suleiman marched up the Danube against a Hungary weakened by factional strife, having taken its southern bastion of Belgrade in 1521.",
+  "summary": "The Hungarian army, outnumbered and without the reinforcements still on the way, chose to fight on the open plain. Its first charge broke into the Ottoman lines but was stopped by the janissaries and massed artillery, and a counter-attack routed the army in less than two hours. King Louis drowned in a stream while fleeing.",
+  "significance": "The death of the childless king produced a disputed succession between Ferdinand of Habsburg and John Zápolya. The Ottomans took Buda in 1541, and Hungary was divided into Habsburg Royal Hungary, Ottoman Hungary and the Principality of Transylvania until the late 17th century. In Hungarian memory Mohács still stands for national catastrophe.",
+  "territorialChanges": "Leads to the tripartite division of Hungary (formalised after 1541).",
+  "sources": [
+    { "title": "The Fall of the Medieval Kingdom of Hungary: Mohács 1526 – Buda 1541", "author": "Géza Perjés", "year": 1989, "type": "secondary" },
+    { "title": "Battle of Mohács", "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Battle of Mohács"
+}

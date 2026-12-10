@@ -1,0 +1,129 @@
+/**
+ * Battle data model. The canonical machine-readable version is
+ * data/battle.schema.json (validated by `npm run data`); keep both in sync.
+ *
+ * Conventions
+ * - Side "a" is the winner when there is one (result.winner === "a").
+ * - Dates are ISO strings (YYYY-MM-DD). Before 15 Oct 1582 they are Julian,
+ *   as in the sources; after that Gregorian (Russian O.S. dates go in `note`).
+ * - Numbers are never invented. Unknown → omit the field and explain in `note`.
+ *   Disputed → give a low/high range and set confidence to "disputed".
+ */
+
+export type Confidence = "high" | "medium" | "low" | "disputed" | "unknown";
+
+export type Tier = 1 | 2 | 3;
+
+export type BattleType = "land" | "siege" | "naval" | "amphibious" | "air";
+
+export type Outcome = "decisive" | "victory" | "pyrrhic" | "inconclusive";
+
+export interface HistDate {
+  start: string; // YYYY-MM-DD, YYYY-MM or YYYY (4-digit year, zero-padded)
+  end?: string;
+  precision: "day" | "month" | "year" | "approx";
+  note?: string;
+}
+
+export interface Location {
+  lat: number;
+  lng: number;
+  place: string; // historical / descriptive place name
+  modernCountry: string;
+  confidence: Confidence; // how certain the battlefield location is
+  note?: string;
+}
+
+export interface Side {
+  name: string; // short label used in tooltips, e.g. "Seventh Coalition"
+  parties: string[]; // states / peoples fighting on this side
+}
+
+export interface Commander {
+  name: string;
+  fate?: "killed" | "mortally wounded" | "wounded" | "captured" | "executed" | "suicide";
+}
+
+/** A count that may be uncertain. Omit low/high when unknown. */
+export interface Figure {
+  low?: number;
+  high?: number;
+  /** What the count measures. Default for casualties: killed + wounded + captured/missing. */
+  kind?: "total" | "killed" | "killed-wounded" | "troops" | "ships";
+  note?: string;
+  confidence: Confidence;
+}
+
+export interface Phase {
+  title: string;
+  time?: string;
+  description: string;
+}
+
+export interface Source {
+  title: string;
+  author?: string;
+  year?: number;
+  url?: string;
+  type: "primary" | "secondary" | "reference" | "database";
+}
+
+export interface Battle {
+  id: string; // URL slug: "waterloo-1815"
+  name: string;
+  altNames?: string[];
+  date: HistDate;
+  location: Location;
+  war: string;
+  warId: string;
+  type: BattleType;
+  tier: Tier;
+  /** One-line justification of the tier (required for tier 1). */
+  tierReason?: string;
+  belligerents: { a: Side; b: Side };
+  commanders: { a: Commander[]; b: Commander[] };
+  strength: { a?: Figure; b?: Figure };
+  casualties: { a?: Figure; b?: Figure; total?: Figure };
+  result: {
+    winner: "a" | "b" | "none";
+    outcome: Outcome;
+    label: string; // e.g. "Decisive Coalition victory"
+  };
+  /** One line: why the battle happened (shown on hover). */
+  cause: string;
+  summary: string;
+  backstory?: string;
+  phases?: Phase[];
+  territorialChanges?: string;
+  significance?: string;
+  related?: string[]; // ids of related battles
+  sources: Source[]; // at least one
+  /** Overall confidence flag for the figures on this page. */
+  confidence: { figures: Confidence; note?: string };
+  wikidata?: string; // Q-id
+  wikipedia?: string; // English article title
+}
+
+/** Compact record shipped to the map (public/data/battles.json). */
+export interface BattlePoint {
+  id: string;
+  n: string; // name
+  y: number; // start year (fractional)
+  y2: number; // end year (fractional)
+  d: string; // human-readable date
+  lat: number;
+  lng: number;
+  x: number; // projected map units (see lib/projection.ts)
+  py: number;
+  t: Tier;
+  w: string; // war
+  wi: string; // war id
+  a: string; // side a
+  b: string; // side b
+  win: "a" | "b" | "none";
+  o: Outcome;
+  r: string; // result label
+  c: string; // cause (one line)
+  k: BattleType;
+  cas: number | null; // casualties, geometric mean of low/high total
+}

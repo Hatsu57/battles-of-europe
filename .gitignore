@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Natural Earth source downloads (re-fetched by `npm run geo`)
+/scripts/geo-src/
+
+# Generated at build time
+/public/vendor/
+/public/data/battles.json

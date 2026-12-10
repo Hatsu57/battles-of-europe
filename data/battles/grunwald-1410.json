@@ -1,0 +1,40 @@
+{
+  "id": "grunwald-1410",
+  "name": "Battle of Grunwald",
+  "altNames": ["First Battle of Tannenberg", "Battle of Žalgiris"],
+  "date": { "start": "1410-07-15", "precision": "day" },
+  "location": { "lat": 53.49, "lng": 20.1, "place": "Between Grunwald and Stębark, Prussia", "modernCountry": "Poland", "confidence": "high" },
+  "war": "Polish–Lithuanian–Teutonic War",
+  "warId": "polish-lithuanian-teutonic-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Broke the military power of the Teutonic Order; one of the largest battles of medieval Europe.",
+  "belligerents": {
+    "a": { "name": "Poland–Lithuania", "parties": ["Kingdom of Poland", "Grand Duchy of Lithuania"] },
+    "b": { "name": "Teutonic Order", "parties": ["Teutonic Order", "Foreign knights and mercenaries"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Władysław II Jagiełło" }, { "name": "Vytautas the Great" }, { "name": "Zyndram of Maszkowice" }],
+    "b": [{ "name": "Ulrich von Jungingen", "fate": "killed" }]
+  },
+  "strength": {
+    "a": { "low": 16000, "high": 39000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates vary widely." },
+    "b": { "low": 11000, "high": 27000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates vary widely." }
+  },
+  "casualties": {
+    "b": { "low": 22000, "high": 22000, "confidence": "low", "note": "Commonly cited: about 8,000 killed and 14,000 captured. Most of the Order's leadership was killed." },
+    "a": { "confidence": "unknown", "note": "Not reliably recorded." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Polish–Lithuanian victory" },
+  "cause": "A long conflict over Samogitia and the Order's crusading war against Lithuania, allied to Poland since 1386, came to a head when Samogitia rebelled in 1409.",
+  "summary": "The combined Polish and Lithuanian armies invaded Prussia and met the Order's army near Grunwald. The Lithuanian wing withdrew under pressure (whether a feigned or real retreat is still debated), but the Polish line held around the royal banner. When the Lithuanians returned, the Order's army was surrounded; Grand Master Ulrich von Jungingen and most of the senior brethren were killed.",
+  "significance": "The Order survived the following siege of Marienburg and lost little land in the Peace of Thorn (1411), but its military reputation and finances never recovered. Poland–Lithuania became the leading power of east-central Europe. The battle became a lasting symbol of Polish and Lithuanian national identity.",
+  "territorialChanges": "Peace of Thorn (1411): Samogitia returned to Lithuania for the lifetimes of Jogaila and Vytautas; Dobrzyń Land to Poland; heavy indemnity on the Order.",
+  "sources": [
+    { "title": "Annales seu cronicae incliti Regni Poloniae", "author": "Jan Długosz", "type": "primary" },
+    { "title": "Die Schlacht bei Tannenberg 1410: Quellenkritische Untersuchungen", "author": "Sven Ekdahl", "year": 1982, "type": "secondary" },
+    { "title": "Battle of Grunwald", "url": "https://en.wikipedia.org/wiki/Battle_of_Grunwald", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Battle of Grunwald"
+}

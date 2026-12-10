@@ -1,0 +1,39 @@
+{
+  "id": "sedan-1870",
+  "name": "Battle of Sedan",
+  "date": { "start": "1870-09-01", "end": "1870-09-02", "precision": "day" },
+  "location": { "lat": 49.7, "lng": 4.94, "place": "Sedan, on the Meuse", "modernCountry": "France", "confidence": "high" },
+  "war": "Franco-Prussian War",
+  "warId": "franco-prussian-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Emperor Napoleon III was captured with his army; the Second French Empire fell within days.",
+  "belligerents": {
+    "a": { "name": "Prussia and German allies", "parties": ["Kingdom of Prussia", "North German Confederation", "Kingdom of Bavaria", "Kingdom of Saxony"] },
+    "b": { "name": "French Empire", "parties": ["Second French Empire"] }
+  },
+  "commanders": {
+    "a": [{ "name": "Wilhelm I" }, { "name": "Helmuth von Moltke the Elder" }, { "name": "Crown Prince Frederick William" }, { "name": "Crown Prince Albert of Saxony" }],
+    "b": [{ "name": "Napoleon III", "fate": "captured" }, { "name": "Patrice de MacMahon", "fate": "wounded" }, { "name": "Emmanuel Félix de Wimpffen", "fate": "captured" }, { "name": "Auguste-Alexandre Ducrot" }]
+  },
+  "strength": {
+    "a": { "low": 200000, "high": 200000, "kind": "troops", "confidence": "medium", "note": "About 200,000 with 774 guns." },
+    "b": { "low": 120000, "high": 130000, "kind": "troops", "confidence": "medium", "note": "With about 560 guns." }
+  },
+  "casualties": {
+    "a": { "low": 9000, "high": 9000, "confidence": "medium", "note": "About 2,300 killed, 6,000 wounded and 700 missing." },
+    "b": { "low": 120000, "high": 125000, "confidence": "medium", "note": "About 17,000 killed and wounded and 21,000 captured in the battle; about 83,000 more surrendered on 2 September." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive German victory" },
+  "cause": "The Army of Châlons under MacMahon, with the Emperor present, marched to relieve Bazaine's army trapped in Metz and was caught against the Belgian border.",
+  "summary": "Two German armies converged on the French around the fortress of Sedan and closed the ring west of the town. Superior German breech-loading artillery on the surrounding heights shelled the encircled army, and repeated French cavalry charges at Floing failed to break out. Napoleon III ordered the white flag raised and surrendered the next day with his whole army.",
+  "significance": "When news of the capitulation reached Paris, the Third Republic was proclaimed on 4 September. The war continued, but the German Empire was proclaimed at Versailles in January 1871, and France lost Alsace-Lorraine, a grievance that shaped European politics until 1914.",
+  "territorialChanges": "Indirect: Treaty of Frankfurt (1871) ceded Alsace and part of Lorraine to Germany.",
+  "sources": [
+    { "title": "The Franco-Prussian War: The German Invasion of France, 1870–1871", "author": "Michael Howard", "year": 1961, "type": "secondary" },
+    { "title": "The Franco-Prussian War: The German Conquest of France in 1870–1871", "author": "Geoffrey Wawro", "year": 2003, "type": "secondary" },
+    { "title": "Battle of Sedan", "url": "https://en.wikipedia.org/wiki/Battle_of_Sedan", "type": "reference" }
+  ],
+  "confidence": { "figures": "medium" },
+  "wikipedia": "Battle of Sedan"
+}

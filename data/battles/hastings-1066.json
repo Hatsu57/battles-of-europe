@@ -1,0 +1,40 @@
+{
+  "id": "hastings-1066",
+  "name": "Battle of Hastings",
+  "date": { "start": "1066-10-14", "precision": "day" },
+  "location": { "lat": 50.912, "lng": 0.487, "place": "Senlac Hill, near Hastings", "modernCountry": "United Kingdom", "confidence": "medium", "note": "Traditionally the site of Battle Abbey; alternative sites have been proposed." },
+  "war": "Norman Conquest of England",
+  "warId": "norman-conquest",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Killed King Harold II and handed the English crown to William of Normandy.",
+  "belligerents": {
+    "a": { "name": "Normans", "parties": ["Duchy of Normandy", "Bretons", "Flemings", "Franks"] },
+    "b": { "name": "Anglo-Saxon England", "parties": ["Kingdom of England"] }
+  },
+  "commanders": {
+    "a": [{ "name": "William, Duke of Normandy" }, { "name": "Odo of Bayeux" }, { "name": "Eustace II of Boulogne" }],
+    "b": [{ "name": "Harold II Godwinson", "fate": "killed" }, { "name": "Gyrth Godwinson", "fate": "killed" }, { "name": "Leofwine Godwinson", "fate": "killed" }]
+  },
+  "strength": {
+    "a": { "low": 7000, "high": 12000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates." },
+    "b": { "low": 5000, "high": 13000, "kind": "troops", "confidence": "disputed", "note": "Modern estimates." }
+  },
+  "casualties": {
+    "total": { "confidence": "unknown", "note": "Heavy on both sides, perhaps several thousand; no reliable figures survive." }
+  },
+  "result": { "winner": "a", "outcome": "decisive", "label": "Decisive Norman victory" },
+  "cause": "William of Normandy claimed he had been promised the English crown and invaded when Harold Godwinson was crowned instead.",
+  "summary": "Harold, fresh from defeating the Norwegians at Stamford Bridge, formed a dense shield wall on a ridge. A day of Norman archery, infantry assaults and cavalry charges, including real or feigned retreats that drew Englishmen off the hill, slowly wore the line down. Harold and his brothers were killed late in the day and English resistance collapsed.",
+  "significance": "The end of Anglo-Saxon England. William was crowned at Westminster on Christmas Day 1066; a new French-speaking aristocracy, castles, the Domesday survey and lasting ties to the Continent reshaped the English state, its church and its language.",
+  "territorialChanges": "The Kingdom of England passed to the Norman dynasty.",
+  "related": [],
+  "sources": [
+    { "title": "Anglo-Saxon Chronicle (D and E manuscripts)", "type": "primary" },
+    { "title": "Gesta Guillelmi", "author": "William of Poitiers", "type": "primary" },
+    { "title": "The Battle of Hastings: Sources and Interpretations", "author": "Stephen Morillo (ed.)", "year": 1996, "type": "secondary" },
+    { "title": "Battle of Hastings", "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings", "type": "reference" }
+  ],
+  "confidence": { "figures": "disputed" },
+  "wikipedia": "Battle of Hastings"
+}

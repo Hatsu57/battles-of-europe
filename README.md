@@ -59,3 +59,20 @@ Imported records keep only what the sources state. Participants are not split in
 Fourteen Tier 1 battles have an animated schematic map on their page: Hastings, Crécy, Agincourt, Lepanto, Naseby, Blenheim, Culloden, Rossbach, Leuthen, Austerlitz, Trafalgar, Waterloo, plus operational sketches of Tannenberg and Stalingrad. These are battles whose deployments and movements are well documented in standard histories. Each map cites its sources in a note under the figure, and says that positions are approximate and not to scale. Every other Tier 1 battle keeps the phase timeline.
 
 The maps live in `data/maps/<battle-id>.json` (types in `src/lib/types.ts`, validated by `npm run data`). They are written with the small helpers in `scripts/maps/`; run `node scripts/maps/<file>.mjs` to regenerate them.
+
+## SEO and sharing
+
+- Every page has a canonical URL, a description, Open Graph and Twitter/X card tags, and a 1200×630 share image (`/og/home`, `/og/battle/<id>`). Share images for Tier 1 and 2 are drawn at build time. Tier 3 images are drawn on first request and then cached.
+- Battle pages carry schema.org JSON-LD: the battle as an `Event` with date and coordinates, the page as an `Article` about it, and a breadcrumb.
+- `/sitemap.xml` lists the home page and all 5,885 battle pages; `/robots.txt` points to it. There is also a web app manifest and icons.
+- The public origin comes from `NEXT_PUBLIC_SITE_URL`. If that is not set, Vercel's production domain is used, and if neither is set, `http://localhost:3000`.
+
+## Deploying to Vercel (free Hobby plan)
+
+No paid services or API keys are needed.
+
+1. Push this repository to GitHub, GitLab or Bitbucket.
+2. On vercel.com choose **Add New → Project**, import the repository and keep the detected defaults (framework Next.js, `npm run build`). The `prebuild` script copies the MapLibre worker and regenerates `public/data/battles.json`.
+3. Optional: once you have a custom domain, set the environment variable `NEXT_PUBLIC_SITE_URL=https://your-domain` and redeploy. Canonical URLs, the sitemap and share cards bake in the origin at build time.
+
+The build pre-renders about 7,000 files (5,885 battle pages plus 1,114 share images) in a few minutes. That is well within Hobby's 45-minute build limit, and Vercel sets no cap on build output size. Alternatively, `npx vercel` deploys from the command line. It uploads only the source, about 10 MB, and builds on Vercel.

@@ -6,10 +6,12 @@ import { formatDate } from "@/lib/format";
 import { TIER_LABEL, TYPE_LABEL } from "@/lib/labels";
 import { locatorPosition } from "@/lib/projection";
 import type { Battle } from "@/lib/types";
+import { SITE_NAME } from "@/lib/site";
 import Reveal from "@/components/battle/Reveal";
 import ShareButton from "@/components/battle/ShareButton";
 import ImportedView from "@/components/battle/ImportedView";
 import BattleAnimation from "@/components/battle/BattleAnimation";
+import BattleJsonLd from "@/components/battle/JsonLd";
 import { Commanders, FigureCell, FigureInline, Locator, Prose, Row, Section, SideHead, SourcesSection } from "@/components/battle/parts";
 
 export function generateStaticParams() {
@@ -22,6 +24,27 @@ function description(b: Battle): string {
   return text.slice(0, 157).replace(/\s+\S*$/, "") + "…";
 }
 
+function shareMeta(id: string, title: string, desc: string, alt: string): Metadata {
+  const url = `/battle/${id}`;
+  return {
+    title,
+    description: desc,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "article",
+      siteName: SITE_NAME,
+      locale: "en_GB",
+      url,
+      title,
+      description: desc,
+      images: [{ url: `/og/battle/${id}`, width: 1200, height: 630, alt }],
+    },
+    twitter: { card: "summary_large_image", title, description: desc },
+  };
+}
+
+const clip = (t: string) => (t.length <= 158 ? t : t.slice(0, 157).replace(/\s+\S*$/, "") + "…");
+
 export async function generateMetadata({ params }: PageProps<"/battle/[id]">): Promise<Metadata> {
   const { id } = await params;
   const b = getBattle(id);
@@ -29,16 +52,11 @@ export async function generateMetadata({ params }: PageProps<"/battle/[id]">): P
     const imp = getImportedBattle(id);
     if (!imp) return {};
     const text = [formatDate(imp.date), imp.location.place || imp.location.modernCountry, imp.summary ?? imp.description].filter(Boolean).join(". ");
-    return {
-      title: `${imp.name}, ${imp.date.start.slice(0, 4).replace(/^0+/, "")}`,
-      description: text.length <= 158 ? text : text.slice(0, 157).replace(/\s+\S*$/, "") + "…",
-    };
+    const title = `${imp.name}, ${imp.date.start.slice(0, 4).replace(/^0+/, "")}`;
+    return shareMeta(id, title, clip(text), `${imp.name}: date, place and a map of Europe marking the site`);
   }
   const year = b.date.start.slice(0, 4).replace(/^0+/, "");
-  return {
-    title: `${b.name}, ${year}`,
-    description: description(b),
-  };
+  return shareMeta(id, `${b.name}, ${year}`, description(b), `${b.name}: date, place, result and a map of Europe marking the site`);
 }
 
 export default async function BattlePage({ params }: PageProps<"/battle/[id]">) {
@@ -47,7 +65,20 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
   if (!b) {
     const imp = getImportedBattle(id);
     if (!imp) notFound();
-    return <ImportedView b={imp} related={getRelatedForImported(imp)} />;
+    return (
+      <>
+        <BattleJsonLd
+          id={imp.id}
+          name={imp.name}
+          description={imp.summary ?? imp.description ?? imp.name}
+          date={imp.date}
+          location={imp.location}
+          wikipedia={imp.wikipedia}
+          wikidata={imp.wikidata}
+        />
+        <ImportedView b={imp} related={getRelatedForImported(imp)} />
+      </>
+    );
   }
 
   const related = getRelated(b);
@@ -59,6 +90,7 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
 
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-abyss">
+      <BattleJsonLd id={b.id} name={b.name} description={b.summary} date={b.date} location={b.location} wikipedia={b.wikipedia} />
       {/* Atmosphere */}
       <div className="pointer-events-none absolute inset-x-0 top-0 h-[38rem] bg-[radial-gradient(ellipse_60%_70%_at_30%_0%,rgba(227,180,92,0.10),transparent_70%)]" />
       <div className="map-grain pointer-events-none fixed inset-0" />

@@ -5,14 +5,31 @@ import "@fontsource/ibm-plex-sans/400.css";
 import "@fontsource/ibm-plex-sans/500.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "./globals.css";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+
+const DESCRIPTION =
+  "An interactive map of the battles fought in Europe from AD 100 to 1945: from Adrianople and Hastings to Waterloo, Verdun and Stalingrad. Every battle sourced; disputed figures shown as ranges.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Battles of Europe — an interactive atlas, 100–1945",
     template: "%s · Battles of Europe",
   },
-  description:
-    "An interactive map of the battles fought in Europe from 100 AD to 1945: from Adrianople and Hastings to Waterloo, Verdun and Stalingrad.",
+  description: DESCRIPTION,
+  applicationName: SITE_NAME,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    locale: "en_GB",
+    url: "/",
+    title: "Battles of Europe — an interactive atlas, 100–1945",
+    description: DESCRIPTION,
+    images: [{ url: "/og/home", width: 1200, height: 630, alt: "Battles of Europe: a dark map of Europe scattered with gold stars marking battles" }],
+  },
+  twitter: { card: "summary_large_image" },
+  robots: { index: true, follow: true },
 };
 
 export const viewport: Viewport = {

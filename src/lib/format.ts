@@ -64,3 +64,17 @@ export function compactNumber(n: number): string {
   if (n >= 1e3) return `${Math.round(n / 1e3)}k`;
   return `${n}`;
 }
+
+/**
+ * Wikidata descriptions such as "1793 battle" or "siege in 1521" add nothing
+ * to the name and date; this returns null for those.
+ */
+export function informativeDescription(d?: string): string | null {
+  if (!d) return null;
+  const words = d
+    .toLowerCase()
+    .replace(/\b\d{1,4}(s|th|st|nd|rd)?\b/g, "")
+    .replace(/\b(a|an|the|of|in|at|on|during|battle|siege|naval|military|engagement|conflict|event|armed|century|ad|ce|bc)\b/g, "")
+    .replace(/[^a-z]+/g, "");
+  return words.length < 3 ? null : d[0].toUpperCase() + d.slice(1);
+}

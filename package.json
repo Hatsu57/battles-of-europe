@@ -11,7 +11,8 @@
     "geo": "tsx scripts/prepare-geo.ts",
     "prebuild": "npm run vendor && npm run data",
     "predev": "npm run vendor && npm run data",
-    "vendor": "node scripts/copy-vendor.mjs"
+    "vendor": "node scripts/copy-vendor.mjs",
+    "import": "NODE_USE_ENV_PROXY=1 tsx scripts/import-wikidata.ts"
   },
   "dependencies": {
     "@fontsource-variable/cormorant-garamond": "^5.3.1",

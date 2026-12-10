@@ -104,7 +104,10 @@ export interface Battle {
   wikipedia?: string; // English article title
 }
 
-/** Compact record shipped to the map (public/data/battles.json). */
+/**
+ * Compact record shipped to the map (public/data/battles.json). Fields that
+ * imported battles (tiers 2–3) do not have are omitted rather than guessed.
+ */
 export interface BattlePoint {
   id: string;
   n: string; // name
@@ -116,14 +119,49 @@ export interface BattlePoint {
   x: number; // projected map units (see lib/projection.ts)
   py: number;
   t: Tier;
-  w: string; // war
-  wi: string; // war id
-  a: string; // side a
-  b: string; // side b
-  win: "a" | "b" | "none";
-  o: Outcome;
-  r: string; // result label
-  c: string; // cause (one line)
+  w?: string; // war
+  wi?: string; // war id
+  a?: string; // side a
+  b?: string; // side b
+  win?: "a" | "b" | "none";
+  o?: Outcome;
+  r?: string; // result label
+  c?: string; // cause (one line), or Wikidata's description for imported battles
+  pt?: string; // imported battles: participants, as Wikidata lists them (not split into sides)
   k: BattleType;
   cas: number | null; // casualties, geometric mean of low/high total
+}
+
+/**
+ * A battle imported from Wikidata / Wikipedia by scripts/import-wikidata.ts
+ * (data/imported/battles.json). Only what those sources state is kept:
+ * participants are not split into sides, and the winner is shown only when
+ * Wikidata records one.
+ */
+export interface ImportedBattle {
+  id: string;
+  name: string;
+  date: HistDate;
+  location: Location;
+  war?: string;
+  warId?: string;
+  type: BattleType;
+  tier: 2 | 3;
+  participants: string[];
+  winners: string[];
+  /** The "result" line of the Wikipedia infobox, as written there. */
+  result?: string;
+  /** Outcome category read from the words of `result` (absent when they do not say). */
+  outcome?: Outcome;
+  casualties?: Figure;
+  /** Wikidata's one-line description. */
+  description?: string;
+  /** Opening of the English Wikipedia article (CC BY-SA 4.0). */
+  summary?: string;
+  wikidata: string;
+  wikipedia?: string;
+  /** Number of Wikimedia sitelinks: a rough measure of how widely the battle is written about. */
+  sitelinks: number;
+  origin: "wikidata" | "wikipedia-list";
+  sources: Source[];
 }

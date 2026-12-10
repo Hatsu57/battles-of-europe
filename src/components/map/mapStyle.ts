@@ -25,6 +25,8 @@ export function baseStyle(): StyleSpecification {
   return {
     version: 8,
     projection: { type: "identity" },
+    // Self-hosted glyphs (digits for cluster counts); see public/glyphs/README.md
+    glyphs: `${typeof window === "undefined" ? "" : window.location.origin}/glyphs/{fontstack}/{range}.pbf`,
     state: Object.fromEntries(Object.entries(STATE_DEFAULTS).map(([k, v]) => [k, { default: v }])),
     sources: {
       land: { type: "geojson", data: "/geo/land.json", tolerance: 0.25 },
@@ -100,8 +102,6 @@ export const FRESH: ExpressionSpecification = [
 /** During playback older stars dim so the newest ones stand out. */
 const DIM: ExpressionSpecification = ["case", [">", g("fade"), 0], ["+", 0.6, ["*", 0.4, FRESH]], 1];
 
-const byTier = (t: number) => ["all", ["==", ["get", "t"], t], inWindow] as ExpressionSpecification;
-
 /**
  * Radius that grows with zoom and with the star's brightness `br` (0–1).
  * Zoom must be the input of the outermost interpolate, so brightness is
@@ -139,29 +139,115 @@ const tierSize = (
 ];
 
 export const HIT_LAYER = "hit";
+export const HIT_LAYER_MINOR = "hit-minor";
+export const CLUSTER_LAYER = "cluster-ring";
 
-/** Star layers, drawn back-to-front: dim tier 3 first, bright tier 1 last. */
-export function starLayers(source: string): LayerSpecification[] {
+const notCluster: ExpressionSpecification = ["!", ["has", "point_count"]];
+const isCluster: ExpressionSpecification = ["has", "point_count"];
+const minorTier = (t: number) => ["all", notCluster, ["==", ["get", "t"], t], inWindow] as ExpressionSpecification;
+
+/** Play mode: a burst of light where a battle has just happened. */
+const freshLayer = (id: string, source: string, extra: ExpressionSpecification[] = []): LayerSpecification => ({
+  id,
+  type: "circle",
+  source,
+  filter: ["all", ...extra, inWindow, [">", FRESH, 0]],
+  paint: {
+    "circle-radius": tierSize([18, 12, 8], [40, 28, 18], ["+", 0.6, ["*", 1.6, FRESH]]),
+    "circle-color": COLORS.t1Halo,
+    "circle-opacity": ["*", 0.45, FRESH],
+    "circle-blur": 1,
+  },
+});
+
+const hoverRing = (id: string, source: string, extra: ExpressionSpecification[] = []): LayerSpecification => ({
+  id,
+  type: "circle",
+  source,
+  filter: ["all", ...extra, inWindow, ["==", ["get", "id"], g("hover")]],
+  paint: {
+    "circle-radius": tierSize([11, 8, 6], [20, 14, 10]),
+    "circle-color": "rgba(0,0,0,0)",
+    "circle-stroke-color": COLORS.t1Glow,
+    "circle-stroke-width": 1.2,
+    "circle-stroke-opacity": 0.9,
+  },
+});
+
+/** Invisible, generous hit area so small stars are easy to hover/tap. */
+const hitLayer = (id: string, source: string, extra: ExpressionSpecification[] = []): LayerSpecification => ({
+  id,
+  type: "circle",
+  source,
+  filter: ["all", ...extra, inWindow],
+  paint: {
+    "circle-radius": tierSize([12, 9, 7], [20, 14, 10]),
+    "circle-color": "#000",
+    "circle-opacity": 0.001,
+  },
+});
+
+/** Cluster size from the number of battles it holds. */
+const clusterRadius = (k: number): ExpressionSpecification => [
+  "*",
+  k,
+  ["interpolate", ["linear"], ["sqrt", ["get", "point_count"]], 1.4, 8, 6, 14, 20, 26, 40, 36],
+];
+
+/**
+ * Star layers, drawn back-to-front. Tiers 2–3 come from a clustered source
+ * (`minor`); Tier 1 has its own unclustered source (`major`) on top, so the
+ * major battles are always visible.
+ */
+export function starLayers(major: string, minor: string): LayerSpecification[] {
   return [
-    // Play mode: a burst of light where a battle has just happened
+    freshLayer("fresh-minor", minor, [notCluster]),
+    // Clusters of tier 2–3 battles: a faint glow, a thin gold ring and a count
     {
-      id: "fresh",
+      id: "cluster-glow",
       type: "circle",
-      source,
-      filter: ["all", inWindow, [">", FRESH, 0]],
+      source: minor,
+      filter: isCluster,
       paint: {
-        "circle-radius": tierSize([18, 12, 8], [40, 28, 18], ["+", 0.6, ["*", 1.6, FRESH]]),
-        "circle-color": COLORS.t1Halo,
-        "circle-opacity": ["*", 0.45, FRESH],
+        "circle-radius": clusterRadius(1.9),
+        "circle-color": COLORS.t2Halo,
+        "circle-opacity": ["+", 0.05, ["*", 0.1, ["get", "br"]]],
         "circle-blur": 1,
       },
+    },
+    {
+      id: CLUSTER_LAYER,
+      type: "circle",
+      source: minor,
+      filter: isCluster,
+      paint: {
+        "circle-radius": clusterRadius(1),
+        "circle-color": "rgba(7, 11, 20, 0.55)",
+        "circle-stroke-color": COLORS.t2Halo,
+        "circle-stroke-width": 1,
+        "circle-stroke-opacity": ["+", 0.35, ["*", 0.4, ["get", "br"]]],
+      },
+    },
+    {
+      id: "cluster-count",
+      type: "symbol",
+      source: minor,
+      filter: isCluster,
+      layout: {
+        "text-field": ["get", "point_count_abbreviated"],
+        "text-font": ["sans"],
+        "text-size": ["interpolate", ["linear"], ["sqrt", ["get", "point_count"]], 1.4, 9.5, 20, 12],
+        "text-allow-overlap": true,
+        "text-ignore-placement": true,
+      },
+      paint: { "text-color": COLORS.t2Core, "text-opacity": 0.85 },
     },
     // Tier 3 — small, dim points
     {
       id: "t3-core",
       type: "circle",
-      source,
-      filter: byTier(3),
+      source: minor,
+      filter: minorTier(3),
       paint: {
         "circle-radius": radius(1.1, 3.2),
         "circle-color": COLORS.t3Core,
@@ -173,8 +259,8 @@ export function starLayers(source: string): LayerSpecification[] {
     {
       id: "t2-halo",
       type: "circle",
-      source,
-      filter: byTier(2),
+      source: minor,
+      filter: minorTier(2),
       paint: {
         "circle-radius": radius(7, 18),
         "circle-color": COLORS.t2Halo,
@@ -185,8 +271,8 @@ export function starLayers(source: string): LayerSpecification[] {
     {
       id: "t2-core",
       type: "circle",
-      source,
-      filter: byTier(2),
+      source: minor,
+      filter: minorTier(2),
       paint: {
         "circle-radius": radius(2.2, 5),
         "circle-color": COLORS.t2Core,
@@ -194,12 +280,13 @@ export function starLayers(source: string): LayerSpecification[] {
         "circle-blur": 0.25,
       },
     },
+    freshLayer("fresh", major),
     // Tier 1 — large, bright, pulsing (halo/glow opacity animated in BattleMap)
     {
       id: "t1-halo",
       type: "circle",
-      source,
-      filter: byTier(1),
+      source: major,
+      filter: inWindow,
       paint: {
         "circle-radius": radius(22, 52, 0.8),
         "circle-color": COLORS.t1Halo,
@@ -210,8 +297,8 @@ export function starLayers(source: string): LayerSpecification[] {
     {
       id: "t1-glow",
       type: "circle",
-      source,
-      filter: byTier(1),
+      source: major,
+      filter: inWindow,
       paint: {
         "circle-radius": radius(8, 18, 0.6),
         "circle-color": COLORS.t1Glow,
@@ -222,8 +309,8 @@ export function starLayers(source: string): LayerSpecification[] {
     {
       id: "t1-core",
       type: "circle",
-      source,
-      filter: byTier(1),
+      source: major,
+      filter: inWindow,
       paint: {
         "circle-radius": radius(3.2, 6.5, 0.5),
         "circle-color": COLORS.t1Core,
@@ -231,32 +318,10 @@ export function starLayers(source: string): LayerSpecification[] {
         "circle-blur": 0.2,
       },
     },
-    // Hover / selection ring
-    {
-      id: "hover-ring",
-      type: "circle",
-      source,
-      filter: ["all", inWindow, ["==", ["get", "id"], g("hover")]],
-      paint: {
-        "circle-radius": tierSize([11, 8, 6], [20, 14, 10]),
-        "circle-color": "rgba(0,0,0,0)",
-        "circle-stroke-color": COLORS.t1Glow,
-        "circle-stroke-width": 1.2,
-        "circle-stroke-opacity": 0.9,
-      },
-    },
-    // Invisible, generous hit area so small stars are easy to hover/tap
-    {
-      id: HIT_LAYER,
-      type: "circle",
-      source,
-      filter: inWindow,
-      paint: {
-        "circle-radius": tierSize([12, 9, 7], [20, 14, 10]),
-        "circle-color": "#000",
-        "circle-opacity": 0.001,
-      },
-    },
+    hoverRing("hover-ring-minor", minor, [notCluster]),
+    hoverRing("hover-ring", major),
+    hitLayer(HIT_LAYER_MINOR, minor, [notCluster]),
+    hitLayer(HIT_LAYER, major),
   ];
 }
 

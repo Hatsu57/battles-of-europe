@@ -58,21 +58,32 @@ export default function MapTooltip({ point: p, x, y, pinned, viewport, onClose }
           )}
         </div>
         <h3 className="mt-1 font-display text-[1.6rem] font-medium leading-tight text-ivory">{p.n}</h3>
-        <p className="mt-0.5 text-[0.72rem] text-mist">{p.w}</p>
+        {p.w && <p className="mt-0.5 text-[0.72rem] text-mist">{p.w}</p>}
 
         <div className="gold-rule my-3" />
 
-        <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 text-[0.82rem] leading-snug">
-          <Side name={p.a} won={p.win === "a"} align="left" />
-          <span className="font-display text-sm italic text-mist">vs</span>
-          <Side name={p.b} won={p.win === "b"} align="right" />
-        </div>
-        <p className="mt-2.5 text-center font-display text-[1.02rem] italic text-gold">{p.r}</p>
+        {p.a && p.b ? (
+          <>
+            <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 text-[0.82rem] leading-snug">
+              <Side name={p.a} won={p.win === "a"} align="left" />
+              <span className="font-display text-sm italic text-mist">vs</span>
+              <Side name={p.b} won={p.win === "b"} align="right" />
+            </div>
+            {p.r && <p className="mt-2.5 text-center font-display text-[1.02rem] italic text-gold">{p.r}</p>}
+          </>
+        ) : (
+          <>
+            {p.pt && <p className="text-[0.8rem] leading-snug text-parchment/85">{p.pt}</p>}
+            {p.r && <p className="mt-2 font-display text-[1rem] italic text-gold">{p.r}</p>}
+          </>
+        )}
 
-        <p className="mt-3 text-[0.8rem] leading-relaxed text-parchment/85">
-          <span className="eyebrow mr-1.5 !text-[0.6rem] !tracking-[0.16em] text-mist">Why</span>
-          {p.c}
-        </p>
+        {p.c && (
+          <p className="mt-3 text-[0.8rem] leading-relaxed text-parchment/85">
+            {p.t === 1 && <span className="eyebrow mr-1.5 !text-[0.6rem] !tracking-[0.16em] text-mist">Why</span>}
+            {p.c}
+          </p>
+        )}
       </div>
       {pinned ? (
         <Link

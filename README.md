@@ -19,7 +19,8 @@ follows casualties on a log scale.
 |---|---|
 | `npm run dev` | Dev server (runs `vendor` + `data` first) |
 | `npm run build` | Static production build (runs `vendor` + `data` first) |
-| `npm run data` | Validates `data/battles/*.json` against the schema and writes `public/data/battles.json` |
+| `npm run data` | Validates `data/battles/*.json` and `data/imported/battles.json`, writes `public/data/battles.json` |
+| `npm run import` | Re-imports tier 2–3 battles from Wikidata and Wikipedia into `data/imported/battles.json` (cached in `scripts/.cache/`; `-- --fresh` re-downloads) |
 | `npm run geo` | Re-downloads Natural Earth, projects and clips it to `public/geo/` |
 | `npm run vendor` | Copies MapLibre's web worker to `public/vendor/` |
 
@@ -35,3 +36,20 @@ Key rules:
   Disputed figures are given as `low`/`high` with `confidence: "disputed"`.
 - Every battle cites at least one source. Tier 1 battles must also have `tierReason` and `significance`.
 - Dates are Julian before 1582 (as in the sources) and Gregorian afterwards; Old Style dates go in `date.note`.
+
+## Imported battles (tiers 2 and 3)
+
+`scripts/import-wikidata.ts` builds `data/imported/battles.json`. The file is committed, so a site build needs no network.
+
+1. **Wikidata** (SPARQL): every item that is an instance of *battle* (Q178561) or *siege* (Q188055), or of a subclass of either, and has coordinates and a date between 100 and 1945. *Legendary battles* and *dogfights* are excluded.
+2. **Wikipedia cross-check**: the century lists (*List of battles before 301* … *1901–2000*) and about 30 per-war and per-country lists are read. Linked battles that Wikidata knows but step 1 missed are added: a missing date is taken from the list's year (and marked so), and missing coordinates from the article's `{{coord}}`.
+3. **Europe only**, using Natural Earth country polygons. This takes in Iceland, the British Isles, Scandinavia, Iberia (without Ceuta and Melilla), the Balkans, European Russia west of 60°E, Kazakhstan west of the Ural river, the Caucasus, Cyprus, and European Turkey (Thrace and Gallipoli). Points at sea are assigned to the nearest country.
+4. **Dates**: the query service returns proleptic Gregorian dates. Items recorded in the Julian calendar before 15 Oct 1582 are converted back to Julian, to match the hand-written records.
+5. **Summary**: the opening paragraphs of the English Wikipedia article, reduced to plain text and attributed (CC BY-SA 4.0). When Wikidata and Wikipedia coordinates differ by more than 100 km, the location is flagged as uncertain.
+6. **Deduplication**: a battle that has a hand-written record (same article, same Wikidata item, or same name within a year and 60 km) is dropped. So are duplicates within the import.
+7. **Tiers**:
+   - **Tier 2 (Notable)**: an article in at least 12 Wikipedia language editions, or at least 10,000 casualties recorded in Wikidata.
+   - **Tier 3 (Minor)**: everything else.
+   - **Tier 1** is assigned only by hand.
+
+Imported records keep only what the sources state. Participants are not split into sides, a winner appears only if Wikidata gives one (`P1346`), and casualty counts (`P1120`/`P1590`) are shown as estimates. Each record cites its Wikidata item and Wikipedia article. None of it has been reviewed by hand.

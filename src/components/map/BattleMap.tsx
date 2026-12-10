@@ -5,9 +5,17 @@ import type { GeoJSONSource, Map as MlMap, MapGeoJSONFeature } from "maplibre-gl
 import type { FeatureCollection, Point } from "geojson";
 import type { BattlePoint } from "@/lib/types";
 import { EUROPE_VIEW, WORLD_RECT } from "@/lib/projection";
-import { baseStyle, brightness, HIT_LAYER, starLayers, t1GlowOpacity, t1HaloOpacity } from "./mapStyle";
+import { baseStyle, brightness, CLUSTER_LAYER, HIT_LAYER, HIT_LAYER_MINOR, starLayers, t1GlowOpacity, t1HaloOpacity } from "./mapStyle";
 
-const SOURCE = "battles";
+/** Tier 1: unclustered, time window applied by style expressions. */
+const MAJOR = "major";
+/** Tiers 2–3: clustered when zoomed out; the time window is applied here in JS (clusters are built from the data). */
+const MINOR = "minor";
+const HIT_LAYERS = [HIT_LAYER, HIT_LAYER_MINOR];
+/** How often the clustered source may be rebuilt while the timeline moves (ms). */
+const MINOR_THROTTLE = 140;
+
+const minorInWindow = (points: BattlePoint[], from: number, to: number) => points.filter((p) => p.t !== 1 && p.y2 >= from && p.y <= to);
 
 export function toFeatures(points: BattlePoint[]): FeatureCollection<Point> {
   return {
@@ -29,6 +37,7 @@ export interface StarAnchor {
 }
 
 interface Props {
+  /** Battles that pass the filters (all tiers; the time window is applied here). */
   points: BattlePoint[];
   from: number;
   to: number;
@@ -108,28 +117,44 @@ export default function BattleMap(props: Props) {
       map.on("touchstart", () => (lastTouch = Date.now()));
       const isTouch = () => Date.now() - lastTouch < 800;
 
-      map.on("mousemove", HIT_LAYER, (e) => {
+      map.on("mousemove", (e) => {
         if (isTouch()) return;
-        map!.getCanvas().style.cursor = "pointer";
-        latest.current.onHover(anchor(best(e.features ?? [])));
+        const stars = map!.queryRenderedFeatures(e.point, { layers: HIT_LAYERS });
+        const onCluster = !stars.length && map!.queryRenderedFeatures(e.point, { layers: [CLUSTER_LAYER] }).length > 0;
+        map!.getCanvas().style.cursor = stars.length || onCluster ? "pointer" : "";
+        latest.current.onHover(anchor(best(stars)));
       });
-      map.on("mouseleave", HIT_LAYER, () => {
-        map!.getCanvas().style.cursor = "";
-        if (!isTouch()) latest.current.onHover(null);
-      });
-      map.on("click", (e) => {
-        const id = best(map!.queryRenderedFeatures(e.point, { layers: [HIT_LAYER] }));
-        const a = anchor(id);
-        if (a) latest.current.onSelect(a, isTouch() ? "touch" : "mouse");
-        else latest.current.onBackground();
+      map.on("mouseout", () => !isTouch() && latest.current.onHover(null));
+      map.on("click", async (e) => {
+        const a = anchor(best(map!.queryRenderedFeatures(e.point, { layers: HIT_LAYERS })));
+        if (a) return latest.current.onSelect(a, isTouch() ? "touch" : "mouse");
+        const cluster = map!.queryRenderedFeatures(e.point, { layers: [CLUSTER_LAYER] })[0];
+        if (cluster) {
+          // Zoom in until the cluster breaks apart.
+          const src = map!.getSource(MINOR) as GeoJSONSource;
+          const zoom = await src.getClusterExpansionZoom(cluster.properties.cluster_id as number);
+          map!.easeTo({ center: (cluster.geometry as Point).coordinates as [number, number], zoom: Math.min(zoom + 0.2, 9), duration: 700 });
+          return;
+        }
+        latest.current.onBackground();
       });
       map.on("move", () => latest.current.onMove(anchor(latest.current.highlightId)));
 
       map.on("load", () => {
         if (!map) return;
         map.fitBounds(EUROPE_VIEW, { padding: { top: 40, bottom: 130, left: 20, right: 20 }, animate: false });
-        map.addSource(SOURCE, { type: "geojson", data: toFeatures(latest.current.points) });
-        for (const layer of starLayers(SOURCE)) map.addLayer(layer);
+        const { points: pts, from: f, to: t } = latest.current;
+        map.addSource(MAJOR, { type: "geojson", data: toFeatures(pts.filter((p) => p.t === 1)) });
+        map.addSource(MINOR, {
+          type: "geojson",
+          data: toFeatures(minorInWindow(pts, f, t)),
+          cluster: true,
+          clusterMaxZoom: 5,
+          clusterRadius: 34,
+          clusterMinPoints: 3,
+          clusterProperties: { br: ["max", ["get", "br"]] },
+        });
+        for (const layer of starLayers(MAJOR, MINOR)) map.addLayer(layer);
         loaded.current = true;
         syncState(map, latest.current);
         latest.current.onReady?.();
@@ -158,12 +183,30 @@ export default function BattleMap(props: Props) {
     };
   }, []);
 
-  // Data
+  // Data: Tier 1 source changes only with the filters.
   useEffect(() => {
     byId.current = new Map(points.map((p) => [p.id, p]));
-    const src = mapRef.current?.getSource(SOURCE) as GeoJSONSource | undefined;
-    src?.setData(toFeatures(points));
+    const src = mapRef.current?.getSource(MAJOR) as GeoJSONSource | undefined;
+    src?.setData(toFeatures(points.filter((p) => p.t === 1)));
   }, [points]);
+
+  // Tiers 2–3: rebuild the clustered source for the filters and time window, throttled during playback.
+  const minorTimer = useRef<{ last: number; timer: ReturnType<typeof setTimeout> | null }>({ last: 0, timer: null });
+  useEffect(() => {
+    const st = minorTimer.current;
+    const run = () => {
+      st.timer = null;
+      st.last = performance.now();
+      const { points: pts, from: f, to: t } = latest.current;
+      const src = mapRef.current?.getSource(MINOR) as GeoJSONSource | undefined;
+      src?.setData(toFeatures(minorInWindow(pts, f, t)));
+    };
+    if (st.timer) return;
+    const wait = MINOR_THROTTLE - (performance.now() - st.last);
+    if (wait <= 0) run();
+    else st.timer = setTimeout(run, wait);
+  }, [points, from, to]);
+  useEffect(() => () => void (minorTimer.current.timer && clearTimeout(minorTimer.current.timer)), []);
 
   // Timeline window, play-mode freshness and highlight → style global state (no data upload).
   useEffect(() => {
@@ -180,7 +223,7 @@ export default function BattleMap(props: Props) {
       const phone = window.innerWidth < 640;
       mapRef.current.flyTo({
         center: [p.x, p.py],
-        zoom: 5,
+        zoom: p.t === 1 ? 5 : 6.5, // past the cluster zoom, so a minor battle shows as its own star
         duration: 1800,
         essential: true,
         offset: phone ? [0, -window.innerHeight * 0.28] : [0, 0],

@@ -7,7 +7,10 @@ import { AnimatePresence, motion } from "framer-motion";
 import type { BattlePoint } from "@/lib/types";
 import { ERAS, YEAR_MAX, YEAR_MIN, formatYear, windowEnd } from "@/lib/eras";
 import type { StarAnchor } from "./map/BattleMap";
+import { activeFilterCount, applyFilters, DEFAULT_FILTERS, majorOnly, type Filters } from "@/lib/filters";
+import FilterPanel from "./FilterPanel";
 import MapTooltip from "./MapTooltip";
+import SearchBox from "./SearchBox";
 import Timeline from "./Timeline";
 
 const BattleMap = dynamic(() => import("./map/BattleMap"), { ssr: false });
@@ -21,6 +24,8 @@ export default function Atlas() {
   const [tip, setTip] = useState<Tip | null>(null);
   const [focus, setFocus] = useState<{ id: string; nonce: number } | null>(null);
   const [viewport, setViewport] = useState({ w: 1200, h: 800 });
+  const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);
+  const [panel, setPanel] = useState(false);
 
   // Timeline
   const [from, setFrom] = useState(YEAR_MIN);
@@ -63,8 +68,9 @@ export default function Atlas() {
     return c;
   }, [points]);
 
+  const filtered = useMemo(() => (points ? applyFilters(points, filters) : null), [points, filters]);
   const end = windowEnd(to);
-  const visibleCount = useMemo(() => (points ?? []).filter((p) => p.y2 >= from && p.y <= end).length, [points, from, end]);
+  const visibleCount = useMemo(() => (filtered ?? []).filter((p) => p.y2 >= from && p.y <= end).length, [filtered, from, end]);
 
   // ── Playback: sweep the window end from `from` to the selected end year ──
   const setRange = useCallback((f: number, t: number, era: string | null) => {
@@ -148,13 +154,25 @@ export default function Atlas() {
     setTip((t) => (t?.pinned && a ? { ...a, pinned: true } : t?.pinned ? t : null));
   }, []);
 
+  // Search result: fly there and pin its card, clearing filters that would hide it.
+  const pick = (p: BattlePoint) => {
+    const shown = filtered?.includes(p) && p.y2 >= from && p.y <= end;
+    if (!shown) {
+      setFilters(DEFAULT_FILTERS);
+      setRange(YEAR_MIN, YEAR_MAX, null);
+    }
+    setFocus({ id: p.id, nonce: Date.now() });
+    setTip({ point: p, x: -1, y: -1, pinned: true });
+  };
+
   const showYear = playing || fade > 0;
+  const nFilters = activeFilterCount(filters);
 
   return (
     <main className="fixed inset-0 overflow-hidden bg-abyss">
-      {points && (
+      {filtered && (
         <BattleMap
-          points={points}
+          points={filtered}
           from={from}
           to={end}
           fade={fade}
@@ -203,28 +221,76 @@ export default function Atlas() {
         </p>
       </motion.header>
 
-      {/* Legend */}
-      <motion.aside
+      {/* Search, filters and legend */}
+      <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: ready ? 1 : 0 }}
         transition={{ duration: 1, delay: 0.4 }}
-        className="glass absolute right-4 top-4 hidden rounded-sm px-4 py-3 sm:right-6 sm:top-6 md:block"
-        aria-label="Legend"
+        className="absolute inset-x-3 top-[7.4rem] z-20 space-y-2 max-md:[&_.glass]:!bg-night/90 sm:inset-x-6 md:inset-x-auto md:right-6 md:top-6 md:w-[19rem]"
       >
-        <p className="eyebrow mb-2">Legend</p>
-        <ul className="space-y-1.5 text-[0.8rem] text-parchment">
-          <LegendRow size={14} glow="rgba(245,158,11,.55)" core="#fffaf0" label="Major" count={counts[1]} />
-          <LegendRow size={9} glow="rgba(217,164,65,.35)" core="#f8dfa6" label="Notable" count={counts[2]} />
-          <LegendRow size={5} glow="transparent" core="#c9a86a" label="Minor" count={counts[3]} />
-        </ul>
-        <p className="mt-2 max-w-[13rem] text-[0.68rem] leading-snug text-mist">
-          Brightness within each tier follows casualties (log scale). Modern borders shown dashed for reference.
-        </p>
-      </motion.aside>
+        {points && <SearchBox points={points} onPick={pick} />}
+        <div className="flex gap-2">
+          <button
+            onClick={() => setFilters((f) => ({ ...f, tiers: majorOnly(f) ? { 1: true, 2: true, 3: true } : { 1: true, 2: false, 3: false } }))}
+            aria-pressed={majorOnly(filters)}
+            className={`glass flex flex-1 items-center justify-center gap-2 rounded-sm px-3 py-1.5 text-[0.75rem] transition ${majorOnly(filters) ? "!border-gold text-ivory" : "text-parchment/80 hover:text-ivory"}`}
+          >
+            <span className={`relative h-3.5 w-6 rounded-full border transition ${majorOnly(filters) ? "border-gold bg-gold/30" : "border-slate"}`}>
+              <span className={`absolute top-1/2 size-2 -translate-y-1/2 rounded-full transition-all ${majorOnly(filters) ? "left-3 bg-ivory shadow-[0_0_6px_rgba(245,158,11,.9)]" : "left-0.5 bg-mist"}`} />
+            </span>
+            Major battles only
+          </button>
+          <button
+            onClick={() => setPanel((o) => !o)}
+            aria-expanded={panel}
+            className={`glass flex items-center gap-2 rounded-sm px-3 py-1.5 text-[0.75rem] transition ${panel ? "!border-gold text-ivory" : "text-parchment/80 hover:text-ivory"}`}
+          >
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden>
+              <path d="M1 2.5h10M3 6h6M5 9.5h2" strokeLinecap="round" />
+            </svg>
+            Filters
+            {nFilters > 0 && <span className="grid size-4 place-items-center rounded-full bg-gold font-mono text-[0.6rem] text-night">{nFilters}</span>}
+          </button>
+        </div>
 
-      {points && (
+        <AnimatePresence mode="wait">
+          {panel && points ? (
+            <motion.div key="panel" initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6, transition: { duration: 0.12 } }} transition={{ duration: 0.2 }}>
+              <FilterPanel
+                points={points}
+                filters={filters}
+                onChange={setFilters}
+                from={from}
+                to={to}
+                onRange={(f, t) => setRange(f, t, null)}
+                onClose={() => setPanel(false)}
+              />
+            </motion.div>
+          ) : (
+            <motion.aside key="legend" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="glass hidden rounded-sm px-4 py-3 md:block" aria-label="Legend">
+              <p className="eyebrow mb-2">Legend</p>
+              <ul className="space-y-1.5 text-[0.8rem] text-parchment">
+                <LegendRow size={14} glow="rgba(245,158,11,.55)" core="#fffaf0" label="Major" count={counts[1]} />
+                <LegendRow size={9} glow="rgba(217,164,65,.35)" core="#f8dfa6" label="Notable" count={counts[2]} />
+                <LegendRow size={5} glow="transparent" core="#c9a86a" label="Minor" count={counts[3]} />
+                <li className="flex items-center gap-3">
+                  <span className="grid w-5 place-items-center">
+                    <span className="grid size-4 place-items-center rounded-full border border-[#d9a441]/70 font-mono text-[0.45rem] text-[#f8dfa6]">12</span>
+                  </span>
+                  <span className="flex-1">Cluster of notable and minor battles; click to zoom in</span>
+                </li>
+              </ul>
+              <p className="mt-2 max-w-[16rem] text-[0.68rem] leading-snug text-mist">
+                Brightness within each tier follows casualties (log scale). Modern borders shown dashed for reference.
+              </p>
+            </motion.aside>
+          )}
+        </AnimatePresence>
+      </motion.div>
+
+      {filtered && (
         <Timeline
-          points={points}
+          points={filtered}
           from={from}
           to={to}
           eraId={eraId}

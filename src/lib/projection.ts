@@ -52,3 +52,13 @@ export const EUROPE_VIEW: [[number, number], [number, number]] = [
   [-27, -29],
   [52, 38],
 ];
+
+/** Extent of the locator map on battle pages (map units): [minX, minY, maxX, maxY]. */
+export const LOCATOR_RECT: [number, number, number, number] = [-30, -31, 56, 41];
+
+/** Position of a lng/lat on the locator map, as percentages from the top-left. */
+export function locatorPosition(lng: number, lat: number): { left: number; top: number } {
+  const [x, y] = project(lng, lat);
+  const [x0, y0, x1, y1] = LOCATOR_RECT;
+  return { left: ((x - x0) / (x1 - x0)) * 100, top: ((y1 - y) / (y1 - y0)) * 100 };
+}

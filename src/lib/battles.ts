@@ -23,3 +23,9 @@ export function getAllBattles(): Battle[] {
 export function getBattle(id: string): Battle | undefined {
   return getAllBattles().find((b) => b.id === id);
 }
+
+/** Battles in the same war plus explicitly related ones, in date order. */
+export function getRelated(b: Battle): Battle[] {
+  const ids = new Set(b.related ?? []);
+  return getAllBattles().filter((o) => o.id !== b.id && (o.warId === b.warId || ids.has(o.id)));
+}

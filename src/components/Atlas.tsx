@@ -1,21 +1,60 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import type { BattlePoint } from "@/lib/types";
+import { ERAS, YEAR_MAX, YEAR_MIN, formatYear, windowEnd } from "@/lib/eras";
+import type { StarAnchor } from "./map/BattleMap";
+import MapTooltip from "./MapTooltip";
+import Timeline from "./Timeline";
 
 const BattleMap = dynamic(() => import("./map/BattleMap"), { ssr: false });
 
+type Tip = StarAnchor & { pinned: boolean };
+
 export default function Atlas() {
+  const router = useRouter();
   const [points, setPoints] = useState<BattlePoint[] | null>(null);
   const [ready, setReady] = useState(false);
+  const [tip, setTip] = useState<Tip | null>(null);
+  const [focus, setFocus] = useState<{ id: string; nonce: number } | null>(null);
+  const [viewport, setViewport] = useState({ w: 1200, h: 800 });
+
+  // Timeline
+  const [from, setFrom] = useState(YEAR_MIN);
+  const [to, setTo] = useState(YEAR_MAX);
+  const [eraId, setEraId] = useState<string | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const [fade, setFade] = useState(0);
+  const play = useRef<{ start: number; end: number; pos: number } | null>(null);
 
   useEffect(() => {
     fetch("/data/battles.json")
-      .then((r) => r.json())
-      .then(setPoints)
+      .then((r) => r.json() as Promise<BattlePoint[]>)
+      .then((pts) => {
+        setPoints(pts);
+        // Arriving from a detail page: /?focus=waterloo-1815 → fly there and pin its card
+        // (the card is positioned by onMove during the flight).
+        const id = new URLSearchParams(window.location.search).get("focus");
+        const p = id ? pts.find((q) => q.id === id) : undefined;
+        if (p) {
+          setFocus({ id: p.id, nonce: Date.now() });
+          setTip({ point: p, x: -1, y: -1, pinned: true });
+        }
+      })
       .catch(() => setPoints([]));
+    const size = () => setViewport({ w: window.innerWidth, h: window.innerHeight });
+    size();
+    window.addEventListener("resize", size);
+    return () => window.removeEventListener("resize", size);
+  }, []);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setTip(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
   }, []);
 
   const counts = useMemo(() => {
@@ -24,11 +63,128 @@ export default function Atlas() {
     return c;
   }, [points]);
 
+  const end = windowEnd(to);
+  const visibleCount = useMemo(() => (points ?? []).filter((p) => p.y2 >= from && p.y <= end).length, [points, from, end]);
+
+  // ── Playback: sweep the window end from `from` to the selected end year ──
+  const setRange = useCallback((f: number, t: number, era: string | null) => {
+    setPlaying(false);
+    play.current = null;
+    setFade(0);
+    setFrom(f);
+    setTo(t);
+    setEraId(era);
+  }, []);
+
+  const togglePlay = () => {
+    if (playing) return setPlaying(false);
+    // Resume a paused sweep, or start a new one over the selected window.
+    if (!play.current || to >= play.current.end) {
+      const eraEnd = eraId ? ERAS.find((e) => e.id === eraId)!.to : to;
+      play.current = { start: from, end: eraEnd, pos: from };
+      setTo(from);
+    }
+    const span = play.current.end - play.current.start;
+    setFade(Math.max(0.6, span / 14));
+    setTip((t) => (t?.pinned ? t : null));
+    setPlaying(true);
+  };
+
+  useEffect(() => {
+    if (!playing || !play.current) return;
+    const { start, end: stop } = play.current;
+    const span = stop - start;
+    const duration = 8 + 22 * (span / (YEAR_MAX - YEAR_MIN)); // seconds: 8 s for a short war, 30 s for everything
+    const rate = (span + 1) / duration; // years per second
+    let raf = 0;
+    let last = performance.now();
+    const tick = (now: number) => {
+      const dt = Math.min(0.25, (now - last) / 1000);
+      last = now;
+      const sweep = play.current;
+      if (!sweep) return;
+      sweep.pos += rate * dt;
+      if (sweep.pos >= stop + 0.999) {
+        setTo(stop); // integer → inclusive end year
+        setPlaying(false);
+        play.current = null;
+        return;
+      }
+      setTo(sweep.pos);
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [playing]);
+
+  // When a sweep finishes, let the "fresh" glow settle after a moment.
+  useEffect(() => {
+    if (playing || !fade || play.current) return;
+    const t = setTimeout(() => setFade(0), 2500);
+    return () => clearTimeout(t);
+  }, [playing, fade]);
+
+  // ── Map interaction ──
+  const onHover = useCallback((a: StarAnchor | null) => {
+    setTip((t) => (t?.pinned ? t : a ? { ...a, pinned: false } : null));
+  }, []);
+
+  const onSelect = useCallback(
+    (a: StarAnchor, input: "mouse" | "touch") => {
+      if (input === "mouse") return router.push(`/battle/${a.point.id}`);
+      // Touch: first tap pins the card, second tap on the same star opens the page.
+      setTip((t) => {
+        if (t?.pinned && t.point.id === a.point.id) {
+          router.push(`/battle/${a.point.id}`);
+          return t;
+        }
+        return { ...a, pinned: true };
+      });
+    },
+    [router],
+  );
+
+  const onMove = useCallback((a: StarAnchor | null) => {
+    setTip((t) => (t?.pinned && a ? { ...a, pinned: true } : t?.pinned ? t : null));
+  }, []);
+
+  const showYear = playing || fade > 0;
+
   return (
     <main className="fixed inset-0 overflow-hidden bg-abyss">
-      {points && <BattleMap points={points} onReady={() => setReady(true)} />}
+      {points && (
+        <BattleMap
+          points={points}
+          from={from}
+          to={end}
+          fade={fade}
+          highlightId={tip?.point.id ?? null}
+          focus={focus}
+          onHover={onHover}
+          onSelect={onSelect}
+          onBackground={() => setTip(null)}
+          onMove={onMove}
+          onReady={() => setReady(true)}
+        />
+      )}
       <div className="map-vignette absolute inset-0" />
       <div className="map-grain absolute inset-0" />
+
+      {/* Large year projected on the map during playback */}
+      <AnimatePresence>
+        {showYear && (
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.6 }}
+            className="pointer-events-none absolute bottom-36 right-6 font-display text-[5.5rem] font-light leading-none text-ivory/15 tabular-nums lining-nums sm:bottom-40 sm:right-10 sm:text-[9rem]"
+            aria-hidden
+          >
+            {formatYear(to)}
+          </motion.p>
+        )}
+      </AnimatePresence>
 
       {/* Title placard */}
       <motion.header
@@ -52,19 +208,46 @@ export default function Atlas() {
         initial={{ opacity: 0 }}
         animate={{ opacity: ready ? 1 : 0 }}
         transition={{ duration: 1, delay: 0.4 }}
-        className="glass absolute bottom-6 left-4 rounded-sm px-3 py-2.5 sm:left-8 sm:px-4 sm:py-3"
+        className="glass absolute right-4 top-4 hidden rounded-sm px-4 py-3 sm:right-6 sm:top-6 md:block"
         aria-label="Legend"
       >
-        <p className="eyebrow mb-2 hidden sm:block">Legend</p>
+        <p className="eyebrow mb-2">Legend</p>
         <ul className="space-y-1.5 text-[0.8rem] text-parchment">
           <LegendRow size={14} glow="rgba(245,158,11,.55)" core="#fffaf0" label="Major" count={counts[1]} />
           <LegendRow size={9} glow="rgba(217,164,65,.35)" core="#f8dfa6" label="Notable" count={counts[2]} />
           <LegendRow size={5} glow="transparent" core="#c9a86a" label="Minor" count={counts[3]} />
         </ul>
-        <p className="mt-2 hidden max-w-[13rem] text-[0.68rem] leading-snug text-mist sm:block">
+        <p className="mt-2 max-w-[13rem] text-[0.68rem] leading-snug text-mist">
           Brightness within each tier follows casualties (log scale). Modern borders shown dashed for reference.
         </p>
       </motion.aside>
+
+      {points && (
+        <Timeline
+          points={points}
+          from={from}
+          to={to}
+          eraId={eraId}
+          playing={playing}
+          visibleCount={visibleCount}
+          onRange={setRange}
+          onTogglePlay={togglePlay}
+        />
+      )}
+
+      <AnimatePresence>
+        {tip && tip.x >= 0 && (
+          <MapTooltip
+            key={tip.point.id}
+            point={tip.point}
+            x={tip.x}
+            y={tip.y}
+            pinned={tip.pinned}
+            viewport={viewport}
+            onClose={() => setTip(null)}
+          />
+        )}
+      </AnimatePresence>
 
       <AnimatePresence>
         {!ready && (

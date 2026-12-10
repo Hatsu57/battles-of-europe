@@ -25,6 +25,7 @@ export function baseStyle(): StyleSpecification {
   return {
     version: 8,
     projection: { type: "identity" },
+    state: Object.fromEntries(Object.entries(STATE_DEFAULTS).map(([k, v]) => [k, { default: v }])),
     sources: {
       land: { type: "geojson", data: "/geo/land.json", tolerance: 0.25 },
       lakes: { type: "geojson", data: "/geo/lakes.json", tolerance: 0.25 },
@@ -75,6 +76,32 @@ export function baseStyle(): StyleSpecification {
   };
 }
 
+/** Default values for the global-state expressions driven by React. */
+export const STATE_DEFAULTS = {
+  from: 100, // timeline window start (fractional year)
+  to: 1945.999, // timeline window end (inclusive, see lib/eras windowEnd)
+  fade: 0, // play mode: years over which a newly appeared star stays "fresh" (0 = off)
+  hover: "", // id of the hovered / selected battle
+};
+
+const g = (k: keyof typeof STATE_DEFAULTS) => ["global-state", k] as ExpressionSpecification;
+
+/** Battle overlaps the timeline window [from, to]. */
+const inWindow: ExpressionSpecification = ["all", [">=", ["get", "y2"], g("from")], ["<=", ["get", "y"], g("to")]];
+
+/** 1 for a star that has just appeared during playback, fading to 0 over `fade` years. */
+export const FRESH: ExpressionSpecification = [
+  "case",
+  [">", g("fade"), 0],
+  ["max", 0, ["-", 1, ["/", ["max", 0, ["-", g("to"), ["get", "y"]]], g("fade")]]],
+  0,
+];
+
+/** During playback older stars dim so the newest ones stand out. */
+const DIM: ExpressionSpecification = ["case", [">", g("fade"), 0], ["+", 0.6, ["*", 0.4, FRESH]], 1];
+
+const byTier = (t: number) => ["all", ["==", ["get", "t"], t], inWindow] as ExpressionSpecification;
+
 /**
  * Radius that grows with zoom and with the star's brightness `br` (0–1).
  * Zoom must be the input of the outermost interpolate, so brightness is
@@ -85,11 +112,50 @@ function radius(atZ2: number, atZ8: number, brWeight = 0.6): ExpressionSpecifica
   return ["interpolate", ["exponential", 1.5], ["zoom"], 2, ["*", atZ2, scale], 8, ["*", atZ8, scale]];
 }
 
-const byTier = (t: number) => ["==", ["get", "t"], t] as ExpressionSpecification;
+const opacity = (base: number, brW: number, pulse = 1): ExpressionSpecification => [
+  "*",
+  pulse,
+  DIM,
+  ["+", base, ["*", brW, ["get", "br"]]],
+];
+
+/** Tier 1 halo/glow opacities; `pulse` (0–1) is animated by BattleMap. */
+export const t1HaloOpacity = (pulse: number) => opacity(0.12, 0.26, 0.55 + 0.45 * pulse);
+export const t1GlowOpacity = (pulse: number) => opacity(0.4, 0.35, 0.8 + 0.2 * pulse);
+
+/** Per-tier size used for the hover ring and the invisible hit area (px at z2 / z8). */
+const tierSize = (
+  z2: [number, number, number],
+  z8: [number, number, number],
+  factor: ExpressionSpecification | number = 1,
+): ExpressionSpecification => [
+  "interpolate",
+  ["linear"],
+  ["zoom"],
+  2,
+  ["*", factor, ["match", ["get", "t"], 1, z2[0], 2, z2[1], z2[2]]],
+  8,
+  ["*", factor, ["match", ["get", "t"], 1, z8[0], 2, z8[1], z8[2]]],
+];
+
+export const HIT_LAYER = "hit";
 
 /** Star layers, drawn back-to-front: dim tier 3 first, bright tier 1 last. */
 export function starLayers(source: string): LayerSpecification[] {
   return [
+    // Play mode: a burst of light where a battle has just happened
+    {
+      id: "fresh",
+      type: "circle",
+      source,
+      filter: ["all", inWindow, [">", FRESH, 0]],
+      paint: {
+        "circle-radius": tierSize([18, 12, 8], [40, 28, 18], ["+", 0.6, ["*", 1.6, FRESH]]),
+        "circle-color": COLORS.t1Halo,
+        "circle-opacity": ["*", 0.45, FRESH],
+        "circle-blur": 1,
+      },
+    },
     // Tier 3 — small, dim points
     {
       id: "t3-core",
@@ -99,7 +165,7 @@ export function starLayers(source: string): LayerSpecification[] {
       paint: {
         "circle-radius": radius(1.1, 3.2),
         "circle-color": COLORS.t3Core,
-        "circle-opacity": ["+", 0.35, ["*", 0.4, ["get", "br"]]],
+        "circle-opacity": opacity(0.35, 0.4),
         "circle-blur": 0.3,
       },
     },
@@ -112,7 +178,7 @@ export function starLayers(source: string): LayerSpecification[] {
       paint: {
         "circle-radius": radius(7, 18),
         "circle-color": COLORS.t2Halo,
-        "circle-opacity": ["+", 0.06, ["*", 0.16, ["get", "br"]]],
+        "circle-opacity": opacity(0.06, 0.16),
         "circle-blur": 1,
       },
     },
@@ -124,11 +190,11 @@ export function starLayers(source: string): LayerSpecification[] {
       paint: {
         "circle-radius": radius(2.2, 5),
         "circle-color": COLORS.t2Core,
-        "circle-opacity": ["+", 0.6, ["*", 0.4, ["get", "br"]]],
+        "circle-opacity": opacity(0.6, 0.4),
         "circle-blur": 0.25,
       },
     },
-    // Tier 1 — large, bright, pulsing (halo opacity/radius animated in BattleMap)
+    // Tier 1 — large, bright, pulsing (halo/glow opacity animated in BattleMap)
     {
       id: "t1-halo",
       type: "circle",
@@ -137,7 +203,7 @@ export function starLayers(source: string): LayerSpecification[] {
       paint: {
         "circle-radius": radius(22, 52, 0.8),
         "circle-color": COLORS.t1Halo,
-        "circle-opacity": ["+", 0.1, ["*", 0.22, ["get", "br"]]],
+        "circle-opacity": t1HaloOpacity(0.5),
         "circle-blur": 1,
       },
     },
@@ -149,7 +215,7 @@ export function starLayers(source: string): LayerSpecification[] {
       paint: {
         "circle-radius": radius(8, 18, 0.6),
         "circle-color": COLORS.t1Glow,
-        "circle-opacity": ["+", 0.35, ["*", 0.35, ["get", "br"]]],
+        "circle-opacity": t1GlowOpacity(0.5),
         "circle-blur": 0.8,
       },
     },
@@ -161,8 +227,34 @@ export function starLayers(source: string): LayerSpecification[] {
       paint: {
         "circle-radius": radius(3.2, 6.5, 0.5),
         "circle-color": COLORS.t1Core,
-        "circle-opacity": 1,
+        "circle-opacity": ["+", 0.5, ["*", 0.5, DIM]],
         "circle-blur": 0.2,
+      },
+    },
+    // Hover / selection ring
+    {
+      id: "hover-ring",
+      type: "circle",
+      source,
+      filter: ["all", inWindow, ["==", ["get", "id"], g("hover")]],
+      paint: {
+        "circle-radius": tierSize([11, 8, 6], [20, 14, 10]),
+        "circle-color": "rgba(0,0,0,0)",
+        "circle-stroke-color": COLORS.t1Glow,
+        "circle-stroke-width": 1.2,
+        "circle-stroke-opacity": 0.9,
+      },
+    },
+    // Invisible, generous hit area so small stars are easy to hover/tap
+    {
+      id: HIT_LAYER,
+      type: "circle",
+      source,
+      filter: inWindow,
+      paint: {
+        "circle-radius": tierSize([12, 9, 7], [20, 14, 10]),
+        "circle-color": "#000",
+        "circle-opacity": 0.001,
       },
     },
   ];

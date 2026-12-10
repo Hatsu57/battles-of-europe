@@ -11,7 +11,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import bboxClip from "@turf/bbox-clip";
 import type { Feature, FeatureCollection, Geometry, Position } from "geojson";
-import { project, WORLD_RECT } from "../src/lib/projection";
+import { LOCATOR_RECT, project, WORLD_RECT } from "../src/lib/projection";
 
 const ROOT = path.resolve(__dirname, "..");
 const SRC = path.join(ROOT, "scripts", "geo-src");
@@ -102,6 +102,28 @@ async function main() {
     .filter((f) => f.geometry && !isEmpty(f.geometry));
   writeFileSync(path.join(OUT, "graticule.json"), JSON.stringify({ type: "FeatureCollection", features: grat }));
   console.log(`graticule.json: ${grat.length} lines`);
+
+  // Locator map for battle pages: coarse 1:110m land as a single SVG path.
+  const land110 = await load("ne_110m_land");
+  const [lx0, ly0, lx1, ly1] = LOCATOR_RECT;
+  let d = "";
+  for (const f of land110.features) {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const pre = bboxClip(f as any, BBOX) as Feature;
+    if (!pre.geometry || isEmpty(pre.geometry)) continue;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const g = (bboxClip({ ...pre, geometry: round(pre.geometry) } as any, [lx0 - 2, ly0 - 2, lx1 + 2, ly1 + 2]) as Feature).geometry;
+    if (!g || isEmpty(g)) continue;
+    const polys = g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : [];
+    for (const poly of polys)
+      for (const ring of poly) {
+        if (ring.length < 4) continue;
+        d += "M" + ring.map(([x, y]) => `${+x.toFixed(2)} ${+(-y).toFixed(2)}`).join("L") + "Z";
+      }
+  }
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${lx0} ${-ly1} ${lx1 - lx0} ${ly1 - ly0}" preserveAspectRatio="xMidYMid slice"><path d="${d}" fill="#101b31" stroke="#3a4a68" stroke-width="0.12" stroke-linejoin="round"/></svg>`;
+  writeFileSync(path.join(OUT, "locator.svg"), svg);
+  console.log(`locator.svg: ${(svg.length / 1024).toFixed(0)} KB`);
 }
 
 main().catch((e) => {

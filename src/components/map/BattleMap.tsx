@@ -242,7 +242,7 @@ export default function BattleMap(props: Props) {
   // beats Tailwind's layered utilities — so size it with a wrapper + inline style.
   return (
     <div className="absolute inset-0">
-      <div ref={container} style={{ width: "100%", height: "100%" }} aria-label="Map of battles in Europe" role="application" />
+      <div ref={container} style={{ width: "100%", height: "100%" }} aria-label="Map of battles in Europe, North Africa and the Middle East" role="application" />
     </div>
   );
 }

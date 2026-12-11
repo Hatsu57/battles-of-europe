@@ -1,7 +1,8 @@
 /**
  * Map projection: Lambert Azimuthal Equal-Area centred on 52°N 10°E — the
  * projection of the EU's ETRS89-LAEA grid (EPSG:3035), which shows all of
- * Europe from Iceland to the Urals with true relative areas.
+ * Europe from Iceland to the Urals, North Africa and the Middle East as far as
+ * Mesopotamia with true relative areas.
  *
  * MapLibre renders Web Mercator by default; instead we pre-project every
  * geometry with `project()` and display it with MapLibre's planar
@@ -45,16 +46,16 @@ export function unproject(x: number, y: number): [number, number] {
 }
 
 /** Rectangle (map units) the basemap is clipped to: [minX, minY, maxX, maxY]. */
-export const WORLD_RECT: [number, number, number, number] = [-70, -52, 82, 60];
+export const WORLD_RECT: [number, number, number, number] = [-70, -64, 82, 60];
 
-/** Default view: Iceland → Urals, North Cape → Cyprus (map units). */
+/** Default view: Iceland → Urals and Mesopotamia, North Cape → the Nile delta and the Maghreb (map units). */
 export const EUROPE_VIEW: [[number, number], [number, number]] = [
-  [-27, -29],
-  [52, 38],
+  [-36, -42],
+  [56, 38],
 ];
 
 /** Extent of the locator map on battle pages (map units): [minX, minY, maxX, maxY]. */
-export const LOCATOR_RECT: [number, number, number, number] = [-30, -31, 56, 41];
+export const LOCATOR_RECT: [number, number, number, number] = [-46, -56, 60, 41];
 
 /** Position of a lng/lat on the locator map, as percentages from the top-left. */
 export function locatorPosition(lng: number, lat: number): { left: number; top: number } {

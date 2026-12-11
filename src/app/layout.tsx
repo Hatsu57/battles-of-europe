@@ -8,7 +8,7 @@ import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const DESCRIPTION =
-  "An interactive map of the battles fought in Europe from AD 100 to 1945: from Adrianople and Hastings to Waterloo, Verdun and Stalingrad. Every battle sourced; disputed figures shown as ranges.";
+  "An interactive map of the battles fought in Europe, North Africa and the Middle East from AD 100 to 1945: from Adrianople and Hastings to Hattin, Waterloo, El Alamein and Stalingrad. Every battle sourced; disputed figures shown as ranges.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Battles of Europe — an interactive atlas, 100–1945",
     description: DESCRIPTION,
-    images: [{ url: "/og/home", width: 1200, height: 630, alt: "Battles of Europe: a dark map of Europe scattered with gold stars marking battles" }],
+    images: [{ url: "/og/home", width: 1200, height: 630, alt: "Battles of Europe: a dark map of Europe and the Mediterranean scattered with gold stars marking battles" }],
   },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },

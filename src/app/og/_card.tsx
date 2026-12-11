@@ -5,7 +5,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { locatorPosition } from "@/lib/projection";
+import { LOCATOR_RECT, locatorPosition } from "@/lib/projection";
 import { SITE_URL } from "@/lib/site";
 
 export const OG_SIZE = { width: 1200, height: 630 };
@@ -66,7 +66,7 @@ export function renderCard(d: CardData, init?: ResponseInit) {
   const title = clip(d.title, 70)!;
   const titleSize = title.length > 44 ? 64 : title.length > 28 ? 78 : 92;
   const MAP_W = 470;
-  const MAP_H = Math.round((MAP_W * 72) / 86);
+  const MAP_H = Math.round((MAP_W * (LOCATOR_RECT[3] - LOCATOR_RECT[1])) / (LOCATOR_RECT[2] - LOCATOR_RECT[0]));
   const dot = d.point ? locatorPosition(d.point.lng, d.point.lat) : null;
 
   return new ImageResponse(

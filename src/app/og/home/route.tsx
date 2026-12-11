@@ -11,6 +11,7 @@ export async function GET() {
     title: "Battles of Europe",
     lines: [
       `${(getAllBattles().length + getImportedBattles().length).toLocaleString("en-GB")} battles and sieges on one map`,
+      "Europe · North Africa · the Middle East",
     ],
     result: "Every battle sourced",
     stars,

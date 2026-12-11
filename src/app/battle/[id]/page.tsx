@@ -54,10 +54,10 @@ export async function generateMetadata({ params }: PageProps<"/battle/[id]">): P
     if (!imp) return {};
     const text = [formatDate(imp.date), imp.location.place || imp.location.modernCountry, imp.summary ?? imp.description].filter(Boolean).join(". ");
     const title = `${imp.name}, ${imp.date.start.slice(0, 4).replace(/^0+/, "")}`;
-    return shareMeta(id, title, clip(text), `${imp.name}: date, place and a map of Europe marking the site`);
+    return shareMeta(id, title, clip(text), `${imp.name}: date, place and a map marking the site`);
   }
   const year = b.date.start.slice(0, 4).replace(/^0+/, "");
-  return shareMeta(id, `${b.name}, ${year}`, description(b), `${b.name}: date, place, result and a map of Europe marking the site`);
+  return shareMeta(id, `${b.name}, ${year}`, description(b), `${b.name}: date, place, result and a map marking the site`);
 }
 
 export default async function BattlePage({ params }: PageProps<"/battle/[id]">) {

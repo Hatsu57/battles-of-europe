@@ -110,7 +110,7 @@ export function Locator({ left, top, lat, lng, approx }: { left: number; top: nu
   const fmt = (v: number, pos: string, neg: string) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? pos : neg}`;
   return (
     <figure className="glass relative overflow-hidden rounded-sm">
-      <div className="relative aspect-[86/72] w-full bg-[#03060d]">
+      <div className="relative aspect-[106/97] w-full bg-[#03060d]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/geo/locator.svg" alt="" className="absolute inset-0 h-full w-full" />
         <span className="absolute -translate-x-1/2 -translate-y-1/2" style={{ left: `${left}%`, top: `${top}%` }}>

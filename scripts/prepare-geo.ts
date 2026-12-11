@@ -88,7 +88,7 @@ async function main() {
   const lines: Feature[] = [];
   for (let lng = -70; lng <= 120; lng += 10) {
     const coords: Position[] = [];
-    for (let lat = 15; lat <= 85; lat += 1) coords.push([lng, lat]);
+    for (let lat = 10; lat <= 85; lat += 1) coords.push([lng, lat]);
     lines.push({ type: "Feature", properties: { kind: "meridian", v: lng }, geometry: { type: "LineString", coordinates: coords } });
   }
   for (let lat = 20; lat <= 80; lat += 10) {

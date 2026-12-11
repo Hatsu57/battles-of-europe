@@ -1,6 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any -- untyped Wikimedia API responses */
 /**
- * Imports every battle and siege in Europe, AD 100–1945, from Wikidata and
+ * Imports every battle and siege in Europe, North Africa and the northern
+ * Middle East (Anatolia, the Levant, Egypt, Mesopotamia), AD 100–1945, from Wikidata and
  * cross-checks it against English Wikipedia. Writes data/imported/battles.json.
  *
  *   npm run import            (uses cached responses in scripts/.cache/)
@@ -17,9 +18,11 @@
  *     battles (and the war lists below) is resolved to its Wikidata item.
  *     Battles missing from step 1 are added when Wikidata or Wikipedia gives
  *     both a date and coordinates.
- *  4. Keep only points in Europe, using Natural Earth country polygons
- *     (European Russia west of the Urals, the Caucasus, Cyprus, European
- *     Turkey only). Points at sea go to the nearest country.
+ *  4. Keep only points in the atlas region, using Natural Earth country
+ *     polygons: Europe (Russia west of the Urals), the Caucasus, Cyprus,
+ *     Turkey, the Levant (Syria, Lebanon, Israel, Palestine, Jordan), Iraq and
+ *     Kuwait, Egypt and the Maghreb (Libya, Tunisia, Algeria, Morocco,
+ *     Western Sahara). Points at sea go to the nearest country.
  *  5. Dates: the query service returns proleptic Gregorian. Items recorded in
  *     the Julian calendar before 15 Oct 1582 are converted back to Julian, to
  *     match the site's convention.
@@ -102,16 +105,18 @@ const chunk = <T>(a: T[], n: number) => Array.from({ length: Math.ceil(a.length 
 /* ------------------------------------------------------------ 1. item ids */
 
 const BOX = "FILTER(?lat > 33 && ?lat < 72 && ?lon > -32 && ?lon < 67)";
+/** North Africa and southern Mesopotamia, south of the first box. Queried separately so the cached first query stays valid. */
+const BOX_SOUTH = "FILTER(?lat > 15 && ?lat <= 33 && ?lon > -20 && ?lon < 50)";
 const EXCLUDED_CLASSES = new Set(["Q26913948" /* legendary battle */, "Q830494" /* dogfight */]);
 
-async function itemIds(root: string): Promise<string[]> {
+async function itemIds(root: string, box = BOX): Promise<string[]> {
   const rows = await sparql(`SELECT DISTINCT ?item WHERE {
   ?item wdt:P31/wdt:P279* wd:${root} .
   ?item wdt:P625 ?coord .
   { ?item wdt:P585 ?d } UNION { ?item wdt:P580 ?d }
   FILTER(YEAR(?d) >= 99 && YEAR(?d) <= 1946)
   ?item p:P625/psv:P625 [ wikibase:geoLatitude ?lat ; wikibase:geoLongitude ?lon ] .
-  ${BOX}
+  ${box}
 }`);
   return rows.map((r) => qid(v(r, "item"))!);
 }
@@ -486,17 +491,19 @@ async function pool<T, R>(items: T[], n: number, fn: (x: T, i: number) => Promis
   return out;
 }
 
-/* ------------------------------------------------------------ 4. Europe */
+/* ------------------------------------------------------------ 4. Region */
 
 type Ring = [number, number][];
 interface Country { name: string; code: string; polys: Ring[][]; bbox: [number, number, number, number] }
 
-const EUROPE = new Set([
+const REGION = new Set([
   "ALB", "AND", "AUT", "BLR", "BEL", "BIH", "BGR", "HRV", "CZE", "DNK", "EST", "FRO", "FIN", "FRA", "DEU", "GRC", "HUN", "ISL", "IRL",
   "IMN", "ITA", "KOS", "LVA", "LIE", "LTU", "LUX", "MLT", "MDA", "MCO", "MNE", "NLD", "MKD", "NOR", "POL", "PRT", "ROU", "SMR", "SRB",
   "SVK", "SVN", "ESP", "SWE", "CHE", "UKR", "GBR", "VAT", "ALD", "GGY", "JEY", "GIB",
   "CYP", "CYN", "GEO", "ARM", "AZE", // Cyprus and the Caucasus
-  "RUS", "KAZ", "TUR", // only in part: see inEurope()
+  "RUS", "KAZ", // only in part: see inRegion()
+  "TUR", "SYR", "LBN", "ISR", "PSX", "JOR", "IRQ", "KWT", // Anatolia, the Levant, Mesopotamia
+  "EGY", "LBY", "TUN", "DZA", "MAR", "SAH", // North Africa
 ]);
 
 function loadCountries(): Country[] {
@@ -543,19 +550,10 @@ function nearest(countries: Country[], lng: number, lat: number): { c: Country; 
   return best;
 }
 
-/** European Turkey: Eastern Thrace and the Gallipoli peninsula (west of the Bosporus and the Dardanelles). */
-function europeanTurkey(lng: number, lat: number) {
-  if (lat >= 41.1) return lng < 29.07;
-  if (lng < 26.8) return lat > 40.03 + (lng - 26.18) * 0.74 - 0.06;
-  return lng < 29.0 && lat > 40.55;
-}
-
-function inEurope(c: Country, lng: number, lat: number): boolean {
-  if (!EUROPE.has(c.code)) return false;
+function inRegion(c: Country, lng: number): boolean {
+  if (!REGION.has(c.code)) return false;
   if (c.code === "RUS") return lng <= 60; // west of the Urals
   if (c.code === "KAZ") return lng < 51.5; // west of the Ural river
-  if (c.code === "TUR") return europeanTurkey(lng, lat);
-  if (c.code === "ESP") return lat > 35.95; // not Ceuta and Melilla
   return true;
 }
 
@@ -649,7 +647,13 @@ async function main() {
   const battleClasses = await subclasses("Q178561");
   const siegeClasses = await subclasses("Q188055");
   const navalClasses = await subclasses("Q1261499");
-  const ids = new Set([...(await itemIds("Q178561")), ...(await itemIds("Q188055"))]);
+  // Northern box first, then the southern one: batches of the first stay identical (and cached).
+  const ids = new Set([
+    ...(await itemIds("Q178561")),
+    ...(await itemIds("Q188055")),
+    ...(await itemIds("Q178561", BOX_SOUTH)),
+    ...(await itemIds("Q188055", BOX_SOUTH)),
+  ]);
   console.log(`   ${ids.size} items`);
 
   console.log("2. Details");
@@ -681,13 +685,13 @@ async function main() {
       r.wpCoords = { lat: c.lat, lng: c.lng! };
     }
     const c0 = r.coords[0] ?? r.wpCoords!;
-    if (c0.lat < 33 || c0.lat > 72 || c0.lng < -32 || c0.lng > 67) continue;
+    if (c0.lat < 15 || c0.lat > 72 || c0.lng < -32 || c0.lng > 67) continue;
     raw.set(q, r);
     added++;
   }
   console.log(`   +${added} battles found only through Wikipedia lists`);
 
-  console.log("4. Europe filter and records");
+  console.log("4. Region filter and records");
   const countries = loadCountries();
   const curated: Battle[] = readdirSync(path.join(ROOT, "data", "battles"))
     .filter((f) => f.endsWith(".json"))
@@ -695,7 +699,7 @@ async function main() {
   const curatedByTitle = new Map(curated.filter((b) => b.wikipedia).map((b) => [b.wikipedia!, b]));
   const curatedByQid = new Map(curated.filter((b) => b.wikidata).map((b) => [b.wikidata!, b]));
 
-  const drop = { noDate: 0, outOfRange: 0, notEurope: 0, excluded: 0, noLabel: 0, curated: 0, duplicate: 0 };
+  const drop = { noDate: 0, outOfRange: 0, notInRegion: 0, excluded: 0, noLabel: 0, curated: 0, duplicate: 0 };
   const recs: (ImportedBattle & { _norm: string })[] = [];
   const curatedQids: Record<string, string> = {};
 
@@ -725,11 +729,11 @@ async function main() {
     let atSea = false;
     if (!country) {
       const n = nearest(countries, c0.lng, c0.lat);
-      if (n.d > 900) { drop.notEurope++; continue; }
+      if (n.d > 900) { drop.notInRegion++; continue; }
       country = n.c;
       atSea = true;
     }
-    if (!inEurope(country, c0.lng, c0.lat)) { drop.notEurope++; continue; }
+    if (!inRegion(country, c0.lng)) { drop.notInRegion++; continue; }
 
     // Curated record for the same battle wins.
     const cur = (r.enwiki && curatedByTitle.get(r.enwiki)) || curatedByQid.get(r.qid) || curated.find((b) => b.id === KNOWN_DUPLICATES[name]);
@@ -850,10 +854,18 @@ async function main() {
     r.tier = r.sitelinks >= 12 || c >= 10000 ? 2 : 3;
   }
 
-  // Ids: "hastings-1066" style, unique across curated + imported.
+  // Ids: "hastings-1066" style, unique across curated + imported. A battle that
+  // was already imported keeps its id, so links to it never break.
   const taken = new Set(curated.map((b) => b.id));
+  const previous = new Map<string, string>();
+  if (existsSync(OUT)) for (const b of JSON.parse(readFileSync(OUT, "utf8")).battles as ImportedBattle[]) previous.set(b.wikidata, b.id);
   seen.sort((a, b) => a.date.start.localeCompare(b.date.start) || a.name.localeCompare(b.name));
   for (const r of seen) {
+    const old = previous.get(r.wikidata);
+    if (old && !taken.has(old)) { taken.add(old); r.id = old; }
+  }
+  for (const r of seen) {
+    if (r.id) continue;
     const year = r.date.start.slice(0, 4).replace(/^0+/, "");
     const base = slugify(r.name.replace(/\s*\(.*?\)\s*/g, " ").replace(/^Battle of (the )?/i, "").replace(new RegExp(`\\b${year}\\b`, "g"), "")).slice(0, 60).replace(/-$/, "") || r.wikidata.toLowerCase();
     let id = `${base}-${year}`;

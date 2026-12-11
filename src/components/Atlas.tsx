@@ -217,7 +217,7 @@ export default function Atlas() {
         </h1>
         <div className="gold-rule mt-4 w-48" />
         <p className="mt-3 hidden text-sm leading-relaxed text-mist sm:block">
-          Each star is a battle. The brightest changed borders, broke empires or cost the most lives.
+          Europe, North Africa and the Middle East. Each star is a battle; the brightest changed borders, broke empires or cost the most lives.
         </p>
       </motion.header>
 

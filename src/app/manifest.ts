@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Battles of Europe",
     short_name: "Battles",
-    description: "An interactive atlas of European battles, AD 100–1945.",
+    description: "An interactive atlas of battles in Europe, North Africa and the Middle East, AD 100–1945.",
     start_url: "/",
     display: "standalone",
     background_color: "#03050a",

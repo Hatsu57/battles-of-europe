@@ -1,6 +1,6 @@
 # Battles of Europe
 
-An interactive atlas of battles fought in Europe from AD 100 to 1945.
+An interactive atlas of battles fought in Europe, North Africa and the Middle East (Anatolia, the Levant, Egypt and Mesopotamia) from AD 100 to 1945.
 Each battle is a glowing star. Tier 1 (major) stars pulse; brightness within a tier
 follows casualties on a log scale.
 
@@ -10,7 +10,7 @@ follows casualties on a log scale.
 - **MapLibre GL 6** (WebGL) with **self-hosted Natural Earth** layers. No tile server and no API keys.
 - **Projection:** Lambert Azimuthal Equal-Area centred on 52°N 10°E (as in EPSG:3035).
   Geometry is pre-projected (`src/lib/projection.ts`) and drawn with MapLibre's planar
-  `identity` projection, so Europe keeps its true proportions from Iceland to the Urals.
+  `identity` projection, so the map keeps true relative areas from Iceland to the Urals and from Morocco to Mesopotamia.
 - **Framer Motion** for UI animation
 
 ## Scripts
@@ -43,7 +43,7 @@ Key rules:
 
 1. **Wikidata** (SPARQL): every item that is an instance of *battle* (Q178561) or *siege* (Q188055), or of a subclass of either, and has coordinates and a date between 100 and 1945. *Legendary battles* and *dogfights* are excluded.
 2. **Wikipedia cross-check**: the century lists (*List of battles before 301* … *1901–2000*) and about 30 per-war and per-country lists are read. Linked battles that Wikidata knows but step 1 missed are added: a missing date is taken from the list's year (and marked so), and missing coordinates from the article's `{{coord}}`.
-3. **Europe only**, using Natural Earth country polygons. This takes in Iceland, the British Isles, Scandinavia, Iberia (without Ceuta and Melilla), the Balkans, European Russia west of 60°E, Kazakhstan west of the Ural river, the Caucasus, Cyprus, and European Turkey (Thrace and Gallipoli). Points at sea are assigned to the nearest country.
+3. **The atlas region only**, using Natural Earth country polygons. This takes in all of Europe (European Russia west of 60°E, Kazakhstan west of the Ural river), the Caucasus, Cyprus, Turkey, the Levant (Syria, Lebanon, Israel, Palestine, Jordan), Iraq and Kuwait, Egypt and the Maghreb (Libya, Tunisia, Algeria, Morocco, Western Sahara). Iran and the Arabian peninsula are left out. Points at sea are assigned to the nearest country. A battle that was imported before keeps its id when the import is run again, so links do not break.
 4. **Dates**: the query service returns proleptic Gregorian dates. Items recorded in the Julian calendar before 15 Oct 1582 are converted back to Julian, to match the hand-written records.
 5. **Summary**: the opening paragraphs of the English Wikipedia article, reduced to plain text and attributed (CC BY-SA 4.0). When Wikidata and Wikipedia coordinates differ by more than 100 km, the location is flagged as uncertain.
 6. **Deduplication**: a battle that has a hand-written record (same article, same Wikidata item, or same name within a year and 60 km) is dropped. So are duplicates within the import.

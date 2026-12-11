@@ -13,4 +13,4 @@ function origin(): string {
 
 export const SITE_URL = origin();
 export const SITE_NAME = "Battles of Europe";
-export const SITE_TAGLINE = "An interactive atlas of European battles, AD 100–1945";
+export const SITE_TAGLINE = "An interactive atlas of battles in Europe, North Africa and the Middle East, AD 100–1945";

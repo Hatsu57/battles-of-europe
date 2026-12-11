@@ -27,8 +27,12 @@ async function geocode(query, bbox) {
   const key = `${query}|${bbox.join(",")}`;
   if (cache[key]) return cache[key];
   const url = `https://nominatim.openstreetmap.org/search?format=json&limit=1&accept-language=en&bounded=1&viewbox=${w - 0.3},${n + 0.3},${e + 0.3},${s - 0.3}&q=${encodeURIComponent(query)}`;
-  await sleep(1100); // Nominatim usage policy: at most one request a second
-  const res = await fetch(url, { headers: { "User-Agent": UA } });
+  let res;
+  for (let attempt = 0; ; attempt++) {
+    await sleep(1100 + attempt * 5000); // Nominatim usage policy: at most one request a second; back off when throttled
+    res = await fetch(url, { headers: { "User-Agent": UA } });
+    if (res.ok || attempt >= 5 || ![429, 503, 629].includes(res.status)) break;
+  }
   if (!res.ok) throw new Error(`Nominatim ${res.status} for ${query}`);
   const j = await res.json();
   if (!j.length) throw new Error(`Place not found: ${query}`);

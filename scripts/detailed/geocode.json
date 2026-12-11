@@ -1013,5 +1013,230 @@
   51.5383,
   12.9934,
   "Torgau, Nordsachsen, Saxony"
+ ],
+ "Daraa, Syria|35.78,32.6,36.15,32.98": [
+  32.6228,
+  36.1068,
+  "Dar'a, Dar'a Subdistrict, Dar'a District"
+ ],
+ "Nawa, Syria|35.78,32.6,36.15,32.98": [
+  32.8909,
+  36.0397,
+  "Nawa, Nawa Subdistrict, Izra District"
+ ],
+ "Tasil, Syria|35.78,32.6,36.15,32.98": [
+  32.8346,
+  35.9706,
+  "Tasil, Tasil Subdistrict, Izra District"
+ ],
+ "Muzayrib, Syria|35.78,32.6,36.15,32.98": [
+  32.6883,
+  36.0127,
+  "Mahattat al Muzayrib, طريق اليادودة, Western Suburb"
+ ],
+ "Saham al-Jawlan|35.78,32.6,36.15,32.98": [
+  32.8131,
+  35.9185,
+  "Saham al-Jawlan Dam Reservoir, Sahm al-Jolan, Ash-Shajara Subdistrict"
+ ],
+ "Tiberias|35.24,32.69,35.6,32.89": [
+  32.7939,
+  35.5329,
+  "Tiberias, Kinneret Subdistrict, North District"
+ ],
+ "Tzippori|35.24,32.69,35.6,32.89": [
+  32.7443,
+  35.2781,
+  "Zippori, Jezreel Valley Regional Council, Jezreel Subdistrict"
+ ],
+ "Tur'an|35.24,32.69,35.6,32.89": [
+  32.7769,
+  35.374,
+  "Turan, Jezreel Subdistrict, North District"
+ ],
+ "Kafr Kanna|35.24,32.69,35.6,32.89": [
+  32.746,
+  35.3398,
+  "Kafr Kanna, Jezreel Subdistrict, North District"
+ ],
+ "Kfar Kama|35.24,32.69,35.6,32.89": [
+  32.7211,
+  35.4408,
+  "Kfar Kama, Kinneret Subdistrict, North District"
+ ],
+ "Golani Junction|35.24,32.69,35.6,32.89": [
+  32.6364,
+  35.3385,
+  "Afula Junction East to South, Golani, Afula"
+ ],
+ "Herzliya|34.74,32.15,34.97,32.33": [
+  32.1656,
+  34.8469,
+  "Herzliya, Tel Aviv Subdistrict, Tel-Aviv District"
+ ],
+ "Ra'anana|34.74,32.15,34.97,32.33": [
+  32.186,
+  34.8678,
+  "Raanana, Petah Tikva Subdistrict, Center District"
+ ],
+ "Imbaba, Giza|31.05,29.95,31.35,30.2": [
+  30.0885,
+  31.2159,
+  "Imbaba, Warraq al Hadar, Aj Jiza"
+ ],
+ "Cairo, Egypt|31.05,29.95,31.35,30.2": [
+  30.0444,
+  31.2357,
+  "Cairo, Egypt"
+ ],
+ "Giza, Egypt|31.05,29.95,31.35,30.2": [
+  29.9871,
+  31.2118,
+  "Giza, Aj Jiza, 12524"
+ ],
+ "Abu Qir, Alexandria|30.02,31.28,30.24,31.42": [
+  31.3203,
+  30.0642,
+  "Abu Qir, Alexandria, 21913"
+ ],
+ "Abu Qir, Alexandria|30,31.25,30.22,31.4": [
+  31.3203,
+  30.0642,
+  "Abu Qir, Alexandria, 21913"
+ ],
+ "Beit She'an|35.24,32.45,35.56,32.66": [
+  32.4968,
+  35.4973,
+  "Beit Shean, Jezreel Subdistrict, North District"
+ ],
+ "Afula|35.24,32.45,35.56,32.66": [
+  32.6076,
+  35.2891,
+  "Afula, Jezreel Subdistrict, North District"
+ ],
+ "Ankara|32.74,39.9,33.2,40.27": [
+  39.9208,
+  32.854,
+  "Ankara, Çankaya, Ankara"
+ ],
+ "Çubuk, Ankara|32.74,39.9,33.2,40.27": [
+  40.2389,
+  33.0289,
+  "Çubuk, Ankara, Central Anatolia Region"
+ ],
+ "Pursaklar|32.74,39.9,33.2,40.27": [
+  40.0381,
+  32.8969,
+  "Pursaklar, Ankara, Central Anatolia Region"
+ ],
+ "Ksar El Kebir|-6.1,34.98,-5.84,35.15": [
+  34.9991,
+  -5.8998,
+  "Ksar el Kebir ⵍⵇⵚⵔ ⵍⴽⴱⵉⵔ القصر الكبير, Pachalik de Ksar El Kebir, Larache Province"
+ ],
+ "Haifa|34.6,31.85,36.25,32.95": [
+  32.8191,
+  34.9984,
+  "Haifa, Haifa Subdistrict, Haifa District"
+ ],
+ "Acre, Israel|34.6,31.85,36.25,32.95": [
+  32.9282,
+  35.0756,
+  "Acre, Acre Subdistrict, North District"
+ ],
+ "Nazareth|34.6,31.85,36.25,32.95": [
+  32.7066,
+  35.3048,
+  "Nazareth, Jezreel Subdistrict, North District"
+ ],
+ "Afula|34.6,31.85,36.25,32.95": [
+  32.6076,
+  35.2891,
+  "Afula, Jezreel Subdistrict, North District"
+ ],
+ "Beit She'an|34.6,31.85,36.25,32.95": [
+  32.4968,
+  35.4973,
+  "Beit Shean, Jezreel Subdistrict, North District"
+ ],
+ "Jenin|34.6,31.85,36.25,32.95": [
+  32.4621,
+  35.2976,
+  "Jenin, Area A, West Bank"
+ ],
+ "Tulkarm|34.6,31.85,36.25,32.95": [
+  32.3111,
+  35.0276,
+  "Tulkarm, Area A, West Bank"
+ ],
+ "Nablus|34.6,31.85,36.25,32.95": [
+  32.2277,
+  35.2352,
+  "Nablus, Area A, West Bank"
+ ],
+ "Jaffa|34.6,31.85,36.25,32.95": [
+  32.0443,
+  34.751,
+  "Jaffa, White City of Tel-Aviv, Tel-Aviv"
+ ],
+ "As-Salt|34.6,31.85,36.25,32.95": [
+  32.0391,
+  35.727,
+  "Al Salt, Al-Salt Sub-District, Salt Qasabah District"
+ ],
+ "Amman|34.6,31.85,36.25,32.95": [
+  31.9516,
+  35.924,
+  "Amman, Amman Sub-District, Amman Qasabah District"
+ ],
+ "Daraa, Syria|34.6,31.85,36.25,32.95": [
+  32.6228,
+  36.1068,
+  "Dar'a, Dar'a Subdistrict, Dar'a District"
+ ],
+ "Baghdad|44.25,32.2,46.5,33.4": [
+  33.3062,
+  44.3872,
+  "Baghdad, Green Zone Municipality, Zawra District"
+ ],
+ "Kut, Wasit|44.25,32.2,46.5,33.4": [
+  32.501,
+  45.8296,
+  "Al-Kut Central Subdistrict, Al-Kut District, Wasit Governorate"
+ ],
+ "Baghdad|44.2,32.2,46.5,33.45": [
+  33.3062,
+  44.3872,
+  "Baghdad, Green Zone Municipality, Zawra District"
+ ],
+ "Kut, Wasit|44.2,32.2,46.5,33.45": [
+  32.501,
+  45.8296,
+  "Al-Kut Central Subdistrict, Al-Kut District, Wasit Governorate"
+ ],
+ "Tobruk|23.4,31.45,25.25,32.2": [
+  32.0774,
+  23.96,
+  "Tobruk, Butnan, Libya"
+ ],
+ "Bardia, Libya|23.4,31.45,25.25,32.2": [
+  31.756,
+  25.0818,
+  "Bardia, Butnan, Libya"
+ ],
+ "Sollum|23.4,31.45,25.25,32.2": [
+  31.5516,
+  25.1542,
+  "As Sallum, Matruh, 51713"
+ ],
+ "El Alamein|28.55,30.35,29.15,31": [
+  30.8339,
+  28.9493,
+  "El Alamein, Matruh, Egypt"
+ ],
+ "El Alamein|28.5,30.48,29.1,30.98": [
+  30.8339,
+  28.9493,
+  "El Alamein, Matruh, Egypt"
  ]
 }

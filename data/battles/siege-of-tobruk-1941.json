@@ -1,0 +1,134 @@
+{
+  "id": "siege-of-tobruk-1941",
+  "name": "Siege of Tobruk",
+  "date": {
+    "start": "1941-04-10",
+    "end": "1941-11-27",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 32.076,
+    "lng": 23.96,
+    "place": "Tobruk, Cyrenaica",
+    "modernCountry": "Libya",
+    "confidence": "high"
+  },
+  "war": "Western Desert campaign (Second World War)",
+  "warId": "western-desert-campaign",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The garrison held the port for 231 days, denying Rommel the supply base he needed to invade Egypt.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "Australia",
+        "United Kingdom",
+        "British India",
+        "Poland",
+        "Czechoslovakia",
+        "New Zealand"
+      ]
+    },
+    "b": {
+      "name": "Axis",
+      "parties": [
+        "Germany",
+        "Italy"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Leslie Morshead"
+      },
+      {
+        "name": "Ronald Scobie"
+      }
+    ],
+    "b": [
+      {
+        "name": "Erwin Rommel"
+      },
+      {
+        "name": "Gastone Gambara"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 36000,
+      "kind": "troops",
+      "note": "Personnel inside Tobruk, about a third of them base units, refugees and prisoners.",
+      "confidence": "low"
+    },
+    "b": {
+      "note": "Not reliably stated.",
+      "confidence": "unknown"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 5989,
+      "kind": "total",
+      "confidence": "low"
+    },
+    "b": {
+      "low": 12296,
+      "kind": "total",
+      "note": "And 74–150 aircraft.",
+      "confidence": "low"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Allied victory"
+  },
+  "cause": "Rommel's first offensive drove the British out of Cyrenaica; Tobruk was held to deny him its port.",
+  "summary": "As Rommel's offensive swept east in April 1941, the 9th Australian Division under Morshead fell back into Tobruk and held its perimeter. German attacks at Easter and at the end of April broke into the defences but were stopped. British attempts to relieve the port, Operations Brevity in May and Battleaxe in June, failed. Supplied by sea, the garrison held on, the Australians being replaced by British, Polish and Czechoslovak troops from August. In November Operation Crusader drove back the Axis, and on 27 November the garrison broke out to link up with the Eighth Army at Ed Duda.",
+  "backstory": "In early 1941 British and Commonwealth forces had conquered Cyrenaica from the Italians. Rommel arrived with the Afrika Korps in February and attacked in late March, retaking most of Cyrenaica within two weeks.",
+  "phases": [
+    {
+      "title": "Investment and Easter battles",
+      "time": "April 1941",
+      "description": "Tobruk was cut off on 10–11 April. German tanks broke into the perimeter on 13–14 April and were driven out; Italian attacks followed."
+    },
+    {
+      "title": "The Salient and the relief attempts",
+      "time": "May–June 1941",
+      "description": "Axis attacks from 30 April took a salient around Ras el Medauar. Operations Brevity (May) and Battleaxe (June) failed to break through from Egypt."
+    },
+    {
+      "title": "Holding on and Crusader",
+      "time": "July–November 1941",
+      "description": "The garrison was rotated by sea. Operation Crusader began on 18 November; the garrison broke out on 21 November and linked up at Ed Duda on 27 November."
+    }
+  ],
+  "significance": "Tobruk's defence forced Rommel to halt at the Egyptian border and gave the British time to build up the Eighth Army. The port fell to the Axis in June 1942, after the Battle of Gazala.",
+  "sources": [
+    {
+      "title": "The Mediterranean and Middle East, vols. II–III (Official History)",
+      "author": "I. S. O. Playfair et al.",
+      "year": 1956,
+      "type": "secondary"
+    },
+    {
+      "title": "Tobruk",
+      "author": "Peter FitzSimons",
+      "year": 2006,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Tobruk",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Tobruk",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "low"
+  },
+  "wikidata": "Q611089",
+  "wikipedia": "Siege of Tobruk"
+}

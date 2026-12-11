@@ -1,0 +1,152 @@
+{
+  "id": "hattin-1187",
+  "name": "Battle of Hattin",
+  "altNames": [
+    "Battle of the Horns of Hattin"
+  ],
+  "date": {
+    "start": "1187-07-03",
+    "end": "1187-07-04",
+    "precision": "day",
+    "note": "The decisive fighting was on 4 July."
+  },
+  "location": {
+    "lat": 32.8036,
+    "lng": 35.4447,
+    "place": "Horns of Hattin, Galilee",
+    "modernCountry": "Israel",
+    "confidence": "high"
+  },
+  "war": "Crusades",
+  "warId": "crusades",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed the field army of the Kingdom of Jerusalem; Saladin took Jerusalem three months later, which led to the Third Crusade.",
+  "belligerents": {
+    "a": {
+      "name": "Ayyubid Sultanate",
+      "parties": [
+        "Ayyubid Sultanate"
+      ]
+    },
+    "b": {
+      "name": "Crusader states",
+      "parties": [
+        "Kingdom of Jerusalem",
+        "County of Tripoli",
+        "Knights Templar",
+        "Knights Hospitaller",
+        "Principality of Antioch"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Saladin"
+      },
+      {
+        "name": "Taqi al-Din (al-Muzaffar Umar)"
+      },
+      {
+        "name": "Gökböri"
+      }
+    ],
+    "b": [
+      {
+        "name": "Guy of Lusignan",
+        "fate": "captured"
+      },
+      {
+        "name": "Raymond III of Tripoli"
+      },
+      {
+        "name": "Raynald of Châtillon",
+        "fate": "executed"
+      },
+      {
+        "name": "Gerard de Ridefort",
+        "fate": "captured"
+      },
+      {
+        "name": "Balian of Ibelin"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 20000,
+      "high": 40000,
+      "kind": "troops",
+      "note": "Modern estimates, including about 12,000 regular cavalry.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 18000,
+      "high": 20000,
+      "kind": "troops",
+      "note": "Modern estimates: about 1,200 knights, 3,000 men-at-arms, 500 turcopoles and 15,000 infantry.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "note": "Described as light.",
+      "confidence": "unknown"
+    },
+    "b": {
+      "note": "Most of the army was killed or captured. About 200 captured Templars and Hospitallers were executed after the battle, and many prisoners were sold as slaves.",
+      "confidence": "unknown"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Ayyubid victory"
+  },
+  "cause": "Saladin invaded the Kingdom of Jerusalem and besieged Tiberias to draw the Crusader army into battle.",
+  "summary": "King Guy led the Crusader army from the springs of Sepphoris to relieve Tiberias. Harassed by Saladin's archers all day in the summer heat, it could not reach water and camped on a dry plateau. In the morning smoke from fires set by the Ayyubids blew over the exhausted army. Raymond of Tripoli's division charged and broke out; the infantry fled up the twin hill of the Horns of Hattin; the remaining knights were surrounded, and King Guy and the True Cross were captured.",
+  "backstory": "Saladin had united Egypt and Syria under his rule. After Raynald of Châtillon attacked Muslim caravans in breach of a truce, Saladin assembled his largest army on the Golan Heights, crossed the Jordan on 30 June 1187 and attacked Tiberias, where Raymond's wife Eschiva held the citadel.",
+  "phases": [
+    {
+      "title": "Siege of Tiberias",
+      "time": "2 July",
+      "description": "Saladin took the town of Tiberias and besieged the citadel. In the night the Crusader council at Sepphoris decided to march to its relief."
+    },
+    {
+      "title": "The waterless march",
+      "time": "3 July",
+      "description": "The army marched east under constant attack, passed the springs of Turan, then turned towards the springs of Hattin. Cut off from water, it camped on the plateau."
+    },
+    {
+      "title": "The Horns of Hattin",
+      "time": "4 July",
+      "description": "Raymond's charge broke through and escaped. The infantry fled onto the Horns; the knights made repeated charges until the king's tent fell."
+    }
+  ],
+  "significance": "Within months Saladin took Acre, most of the coastal cities and Ascalon. Jerusalem surrendered on 2 October 1187; only Tyre held out. The loss of Jerusalem launched the Third Crusade (1189–1192).",
+  "sources": [
+    {
+      "title": "Hattin",
+      "author": "John France",
+      "year": 2015,
+      "type": "secondary"
+    },
+    {
+      "title": "Crusading Warfare 1097–1193",
+      "author": "R. C. Smail",
+      "year": 1956,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Hattin",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikidata": "Q233568",
+  "wikipedia": "Battle of Hattin"
+}

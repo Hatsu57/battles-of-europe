@@ -1,0 +1,147 @@
+{
+  "id": "alcacer-quibir-1578",
+  "name": "Battle of Alcácer Quibir",
+  "altNames": [
+    "Battle of the Three Kings",
+    "Battle of Wadi al-Makhazin"
+  ],
+  "date": {
+    "start": "1578-08-04",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 35.07,
+    "lng": -5.97,
+    "place": "Near Ksar el-Kebir (Alcácer Quibir), by the Loukkos river",
+    "modernCountry": "Morocco",
+    "confidence": "low",
+    "note": "North of Ksar el-Kebir, near where the Wadi al-Makhazin joins the Loukkos; the exact site is approximate."
+  },
+  "war": "Portuguese–Moroccan wars",
+  "warId": "portuguese-moroccan-wars",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "King Sebastian died without an heir, which led to the union of the crowns of Portugal and Spain in 1580.",
+  "belligerents": {
+    "a": {
+      "name": "Saadi Morocco",
+      "parties": [
+        "Saadi Sultanate",
+        "Ottoman auxiliaries"
+      ]
+    },
+    "b": {
+      "name": "Portugal and allies",
+      "parties": [
+        "Kingdom of Portugal",
+        "Supporters of Abu Abdallah Mohammed II",
+        "Castilian, German, Flemish and Italian volunteers and mercenaries"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Abd al-Malik I"
+      },
+      {
+        "name": "Ahmad al-Mansur"
+      }
+    ],
+    "b": [
+      {
+        "name": "Sebastian I of Portugal",
+        "fate": "killed"
+      },
+      {
+        "name": "Abu Abdallah Mohammed II",
+        "fate": "killed"
+      },
+      {
+        "name": "Thomas Stukley",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 60000,
+      "high": 100000,
+      "kind": "troops",
+      "note": "Modern estimates, including about 12,000 cavalry; 34 guns.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 23000,
+      "kind": "troops",
+      "note": "Including about 6,000 Moroccan allies of Abu Abdallah, 3,000 German and Flemish mercenaries, 2,000 Castilians and 600 Italians; 40 guns.",
+      "confidence": "medium"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 1500,
+      "high": 7000,
+      "kind": "killed",
+      "note": "Spanish sources give 1,500; Portuguese sources 7,000.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 8000,
+      "high": 12000,
+      "kind": "killed",
+      "note": "About 8,000 killed and 15,000 captured (McAlister); Spanish sources give 12,000 killed.",
+      "confidence": "disputed"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Moroccan victory"
+  },
+  "cause": "King Sebastian invaded Morocco to restore the deposed sultan Abu Abdallah Mohammed II against his uncle Abd al-Malik.",
+  "summary": "Sebastian's army landed at Arzila and marched inland. Near Ksar el-Kebir it met a much larger Moroccan army under Abd al-Malik, who was gravely ill and directed the battle from a litter. After an exchange of artillery and musket fire, the Moroccan cavalry enveloped the Portuguese army; its flanks gave way and the centre broke. After about four hours all three kings were dead: Sebastian disappeared in a last charge, Abu Abdallah drowned fleeing across the river, and Abd al-Malik died of his illness during the battle.",
+  "backstory": "Abd al-Malik had taken the Moroccan throne from his nephew Abu Abdallah in 1576 with Ottoman help. The young King Sebastian of Portugal, eager for a crusade in North Africa, agreed to restore Abu Abdallah. He sailed from Lagos on 24 June 1578 with about 500 ships.",
+  "phases": [
+    {
+      "title": "Invasion",
+      "time": "June–August 1578",
+      "description": "The Portuguese landed at Arzila, where Abu Abdallah joined them, and marched inland instead of following the coast to Larache. The armies camped on opposite sides of the Loukkos near Ksar el-Kebir."
+    },
+    {
+      "title": "Envelopment",
+      "time": "4 August, morning",
+      "description": "The Moroccans advanced on a broad front with cavalry on both wings and encircled the Portuguese army after an exchange of fire."
+    },
+    {
+      "title": "Battle of the Three Kings",
+      "time": "4 August",
+      "description": "The Portuguese flanks gave way and the centre broke. Sebastian, Abu Abdallah and Abd al-Malik all died."
+    }
+  ],
+  "significance": "Abd al-Malik was succeeded by his brother Ahmad al-Mansur, whose reign was enriched by the ransoms of captured Portuguese nobles. Sebastian's death without an heir ended the Aviz dynasty; in 1580 Philip II of Spain took the Portuguese throne, beginning sixty years of union.",
+  "sources": [
+    {
+      "title": "A History of the Maghrib in the Islamic Period",
+      "author": "Jamil M. Abun-Nasr",
+      "year": 1987,
+      "type": "secondary"
+    },
+    {
+      "title": "A Global Chronology of Conflict",
+      "author": "Spencer C. Tucker",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Alcácer Quibir",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikidata": "Q1121532",
+  "wikipedia": "Battle of Alcácer Quibir"
+}

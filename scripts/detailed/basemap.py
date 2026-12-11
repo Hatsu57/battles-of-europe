@@ -166,7 +166,7 @@ def rivers(p, min_len):
         print("  overpass: rivers…")
         body = urllib.parse.urlencode({"data": q}).encode()
         raw = None
-        for server in ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"):
+        for server in ("https://overpass.private.coffee/api/interpreter", "https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"):
             try:
                 raw = fetch(server, data=body, tries=2)
                 json.loads(raw)["elements"]
@@ -261,8 +261,52 @@ def build(battle_id):
                 dr.polygon([(x * PX, y * PX) for x, y in i.coords], fill=255 - val)
     if land_c is not None:
         fill(land_c, 255)
+    # On small maps Natural Earth's coastline can be a kilometre out. Within a few km of it,
+    # let the elevation data (which includes bathymetry, so the sea is below 0 m) decide what is land.
+    # Further inland Natural Earth still rules, so depressions below sea level are not flooded.
+    km_per_unit = (p.e - p.w) * 111.32 * math.cos(math.radians((p.s + p.n) / 2)) / W
+    dem_coast = m.get("relief", {}).get("demCoast", (p.e - p.w) < 2.0) and land_c is not None and not land_c.is_empty
+    if dem_coast:
+        band = Image.new("L", (W * PX, p.H * PX), 0)
+        bd = ImageDraw.Draw(band)
+        bgeom = land_c.boundary.buffer(4 / km_per_unit)
+        for g in (list(bgeom.geoms) if hasattr(bgeom, "geoms") else [bgeom]):
+            bd.polygon([(x * PX, y * PX) for x, y in g.exterior.coords], fill=255)
+            for i in g.interiors:
+                bd.polygon([(x * PX, y * PX) for x, y in i.coords], fill=0)
+        inband = np.asarray(band) > 127
+        ne = np.asarray(mask) > 127
+        # Smooth the DEM shoreline: the tiles are noisy right at the water's edge.
+        demland = Image.fromarray(((dem > 0) * 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(9)).filter(ImageFilter.GaussianBlur(12))
+        landarr = np.where(inband, np.asarray(demland) > 127, ne)
+        mask = Image.fromarray((landarr * 255).astype(np.uint8))
+        dr = ImageDraw.Draw(mask)
     if lakes_c is not None:
         fill(lakes_c, 0)
+        if dem_coast:
+            # Fit lake shores to the DEM too: the water surface is flat, so take its level from the lake's core.
+            lk = Image.new("L", (W * PX, p.H * PX), 0)
+            ld = ImageDraw.Draw(lk)
+            core = lakes_c.buffer(-1 / km_per_unit)
+            for g in (list(core.geoms) if hasattr(core, "geoms") else [core]):
+                if g.geom_type == "Polygon" and not g.is_empty:
+                    ld.polygon([(x * PX, y * PX) for x, y in g.exterior.coords], fill=255)
+            corearr = np.asarray(lk) > 127
+            if corearr.sum() > 50:
+                level = np.percentile(dem[corearr], 60)
+                lb = Image.new("L", (W * PX, p.H * PX), 0)
+                lbd = ImageDraw.Draw(lb)
+                lband = lakes_c.boundary.buffer(2.5 / km_per_unit)
+                for g in (list(lband.geoms) if hasattr(lband, "geoms") else [lband]):
+                    lbd.polygon([(x * PX, y * PX) for x, y in g.exterior.coords], fill=255)
+                    for i in g.interiors:
+                        lbd.polygon([(x * PX, y * PX) for x, y in i.coords], fill=0)
+                lbarr = np.asarray(lb) > 127
+                water = Image.fromarray(((dem <= level + 1.5) * 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(7))
+                cur = np.asarray(mask) > 127
+                newland = np.where(lbarr, ~(np.asarray(water) > 127), cur)
+                mask = Image.fromarray((newland * 255).astype(np.uint8))
+                lakes_c = None  # the raster now carries the lake outline
     landmask = np.asarray(mask.filter(ImageFilter.GaussianBlur(0.8)), dtype=np.float64) / 255
 
     # Colour: deep navy lowlands rising to slate on high ground, lit by the hillshade.
@@ -277,14 +321,16 @@ def build(battle_id):
 
     min_len = m.get("relief", {}).get("riverMinLength", 40)
     rv, river_source = rivers(p, min_len)
+    if river_source == "ne" and (p.e - p.w) < 1.0 and not m.get("relief", {}).get("keepNeRivers"):
+        rv = []  # Natural Earth river lines are too coarse for a battlefield-scale map
     big = sorted({n for n, total, _ in rv if total > 260})
     base_json = {
         "h": p.H,
         "riverSource": river_source,
         "rivers": path_lines([l for n, total, l in rv if total <= 260]),
         "majorRivers": path_lines([l for n, total, l in rv if total > 260]),
-        "coast": path_polys(land_c.intersection(box(0, 0, W, p.H))) if land_c is not None else "",
-        "lakes": path_polys(lakes_c) if lakes_c is not None else "",
+        "coast": "" if dem_coast else path_polys(land_c.intersection(box(0, 0, W, p.H))) if land_c is not None else "",
+        "lakes": path_polys(lakes_c) if lakes_c is not None else "",  # None when fitted to the DEM
     }
     json.dump(base_json, open(os.path.join(out, "base.json"), "w"), separators=(",", ":"))
     size = os.path.getsize(os.path.join(out, "relief.webp")) // 1024

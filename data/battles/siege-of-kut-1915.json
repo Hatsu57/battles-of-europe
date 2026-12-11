@@ -1,0 +1,151 @@
+{
+  "id": "siege-of-kut-1915",
+  "name": "Siege of Kut",
+  "altNames": [
+    "Siege of Kut al-Amara"
+  ],
+  "date": {
+    "start": "1915-12-07",
+    "end": "1916-04-29",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 32.505,
+    "lng": 45.825,
+    "place": "Kut al-Amara, on the Tigris",
+    "modernCountry": "Iraq",
+    "confidence": "high"
+  },
+  "war": "Mesopotamian campaign (First World War)",
+  "warId": "mesopotamian-campaign",
+  "type": "siege",
+  "tier": 1,
+  "tierReason": "The surrender of some 13,000 British and Indian troops was one of the heaviest British defeats of the First World War.",
+  "belligerents": {
+    "a": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire",
+        "German advisers"
+      ]
+    },
+    "b": {
+      "name": "British Empire",
+      "parties": [
+        "United Kingdom",
+        "British India"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Nureddin Pasha"
+      },
+      {
+        "name": "Colmar von der Goltz"
+      },
+      {
+        "name": "Halil (Kut) Pasha"
+      }
+    ],
+    "b": [
+      {
+        "name": "Charles Townshend",
+        "fate": "captured"
+      },
+      {
+        "name": "Fenton Aylmer"
+      },
+      {
+        "name": "George Gorringe"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 25000,
+      "high": 80000,
+      "kind": "troops",
+      "note": "Estimates for the forces besieging Kut and blocking the relief.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 25000,
+      "high": 45000,
+      "kind": "troops",
+      "note": "Including over 13,000 besieged in Kut; the rest in the relief force.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 10000,
+      "kind": "killed-wounded",
+      "note": "As given by Wikipedia; an estimate.",
+      "confidence": "low"
+    },
+    "b": {
+      "low": 13164,
+      "kind": "total",
+      "note": "Prisoners taken at Kut, including 6 generals. The relief forces lost about 30,000 killed and wounded.",
+      "confidence": "medium"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Ottoman victory"
+  },
+  "cause": "After being checked at Ctesiphon, Townshend's division retreated to Kut and decided to hold it until relieved.",
+  "summary": "Townshend's 6th (Poona) Division, falling back from its failed attempt on Baghdad, dug in at Kut in a loop of the Tigris in early December 1915. Ottoman forces surrounded it and blocked the river downstream. Three relief attempts, at Sheikh Sa'ad and the Wadi in January, at the Dujaila redoubt in March and at Sannaiyat in April, failed with heavy losses. After 147 days, with food exhausted, Townshend surrendered on 29 April 1916.",
+  "backstory": "British and Indian troops landed in Mesopotamia in November 1914 to protect the oil of the Persian Gulf. Encouraged by early success, Townshend advanced up the Tigris towards Baghdad, but was checked at Ctesiphon on 22–25 November 1915 and retreated.",
+  "phases": [
+    {
+      "title": "Retreat to Kut",
+      "time": "November–December 1915",
+      "description": "After Ctesiphon, Townshend fell back to Kut, which he reached about 3 December. On 7 December Ottoman forces closed the ring; his cavalry escaped south."
+    },
+    {
+      "title": "Relief attempts",
+      "time": "January–March 1916",
+      "description": "Aylmer's relief force fought at Sheikh Sa'ad, the Wadi and Hanna in January, and failed at the Dujaila redoubt on 8 March with about 4,000 casualties."
+    },
+    {
+      "title": "Surrender",
+      "time": "April 1916",
+      "description": "Gorringe's attacks took Fallahiya and Bait Isa but failed at Sannaiyat on 22 April. Aircraft dropped supplies; an offer of money for the garrison was refused. Townshend surrendered on 29 April."
+    }
+  ],
+  "significance": "Many of the prisoners died on the march into Anatolia and in captivity. The defeat led to a reorganisation of the campaign; British forces retook Kut in February 1917 and took Baghdad on 11 March 1917.",
+  "sources": [
+    {
+      "title": "The First Iraq War, 1914–1918: Britain's Mesopotamian Campaign",
+      "author": "A. J. Barker",
+      "year": 2009,
+      "type": "secondary"
+    },
+    {
+      "title": "The British Army in Mesopotamia, 1914–1918",
+      "author": "Paul Knight",
+      "year": 2013,
+      "type": "secondary"
+    },
+    {
+      "title": "The Ottoman Army and the First World War",
+      "author": "Mesut Uyar",
+      "year": 2020,
+      "type": "secondary"
+    },
+    {
+      "title": "Siege of Kut",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Kut",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikidata": "Q815166",
+  "wikipedia": "Siege of Kut"
+}

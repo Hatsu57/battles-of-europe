@@ -1,0 +1,132 @@
+{
+  "id": "ain-jalut-1260",
+  "name": "Battle of Ain Jalut",
+  "date": {
+    "start": "1260-09-03",
+    "precision": "day",
+    "note": "26 Ramadan 658 AH."
+  },
+  "location": {
+    "lat": 32.551,
+    "lng": 35.357,
+    "place": "Ain Jalut (Ma'ayan Harod), Jezreel Valley",
+    "modernCountry": "Israel",
+    "confidence": "medium"
+  },
+  "war": "Mongol invasions of the Levant",
+  "warId": "mongol-invasions-of-the-levant",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "The first decisive defeat of a Mongol army in the Levant; it stopped the Mongol advance towards Egypt.",
+  "belligerents": {
+    "a": {
+      "name": "Mamluk Sultanate",
+      "parties": [
+        "Mamluk Sultanate"
+      ]
+    },
+    "b": {
+      "name": "Mongol Ilkhanate",
+      "parties": [
+        "Ilkhanate",
+        "Kingdom of Georgia",
+        "Armenian Kingdom of Cilicia"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Qutuz"
+      },
+      {
+        "name": "Baybars"
+      }
+    ],
+    "b": [
+      {
+        "name": "Kitbuqa",
+        "fate": "executed"
+      },
+      {
+        "name": "al-Ashraf Musa of Homs"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 15000,
+      "high": 20000,
+      "kind": "troops",
+      "note": "Modern estimates.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 10000,
+      "high": 20000,
+      "kind": "troops",
+      "note": "Modern estimates; Hulagu had withdrawn most of the Mongol army from Syria.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "note": "No reliable figures.",
+      "confidence": "unknown"
+    },
+    "b": {
+      "note": "Heavy; Kitbuqa was killed.",
+      "confidence": "unknown"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Mamluk victory"
+  },
+  "cause": "After sacking Baghdad and taking Damascus, the Mongols demanded Egypt's submission; Sultan Qutuz marched north to meet them.",
+  "summary": "Qutuz's vanguard under Baybars drew the Mongol army on with hit-and-run attacks and a feigned retreat, towards the main Mamluk army waiting in the hills around the spring of Ain Jalut. The Mongols attacked fiercely and nearly broke the Mamluk left, but Qutuz rallied his men and led a charge. The Mongols broke and fled towards Bisan (Beit She'an), where they were beaten again. Kitbuqa was killed.",
+  "backstory": "In 1258 the Mongols under Hulagu sacked Baghdad, and in 1260 they took Aleppo and Damascus. When news of the Great Khan Möngke's death came, Hulagu withdrew most of his army east, leaving Kitbuqa with a smaller force. Qutuz, who had seized power in Egypt, killed the Mongol envoys and marched north, crossing Frankish territory with the Crusaders' agreement.",
+  "phases": [
+    {
+      "title": "The approach",
+      "time": "July–September 1260",
+      "description": "Qutuz left Cairo on 26 July; Baybars drove the Mongol outposts from Gaza. The Mamluk army passed by Acre and moved inland; Kitbuqa came south to meet it."
+    },
+    {
+      "title": "Bait and ambush",
+      "time": "3 September, morning",
+      "description": "Baybars's vanguard skirmished with the Mongols, then feigned a retreat towards the hills where the main army waited."
+    },
+    {
+      "title": "Qutuz's charge",
+      "time": "3 September",
+      "description": "The Mongol attack nearly broke the Mamluk left. Qutuz rallied his troops and charged; the Mongols fled towards Bisan and were beaten again."
+    }
+  ],
+  "significance": "The Mamluks retook Damascus five days later and Aleppo within a month. On the way back to Egypt Qutuz was assassinated, and Baybars became sultan. The Mamluk Sultanate ruled Egypt and Syria for another two and a half centuries.",
+  "sources": [
+    {
+      "title": "The Lion of Egypt: Sultan Baybars I and the Near East in the Thirteenth Century",
+      "author": "Peter Thorau",
+      "year": 1992,
+      "type": "secondary"
+    },
+    {
+      "title": "Mongols and Mamluks: The Mamluk-Ilkhanid War, 1260–1281",
+      "author": "Reuven Amitai-Preiss",
+      "year": 1995,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Ain Jalut",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikidata": "Q244356",
+  "wikipedia": "Battle of Ain Jalut"
+}

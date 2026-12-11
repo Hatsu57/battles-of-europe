@@ -1,0 +1,143 @@
+{
+  "id": "ankara-1402",
+  "name": "Battle of Ankara",
+  "altNames": [
+    "Battle of Angora"
+  ],
+  "date": {
+    "start": "1402-07-28",
+    "precision": "day",
+    "note": "Some sources give 20 July 1402."
+  },
+  "location": {
+    "lat": 40.1,
+    "lng": 32.95,
+    "place": "Çubuk plain, north-east of Ankara",
+    "modernCountry": "Turkey",
+    "confidence": "low",
+    "note": "On the Çubuk plain north-east of Ankara; the exact site is not certain."
+  },
+  "war": "Timurid–Ottoman war",
+  "warId": "timurid-ottoman-war",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Sultan Bayezid I was captured and the Ottoman state nearly collapsed into a decade of civil war.",
+  "belligerents": {
+    "a": {
+      "name": "Timurid Empire",
+      "parties": [
+        "Timurid Empire"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire",
+        "Moravian Serbia",
+        "Anatolian beyliks"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Timur"
+      },
+      {
+        "name": "Shah Rukh"
+      },
+      {
+        "name": "Miran Shah"
+      },
+      {
+        "name": "Muhammad Sultan Mirza"
+      }
+    ],
+    "b": [
+      {
+        "name": "Bayezid I",
+        "fate": "captured"
+      },
+      {
+        "name": "Süleyman Çelebi"
+      },
+      {
+        "name": "Mehmed Çelebi"
+      },
+      {
+        "name": "Stefan Lazarević"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 140000,
+      "kind": "troops",
+      "note": "One modern estimate (Nicolle); mostly cavalry, with war elephants.",
+      "confidence": "low"
+    },
+    "b": {
+      "low": 85000,
+      "high": 120000,
+      "kind": "troops",
+      "note": "Modern estimates.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "total": {
+      "note": "Estimates range from 15,000 to 50,000 dead; how they divide between the armies is not clear.",
+      "confidence": "unknown"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Timurid victory"
+  },
+  "cause": "Timur and Bayezid, the two most powerful rulers of the Muslim world, clashed over eastern Anatolia and over princes each had given refuge to.",
+  "summary": "Bayezid marched east to fight Timur, but Timur slipped round him and camped near Ankara, on ground the Ottomans had left, with its water. The Ottoman army came back tired and thirsty. Timur's horse archers broke its attacks; Tatar and Anatolian contingents went over to Timur. Stefan Lazarević's Serbian knights fought their way through the Timurid ranks and saved one of Bayezid's sons, but Bayezid stayed on a hill with his Janissaries until the end. He fled with a few hundred horsemen and was captured.",
+  "backstory": "In the 1390s Bayezid I had expanded Ottoman rule in the Balkans and Anatolia and was blockading Constantinople. Timur had conquered Persia and much of Central Asia. Insulting letters passed between them. In 1402 Timur invaded Anatolia, and Bayezid broke off the blockade of Constantinople to meet him.",
+  "phases": [
+    {
+      "title": "Manoeuvre",
+      "time": "July 1402",
+      "description": "Bayezid marched east on the offensive. Timur marched south-west behind him and camped near Ankara, using the Ottomans' abandoned camp and water; he dammed and diverted the Çubuk stream."
+    },
+    {
+      "title": "The battle",
+      "time": "28 July",
+      "description": "The exhausted Ottoman army attacked and was met by Timur's horse archers. Contingents from the Anatolian beyliks and Tatars changed sides; the Serbian knights cut their way through."
+    },
+    {
+      "title": "Bayezid's capture",
+      "time": "Evening",
+      "description": "Bayezid held out on a hill with his Janissaries, then escaped into the mountains with a few hundred horsemen, where he was surrounded and captured."
+    }
+  ],
+  "significance": "Bayezid died in captivity in 1403, the only Ottoman sultan ever captured in person. Timur restored the Anatolian beyliks, and Bayezid's sons fought a civil war until 1413. Constantinople's fall was delayed by half a century.",
+  "sources": [
+    {
+      "title": "Armies of the Ottoman Turks 1300–1774",
+      "author": "David Nicolle",
+      "year": 1983,
+      "type": "secondary"
+    },
+    {
+      "title": "A Global Chronology of Conflict",
+      "author": "Spencer C. Tucker",
+      "year": 2010,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Ankara",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ankara",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikidata": "Q209387",
+  "wikipedia": "Battle of Ankara"
+}

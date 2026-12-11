@@ -1,0 +1,153 @@
+{
+  "id": "second-battle-of-el-alamein-1942",
+  "name": "Second Battle of El Alamein",
+  "date": {
+    "start": "1942-10-23",
+    "end": "1942-11-04",
+    "precision": "day",
+    "note": "The pursuit continued until 11 November."
+  },
+  "location": {
+    "lat": 30.83,
+    "lng": 28.95,
+    "place": "El Alamein, Egypt",
+    "modernCountry": "Egypt",
+    "confidence": "high"
+  },
+  "war": "Western Desert campaign (Second World War)",
+  "warId": "western-desert-campaign",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Ended the Axis threat to Egypt and the Suez Canal and began the Axis retreat from North Africa.",
+  "belligerents": {
+    "a": {
+      "name": "Allies",
+      "parties": [
+        "United Kingdom",
+        "Australia",
+        "New Zealand",
+        "South Africa",
+        "British India",
+        "Free France",
+        "Greece"
+      ]
+    },
+    "b": {
+      "name": "Axis",
+      "parties": [
+        "Germany",
+        "Italy"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Bernard Montgomery"
+      },
+      {
+        "name": "Harold Alexander"
+      },
+      {
+        "name": "Oliver Leese"
+      },
+      {
+        "name": "Herbert Lumsden"
+      },
+      {
+        "name": "Brian Horrocks"
+      }
+    ],
+    "b": [
+      {
+        "name": "Erwin Rommel"
+      },
+      {
+        "name": "Georg Stumme"
+      },
+      {
+        "name": "Wilhelm von Thoma",
+        "fate": "captured"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 195000,
+      "kind": "troops",
+      "note": "With 1,029 tanks and about 900 guns.",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 116000,
+      "kind": "troops",
+      "note": "With 547 tanks and 552 guns.",
+      "confidence": "medium"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 13560,
+      "kind": "total",
+      "note": "And 332–500 tanks, many later repaired.",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 41800,
+      "high": 73000,
+      "kind": "total",
+      "note": "Estimates, including some 30,000 or more prisoners; about 500 tanks lost.",
+      "confidence": "disputed"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Allied victory"
+  },
+  "cause": "Montgomery's Eighth Army attacked the Axis line between the sea and the Qattara Depression, which could not be outflanked.",
+  "summary": "The battle opened on the night of 23 October with a barrage from nearly a thousand guns. XXX Corps' infantry cleared corridors through deep minefields, but the armour could not break out, and days of attrition followed around Kidney Ridge and on the coast, where the 9th Australian Division drew in Rommel's reserves. On 2 November Operation Supercharge broke through near Tel el Aqqaqir. With few tanks left, Rommel retreated on 4 November, in spite of Hitler's order to stand.",
+  "backstory": "In the summer of 1942 Rommel had taken Tobruk and advanced into Egypt, but was stopped in July at the First Battle of El Alamein and again at Alam el Halfa in early September. Montgomery, who took command in August, built up a large superiority in men, tanks and guns.",
+  "phases": [
+    {
+      "title": "Lightfoot",
+      "time": "23–25 October",
+      "description": "XXX Corps' infantry attacked through the minefields at night; X Corps' armour followed but could not get clear of the minefields. XIII Corps attacked in the south to hold Axis forces there."
+    },
+    {
+      "title": "The dogfight",
+      "time": "26 October–1 November",
+      "description": "Rommel returned and counter-attacked, including at Snipe on 27 October. The 9th Australian Division's attacks in the north drew in German reserves."
+    },
+    {
+      "title": "Supercharge and retreat",
+      "time": "2–4 November",
+      "description": "The New Zealand Division's attack, with the 9th Armoured Brigade, broke the line; the Axis armour was worn down near Tel el Aqqaqir. Rommel retreated on 4 November."
+    }
+  ],
+  "significance": "The Axis were driven out of Egypt and Libya to Tunisia. Four days after the battle ended, Anglo-American forces landed in Morocco and Algeria (Operation Torch); in May 1943 the Axis armies in Tunisia surrendered.",
+  "sources": [
+    {
+      "title": "The Mediterranean and Middle East, vol. IV (Official History)",
+      "author": "I. S. O. Playfair et al.",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Pendulum of War: The Three Battles of El Alamein",
+      "author": "Niall Barr",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Second Battle of El Alamein",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "medium"
+  },
+  "wikidata": "Q153376",
+  "wikipedia": "Second Battle of El Alamein"
+}

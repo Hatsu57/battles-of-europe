@@ -1,0 +1,156 @@
+{
+  "id": "megiddo-1918",
+  "name": "Battle of Megiddo",
+  "date": {
+    "start": "1918-09-19",
+    "end": "1918-09-25",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 32.585,
+    "lng": 35.184,
+    "place": "Northern Palestine and the Jordan valley; named after ancient Megiddo",
+    "modernCountry": "Israel",
+    "confidence": "medium",
+    "note": "The point marks Megiddo; the fighting spread from the coastal plain to the Jordan and beyond."
+  },
+  "war": "Sinai and Palestine campaign (First World War)",
+  "warId": "sinai-and-palestine-campaign",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Destroyed three Ottoman armies in a week; Damascus fell soon after and the Ottoman Empire left the war.",
+  "belligerents": {
+    "a": {
+      "name": "British Empire and allies",
+      "parties": [
+        "British Empire",
+        "Hejaz (Arab Northern Army)",
+        "France"
+      ]
+    },
+    "b": {
+      "name": "Ottoman Empire",
+      "parties": [
+        "Ottoman Empire",
+        "German Empire"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Edmund Allenby"
+      },
+      {
+        "name": "Edward Bulfin"
+      },
+      {
+        "name": "Philip Chetwode"
+      },
+      {
+        "name": "Harry Chauvel"
+      },
+      {
+        "name": "Faisal bin Hussein"
+      }
+    ],
+    "b": [
+      {
+        "name": "Otto Liman von Sanders"
+      },
+      {
+        "name": "Cevat Pasha"
+      },
+      {
+        "name": "Mustafa Kemal Pasha"
+      },
+      {
+        "name": "Cemal Pasha (Mersinli)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 69000,
+      "kind": "troops",
+      "note": "57,000 infantry, 12,000 mounted troops and 540 guns, plus over 4,000 Arab regulars.",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 35000,
+      "high": 40598,
+      "kind": "troops",
+      "note": "32,000 infantry, 3,000 mounted and 402 guns in the infobox; the article's text gives 40,598 infantry in August 1918.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 5343,
+      "high": 5343,
+      "kind": "total",
+      "note": "1,164 killed or missing and 4,179 wounded.",
+      "confidence": "medium"
+    },
+    "b": {
+      "note": "The Ottoman armies were destroyed: about 75,000 men had surrendered by the fall of Damascus, and only some 6,000 escaped capture.",
+      "confidence": "low"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Allied victory"
+  },
+  "cause": "Allenby planned to break the Ottoman line on the coast and send his cavalry through the gap to cut off the armies in the Judean hills.",
+  "summary": "After deceiving the Ottomans into expecting an attack in the Jordan valley, Allenby massed infantry and cavalry on the coast. On 19 September XXI Corps broke the line in a few hours, and the Desert Mounted Corps rode north through the gap, over the Carmel passes and into the Jezreel Valley, taking Afula and Beisan behind the Ottoman armies. Liman von Sanders narrowly escaped capture at Nazareth. On 21 September aircraft destroyed the retreating Seventh Army on the road to the Jordan, while Arab forces cut the railway at Daraa.",
+  "backstory": "British Empire forces had taken Jerusalem in December 1917. In 1918 many of Allenby's British units were sent to France and replaced by Indian troops. The Ottoman Seventh and Eighth Armies held a line from the coast north of Jaffa across the Judean hills to the Jordan; the Fourth Army held the land east of the river.",
+  "phases": [
+    {
+      "title": "Breakthrough",
+      "time": "19 September",
+      "description": "Behind a heavy barrage, XXI Corps broke through on the coastal plain; the Desert Mounted Corps rode north through the gap."
+    },
+    {
+      "title": "The cavalry behind the lines",
+      "time": "20–21 September",
+      "description": "The cavalry took Afula, Beisan, Jenin and Nazareth. Aircraft destroyed the Seventh Army's columns on the Nablus–Beisan road."
+    },
+    {
+      "title": "Across the Jordan",
+      "time": "22–25 September",
+      "description": "Chaytor's Force took the Jisr ed Damieh bridge, Es Salt and Amman; Haifa and Acre fell. The advance on Damascus began."
+    }
+  ],
+  "significance": "Damascus fell on 1 October and Aleppo later that month. The Ottoman Empire signed the Armistice of Mudros on 30 October 1918. The battle is often cited as one of the last great cavalry campaigns.",
+  "sources": [
+    {
+      "title": "Military Operations Egypt and Palestine, vol. II (Official History)",
+      "author": "Cyril Falls",
+      "year": 1930,
+      "type": "secondary"
+    },
+    {
+      "title": "Armageddon: 1918",
+      "author": "Cyril Falls",
+      "year": 1964,
+      "type": "secondary"
+    },
+    {
+      "title": "Ordered to Die: A History of the Ottoman Army in the First World War",
+      "author": "Edward J. Erickson",
+      "year": 2001,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Megiddo (1918)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "medium"
+  },
+  "wikidata": "Q199371",
+  "wikipedia": "Battle of Megiddo (1918)"
+}

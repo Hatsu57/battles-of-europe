@@ -1,0 +1,156 @@
+{
+  "id": "arsuf-1191",
+  "name": "Battle of Arsuf",
+  "date": {
+    "start": "1191-09-07",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 32.195,
+    "lng": 34.807,
+    "place": "North of Arsuf, on the coast of Palestine",
+    "modernCountry": "Israel",
+    "confidence": "medium"
+  },
+  "war": "Third Crusade",
+  "warId": "third-crusade",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Richard I's victory over Saladin secured the coast for the Crusaders, including Jaffa.",
+  "belligerents": {
+    "a": {
+      "name": "Crusaders",
+      "parties": [
+        "Kingdom of England",
+        "Kingdom of France",
+        "Kingdom of Jerusalem",
+        "Knights Templar",
+        "Knights Hospitaller"
+      ]
+    },
+    "b": {
+      "name": "Ayyubid Sultanate",
+      "parties": [
+        "Ayyubid Sultanate"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Richard I of England"
+      },
+      {
+        "name": "Hugh III of Burgundy"
+      },
+      {
+        "name": "Guy of Lusignan"
+      },
+      {
+        "name": "Garnier de Nablus"
+      },
+      {
+        "name": "Robert de Sablé"
+      },
+      {
+        "name": "James of Avesnes",
+        "fate": "killed"
+      }
+    ],
+    "b": [
+      {
+        "name": "Saladin"
+      },
+      {
+        "name": "al-Adil"
+      },
+      {
+        "name": "Taqi al-Din"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 11200,
+      "high": 25000,
+      "kind": "troops",
+      "note": "Estimates range from 11,200 (10,000 infantry and 1,200 heavy cavalry) to about 20,000–25,000.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 25000,
+      "high": 35000,
+      "kind": "troops",
+      "note": "25,000 cavalry in one estimate; 35,000 in another.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "high": 700,
+      "kind": "killed",
+      "note": "Oman put the Crusader dead at no more than 700.",
+      "confidence": "low"
+    },
+    "b": {
+      "note": "Christian chroniclers claimed 7,000 dead, including 32 emirs; no reliable figure.",
+      "confidence": "unknown"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "victory",
+    "label": "Crusader victory"
+  },
+  "cause": "After taking Acre, Richard marched south along the coast towards Jaffa, the port for Jerusalem; Saladin tried to stop him.",
+  "summary": "Richard's army marched down the coast in a tight column, the fleet alongside, infantry shielding the knights on the landward side. North of Arsuf Saladin's army attacked from the woods, concentrating on the Hospitallers in the rearguard. Richard ordered his knights to hold until a signal, but two Hospitaller knights charged early and others followed. Richard then committed the whole army; three charges broke the Ayyubid army and drove it into the hills.",
+  "backstory": "The Third Crusade had retaken Acre in July 1191. Richard set out for Jaffa in late August, his army marching along the shore while Saladin shadowed it inland, attacking its rear and flanks.",
+  "phases": [
+    {
+      "title": "The march south",
+      "time": "Late August–6 September",
+      "description": "The Crusader column marched slowly down the coast under constant harassment and camped at the mouth of the Nahr al-Falik on 6 September."
+    },
+    {
+      "title": "The attack on the column",
+      "time": "7 September, morning",
+      "description": "The Ayyubids attacked from the Forest of Arsuf, pressing hardest on the Hospitallers at the rear, while the column kept moving towards Arsuf."
+    },
+    {
+      "title": "The charges",
+      "time": "Afternoon",
+      "description": "The Hospitallers charged without orders; Richard turned it into a general charge. A counter-attack by Taqi al-Din was broken by a third charge, and the Ayyubids withdrew into the hills."
+    }
+  ],
+  "significance": "Saladin avoided another pitched battle with Richard's army. The Crusaders took Jaffa, and the Treaty of Jaffa (1192) left them the coast from Tyre to Jaffa, though not Jerusalem.",
+  "sources": [
+    {
+      "title": "A History of the Art of War in the Middle Ages, vol. I",
+      "author": "Charles Oman",
+      "year": 1924,
+      "type": "secondary"
+    },
+    {
+      "title": "Richard the Lionheart",
+      "author": "John Gillingham",
+      "year": 1978,
+      "type": "secondary"
+    },
+    {
+      "title": "The Crusader World",
+      "author": "Adrian J. Boas (ed.)",
+      "year": 2015,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of Arsuf",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Arsuf",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikidata": "Q940026",
+  "wikipedia": "Battle of Arsuf"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "yarmuk-636",
+  "name": "Battle of the Yarmuk",
+  "altNames": [
+    "Battle of Yarmouk"
+  ],
+  "date": {
+    "start": "0636-08-15",
+    "end": "0636-08-20",
+    "precision": "day",
+    "note": "Six days of fighting, as reconstructed from the Arab sources."
+  },
+  "location": {
+    "lat": 32.8,
+    "lng": 35.95,
+    "place": "Near the Yarmuk river, east of the Sea of Galilee",
+    "modernCountry": "Syria",
+    "confidence": "low",
+    "note": "The exact battlefield is debated. Shown on the plain north of the Yarmuk and east of the Wadi al-Ruqqad, at the meeting point of Syria, Jordan and the Golan Heights."
+  },
+  "war": "Muslim conquest of the Levant",
+  "warId": "muslim-conquest-of-the-levant",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Ended Byzantine rule in Syria and opened the way for the early caliphate's conquest of the Levant and Egypt.",
+  "belligerents": {
+    "a": {
+      "name": "Rashidun Caliphate",
+      "parties": [
+        "Rashidun Caliphate"
+      ]
+    },
+    "b": {
+      "name": "Byzantine Empire",
+      "parties": [
+        "Byzantine Empire",
+        "Ghassanids"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Khalid ibn al-Walid"
+      },
+      {
+        "name": "Abu Ubayda ibn al-Jarrah"
+      },
+      {
+        "name": "Amr ibn al-As"
+      },
+      {
+        "name": "Yazid ibn Abi Sufyan"
+      },
+      {
+        "name": "Shurahbil ibn Hasana"
+      },
+      {
+        "name": "Ikrima ibn Abi Jahl",
+        "fate": "killed"
+      }
+    ],
+    "b": [
+      {
+        "name": "Vahan",
+        "fate": "killed"
+      },
+      {
+        "name": "Theodore Trithyrius",
+        "fate": "killed"
+      },
+      {
+        "name": "Jabala ibn al-Ayham"
+      },
+      {
+        "name": "Dairjan",
+        "fate": "killed"
+      },
+      {
+        "name": "Qanatir (Buccinator)"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 15000,
+      "high": 40000,
+      "kind": "troops",
+      "note": "Modern estimates 15,000–27,000; early Arab sources 24,000–40,000.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 20000,
+      "high": 40000,
+      "kind": "troops",
+      "note": "Modern estimates. Early Arab sources give 100,000–200,000 and Byzantine sources 140,000, figures historians reject.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "note": "Estimates differ widely; some put the Muslim dead at several thousand.",
+      "confidence": "disputed"
+    },
+    "b": {
+      "low": 30000,
+      "kind": "killed",
+      "note": "Modern estimates put the Byzantine dead at over 30,000; early Arab sources give 70,000–120,000.",
+      "confidence": "disputed"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive Rashidun victory"
+  },
+  "cause": "Emperor Heraclius sent a large army to retake Syria from the Arab Muslim armies that had taken Damascus.",
+  "summary": "The Muslim armies fell back before Heraclius's army and gathered on the plain by the Yarmuk. After weeks of talks, six days of fighting followed. Byzantine attacks pushed back the Muslim wings more than once, but on the last day Khalid ibn al-Walid's massed cavalry drove the Byzantine horse from the field and a detachment seized the bridge over the Wadi al-Ruqqad behind the Byzantine army. Trapped between the attackers and the ravines, the Byzantine infantry was destroyed.",
+  "backstory": "From 634 the armies of the Rashidun Caliphate invaded Byzantine Syria, defeating Byzantine forces and taking Damascus. In 636 Heraclius gathered a large army at Antioch. The Muslim commanders gave up Damascus and much of Syria and, on Khalid's advice, concentrated their forces near the Yarmuk.",
+  "phases": [
+    {
+      "title": "Concentration and talks",
+      "time": "June–August 636",
+      "description": "The Byzantine army advanced from Antioch and camped near the Wadi al-Ruqqad; the Muslims gathered near Dar'a. Weeks of skirmishes and negotiations followed."
+    },
+    {
+      "title": "Four days of attacks",
+      "time": "15–18 August",
+      "description": "Byzantine attacks repeatedly pushed back the Muslim wings, which rallied with the help of Khalid's mobile cavalry reserve. On the fourth day Byzantine archers caused heavy losses."
+    },
+    {
+      "title": "The trap closes",
+      "time": "19–20 August",
+      "description": "Khalid massed the cavalry and sent a detachment by night to seize the bridge over the Ruqqad. On the sixth day the Byzantine cavalry was driven off, and the infantry was pushed back into the ravines."
+    }
+  ],
+  "significance": "Heraclius abandoned Syria. Jerusalem surrendered in 637, and Amr ibn al-As, who commanded the Muslim right at the Yarmuk, went on to conquer Egypt (639–642). The battle ended nearly seven centuries of Roman rule in Syria.",
+  "sources": [
+    {
+      "title": "Yarmuk AD 636: The Muslim Conquest of Syria",
+      "author": "David Nicolle",
+      "year": 1994,
+      "type": "secondary"
+    },
+    {
+      "title": "Byzantium and the Early Islamic Conquests",
+      "author": "Walter E. Kaegi",
+      "year": 1992,
+      "type": "secondary"
+    },
+    {
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "author": "A. I. Akram",
+      "year": 2004,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Yarmuk",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed",
+    "note": "The sources were written long after the battle; numbers and the day-by-day sequence are uncertain."
+  },
+  "wikidata": "Q194226",
+  "wikipedia": "Battle of the Yarmuk"
+}

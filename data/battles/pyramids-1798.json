@@ -1,0 +1,158 @@
+{
+  "id": "pyramids-1798",
+  "name": "Battle of the Pyramids",
+  "altNames": [
+    "Battle of Embabeh"
+  ],
+  "date": {
+    "start": "1798-07-21",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 30.075,
+    "lng": 31.205,
+    "place": "Embabeh, on the west bank of the Nile opposite Cairo",
+    "modernCountry": "Egypt",
+    "confidence": "medium",
+    "note": "The pyramids of Giza are about 15 km away; Napoleon named the battle after them."
+  },
+  "war": "French invasion of Egypt and Syria",
+  "warId": "french-invasion-of-egypt-and-syria",
+  "type": "land",
+  "tier": 1,
+  "tierReason": "Gave Bonaparte Cairo and Lower Egypt and broke the military power of the Mamluk beys.",
+  "belligerents": {
+    "a": {
+      "name": "French Republic",
+      "parties": [
+        "French First Republic"
+      ]
+    },
+    "b": {
+      "name": "Mamluks of Egypt",
+      "parties": [
+        "Mamluk beys of Ottoman Egypt"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Napoleon Bonaparte"
+      },
+      {
+        "name": "Louis Desaix"
+      },
+      {
+        "name": "Jean Reynier"
+      },
+      {
+        "name": "Charles Dugua"
+      },
+      {
+        "name": "Honoré Vial"
+      },
+      {
+        "name": "Louis André Bon"
+      }
+    ],
+    "b": [
+      {
+        "name": "Murad Bey"
+      },
+      {
+        "name": "Ibrahim Bey"
+      },
+      {
+        "name": "Ayyub Bey",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 25000,
+      "kind": "troops",
+      "note": "About 17,000 infantry and 3,000 cavalry engaged, as given by Wikipedia.",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 21000,
+      "high": 50000,
+      "kind": "troops",
+      "note": "Over 6,000 Mamluk cavalry and 15,000–54,000 infantry, many of them on the east bank with Ibrahim Bey and not engaged.",
+      "confidence": "disputed"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 289,
+      "high": 300,
+      "kind": "total",
+      "note": "29 killed and 260 wounded; about 300 in other accounts.",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 10000,
+      "kind": "killed-wounded",
+      "note": "Including about 7,000 Mamluks killed, as given by Wikipedia; an estimate.",
+      "confidence": "low"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive French victory"
+  },
+  "cause": "Bonaparte invaded Egypt to strike at British trade with India; the Mamluk beys who ruled Egypt gathered their forces before Cairo.",
+  "summary": "After a night march up the west bank of the Nile, the French formed five divisional squares and advanced towards Murad Bey's position, anchored on the fortified village of Embabeh by the river. Charge after charge of Mamluk cavalry broke against the squares' musketry and cannon. Bon's division then stormed Embabeh, and its defenders broke; many drowned in the Nile. Murad fled south with his cavalry, while Ibrahim Bey, watching from the east bank, retreated towards Syria.",
+  "backstory": "The French army landed near Alexandria on 1 July 1798 and marched up the Nile, beating off Murad Bey's cavalry at Shubra Khit on 13 July. Egypt was nominally Ottoman but ruled by the Mamluk beys Murad and Ibrahim.",
+  "phases": [
+    {
+      "title": "The squares",
+      "time": "21 July, afternoon",
+      "description": "The French advanced south in echelon of divisional squares, the Nile on their left: from the right, Desaix, Reynier, Dugua, Vial and Bon."
+    },
+    {
+      "title": "The Mamluk charges",
+      "time": "About 15:30",
+      "description": "Murad sent his Mamluk cavalry under Ayyub Bey against the squares of Desaix, Reynier and Dugua; the charges were repulsed with heavy losses."
+    },
+    {
+      "title": "Storming Embabeh",
+      "time": "Evening",
+      "description": "Bon's division attacked Embabeh in columns along the Nile and took it. Murad withdrew to Upper Egypt."
+    }
+  ],
+  "significance": "Bonaparte entered Cairo on 24 July. But ten days after the battle Nelson destroyed the French fleet at Aboukir Bay, leaving the army cut off in Egypt. Desaix pursued Murad into Upper Egypt over the following year.",
+  "sources": [
+    {
+      "title": "The Campaigns of Napoleon",
+      "author": "David G. Chandler",
+      "year": 1966,
+      "type": "secondary"
+    },
+    {
+      "title": "Napoleon in Egypt",
+      "author": "Paul Strathern",
+      "year": 2007,
+      "type": "secondary"
+    },
+    {
+      "title": "Napoleon: A Life",
+      "author": "Andrew Roberts",
+      "year": 2014,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Pyramids",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Pyramids",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "disputed"
+  },
+  "wikidata": "Q332543",
+  "wikipedia": "Battle of the Pyramids"
+}

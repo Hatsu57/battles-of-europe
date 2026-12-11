@@ -1,0 +1,151 @@
+{
+  "id": "nile-1798",
+  "name": "Battle of the Nile",
+  "altNames": [
+    "Battle of Aboukir Bay"
+  ],
+  "date": {
+    "start": "1798-08-01",
+    "end": "1798-08-03",
+    "precision": "day"
+  },
+  "location": {
+    "lat": 31.33,
+    "lng": 30.1,
+    "place": "Aboukir Bay, east of Alexandria",
+    "modernCountry": "Egypt",
+    "confidence": "high"
+  },
+  "war": "French invasion of Egypt and Syria",
+  "warId": "french-invasion-of-egypt-and-syria",
+  "type": "naval",
+  "tier": 1,
+  "tierReason": "Destroyed the French Mediterranean fleet and left Bonaparte's army stranded in Egypt.",
+  "belligerents": {
+    "a": {
+      "name": "Great Britain",
+      "parties": [
+        "Kingdom of Great Britain"
+      ]
+    },
+    "b": {
+      "name": "French Republic",
+      "parties": [
+        "French First Republic"
+      ]
+    }
+  },
+  "commanders": {
+    "a": [
+      {
+        "name": "Horatio Nelson",
+        "fate": "wounded"
+      },
+      {
+        "name": "Thomas Foley"
+      },
+      {
+        "name": "Samuel Hood"
+      },
+      {
+        "name": "Thomas Troubridge"
+      }
+    ],
+    "b": [
+      {
+        "name": "François-Paul Brueys d'Aigalliers",
+        "fate": "killed"
+      },
+      {
+        "name": "Pierre-Charles Villeneuve"
+      },
+      {
+        "name": "Armand Blanquet du Chayla"
+      },
+      {
+        "name": "Aristide Aubert Du Petit Thouars",
+        "fate": "killed"
+      }
+    ]
+  },
+  "strength": {
+    "a": {
+      "low": 14,
+      "kind": "ships",
+      "note": "Ships of the line (thirteen 74s and the 50-gun Leander, as counted in Wikipedia's infobox), and a sloop.",
+      "confidence": "high"
+    },
+    "b": {
+      "low": 13,
+      "kind": "ships",
+      "note": "Ships of the line, including the 120-gun flagship Orient, and 4 frigates.",
+      "confidence": "high"
+    }
+  },
+  "casualties": {
+    "a": {
+      "low": 895,
+      "high": 895,
+      "kind": "total",
+      "note": "218 killed and 677 wounded.",
+      "confidence": "medium"
+    },
+    "b": {
+      "low": 2000,
+      "high": 5000,
+      "kind": "killed-wounded",
+      "note": "Plus 3,000–3,900 captured. Nine ships of the line were captured; Orient blew up and Timoléon was set on fire by her crew; two frigates were lost.",
+      "confidence": "disputed"
+    }
+  },
+  "result": {
+    "winner": "a",
+    "outcome": "decisive",
+    "label": "Decisive British victory"
+  },
+  "cause": "Nelson had hunted the French fleet across the Mediterranean since it carried Bonaparte's army to Egypt; he found it anchored in Aboukir Bay.",
+  "summary": "Brueys had anchored his fleet in a line across Aboukir Bay, believing the shoals protected its inshore side. Nelson attacked at once, late in the afternoon. Goliath led five ships round the head of the French line and between it and the shore, while Nelson's Vanguard and others anchored on the seaward side, catching the French van between two fires. At about 22:00 the flagship Orient blew up. By morning most of the French line had surrendered; Villeneuve escaped with two ships of the line and two frigates.",
+  "backstory": "In May 1798 a French fleet carried Bonaparte's army from Toulon, taking Malta on the way, and landed it in Egypt on 1 July. Nelson, sent back into the Mediterranean, searched for weeks before his ships sighted the French in Aboukir Bay on 1 August.",
+  "phases": [
+    {
+      "title": "Doubling the line",
+      "time": "1 August, 18:00–19:00",
+      "description": "Goliath, Zealous, Orion, Theseus and Audacious passed inside the French van; Vanguard, Minotaur and Defence anchored outside it. Culloden ran aground on the shoal."
+    },
+    {
+      "title": "Orient explodes",
+      "time": "1 August, night",
+      "description": "Bellerophon was crippled by Orient. Alexander and Swiftsure took her place; Orient caught fire and exploded at about 22:00. Brueys had already been killed."
+    },
+    {
+      "title": "The French rear",
+      "time": "2–3 August",
+      "description": "Fighting moved down the line through the night. On 2 August Villeneuve escaped with four ships; Tonnant surrendered on 3 August and Timoléon was burned by her crew."
+    }
+  ],
+  "significance": "The battle gave Britain control of the Mediterranean, cut Bonaparte's army off from France and encouraged the formation of the Second Coalition. It made Nelson a national hero.",
+  "sources": [
+    {
+      "title": "The Line upon a Wind",
+      "author": "Noel Mostert",
+      "year": 2007,
+      "type": "secondary"
+    },
+    {
+      "title": "Napoleon's Egypt: Invading the Middle East",
+      "author": "Juan Cole",
+      "year": 2007,
+      "type": "secondary"
+    },
+    {
+      "title": "Battle of the Nile",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Nile",
+      "type": "reference"
+    }
+  ],
+  "confidence": {
+    "figures": "medium"
+  },
+  "wikidata": "Q243979",
+  "wikipedia": "Battle of the Nile"
+}

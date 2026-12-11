@@ -100,7 +100,7 @@ export default function SearchBox({ points, onPick }: Props) {
           aria-expanded={open && results.length > 0}
           aria-controls="search-results"
           aria-autocomplete="list"
-          className="h-9 w-full min-w-0 bg-transparent text-[0.85rem] text-ivory placeholder:text-mist/80 focus:outline-none"
+          className="h-9 w-full min-w-0 bg-transparent text-base text-ivory sm:text-[0.85rem] placeholder:text-mist/80 focus:outline-none"
         />
         <kbd className="hidden rounded-[3px] border border-slate px-1.5 font-mono text-[0.6rem] text-mist lg:inline">/</kbd>
       </div>

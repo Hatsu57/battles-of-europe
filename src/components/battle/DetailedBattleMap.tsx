@@ -117,10 +117,14 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   // Full screen: the browser's Fullscreen API where available, otherwise a fixed overlay (e.g. iPhone Safari).
   useEffect(() => {
     const onChange = () => {
-      if (!document.fullscreenElement) setFull(false);
+      if (!fsElement()) setFull(false);
     };
     document.addEventListener("fullscreenchange", onChange);
-    return () => document.removeEventListener("fullscreenchange", onChange);
+    document.addEventListener("webkitfullscreenchange", onChange);
+    return () => {
+      document.removeEventListener("fullscreenchange", onChange);
+      document.removeEventListener("webkitfullscreenchange", onChange);
+    };
   }, []);
   useEffect(() => {
     if (!full) return;
@@ -135,13 +139,12 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   }, [full]);
   const toggleFull = () => {
     if (full) {
-      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+      if (fsElement()) exitFs();
       setFull(false);
       return;
     }
     setFull(true);
-    const el = root.current;
-    if (el?.requestFullscreen) el.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
+    if (root.current) enterFs(root.current);
   };
 
   useEffect(() => {
@@ -274,7 +277,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   return (
     <figure
       ref={root}
-      className={full ? "fixed inset-0 z-[100] flex flex-col overflow-hidden bg-night" : "glass overflow-hidden rounded-sm"}
+      className={full ? "fixed inset-0 z-[100] flex flex-col overflow-hidden bg-night pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)]" : "glass overflow-hidden rounded-sm"}
     >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-gold/15 px-4 py-2.5">
         <p className="eyebrow">{map.scope === "naval" ? "Naval map" : map.scope === "operational" ? "Campaign map" : "Battle map"} · real terrain, to scale</p>
@@ -290,10 +293,11 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
-        onPointerLeave={() => {
+        onPointerLeave={(ev) => {
           onPointerUp();
-          setHover(null);
+          if (ev.pointerType === "mouse") setHover(null);
         }}
+        onClick={() => setHover(null)}
         onWheel={onWheel}
       >
         <svg viewBox={`${vb.x} ${vb.y} ${vb.w} ${vbH}`} className={full ? "absolute inset-0 block h-full w-full" : "block h-auto w-full"} role="img" aria-label={`Map at ${fmtClock}: ${ev.title}`}>
@@ -370,7 +374,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
                   className="cursor-pointer"
                   onPointerEnter={(ev) => showHover(u, ev)}
                   onPointerMove={(ev) => hover?.id === u.id && showHover(u, ev)}
-                  onPointerLeave={() => setHover(null)}
+                  onPointerLeave={(ev) => ev.pointerType === "mouse" && setHover(null)}
                   onClick={(ev) => {
                     ev.stopPropagation();
                     showHover(u, ev);
@@ -537,6 +541,25 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
       </figcaption>
     </figure>
   );
+}
+
+/* ---------- full screen (standard API, with the webkit prefix for older Safari and iPad) ---------- */
+
+type FsDoc = Document & { webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => void };
+type FsEl = HTMLElement & { webkitRequestFullscreen?: () => void };
+function fsElement(): Element | null {
+  const d = document as FsDoc;
+  return d.fullscreenElement ?? d.webkitFullscreenElement ?? null;
+}
+function enterFs(el: HTMLElement) {
+  const e = el as FsEl;
+  if (e.requestFullscreen) e.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
+  else e.webkitRequestFullscreen?.();
+}
+function exitFs() {
+  const d = document as FsDoc;
+  if (d.exitFullscreen) d.exitFullscreen().catch(() => {});
+  else d.webkitExitFullscreen?.();
 }
 
 /* ---------- tracks and shapes ---------- */

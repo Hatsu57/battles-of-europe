@@ -87,7 +87,7 @@ export default function Timeline({ points, from, to, eraId, playing, visibleCoun
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-      className="glass absolute inset-x-3 bottom-3 z-10 mx-auto max-w-[66rem] rounded-sm px-3 pb-3 pt-2.5 sm:inset-x-6 sm:bottom-5 sm:px-5"
+      className="glass absolute inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-10 mx-auto max-w-[66rem] rounded-sm px-3 pb-3 pt-2.5 sm:inset-x-6 sm:bottom-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-5"
     >
       {/* Era presets */}
       <div className="-mx-1 flex gap-1 overflow-x-auto px-1 pb-2.5 [scrollbar-width:none]" role="group" aria-label="Era presets">

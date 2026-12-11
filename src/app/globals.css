@@ -26,6 +26,22 @@
   font-variant-numeric: lining-nums;
 }
 
+html {
+  /* Stop iOS Safari enlarging text in landscape */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Phones: no grey tap flash, and no double-tap zoom delay on controls */
+a,
+button,
+input,
+label,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
 html,
 body {
   background: var(--color-abyss);

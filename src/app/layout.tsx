@@ -35,6 +35,10 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   themeColor: "#03050a",
   colorScheme: "dark",
+  width: "device-width",
+  initialScale: 1,
+  // Draw under the iPhone notch and home bar; controls add safe-area padding.
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

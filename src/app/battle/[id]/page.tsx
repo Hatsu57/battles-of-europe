@@ -7,6 +7,7 @@ import { borderYear } from "@/lib/borders";
 import { TIER_LABEL, TYPE_LABEL } from "@/lib/labels";
 import { locatorPosition } from "@/lib/projection";
 import type { Battle, BattleMapData } from "@/lib/types";
+import { ogBattle } from "@/lib/og";
 import { SITE_NAME } from "@/lib/site";
 import Reveal from "@/components/battle/Reveal";
 import ShareButton from "@/components/battle/ShareButton";
@@ -39,7 +40,7 @@ function shareMeta(id: string, title: string, desc: string, alt: string): Metada
       url,
       title,
       description: desc,
-      images: [{ url: `/og/battle/${id}`, width: 1200, height: 630, alt }],
+      images: [{ url: ogBattle(id), width: 1200, height: 630, alt }],
     },
     twitter: { card: "summary_large_image", title, description: desc },
   };

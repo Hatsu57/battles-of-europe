@@ -6,6 +6,7 @@ import type { FeatureCollection, Point } from "geojson";
 import type { BattlePoint } from "@/lib/types";
 import { EUROPE_VIEW, WORLD_RECT } from "@/lib/projection";
 import { baseStyle, brightness, CLUSTER_LAYER, HIT_LAYER, HIT_LAYER_MINOR, starLayers, t1GlowOpacity, t1HaloOpacity } from "./mapStyle";
+import { asset } from "@/lib/basePath";
 
 /** Tier 1: unclustered, time window applied by style expressions. */
 const MAJOR = "major";
@@ -64,7 +65,7 @@ const histCache = new Map<number, Promise<FeatureCollection>>();
 const loadHist = (year: number) => {
   let p = histCache.get(year);
   if (!p) {
-    p = fetch(`/geo/hist/${year}.json`).then((r) => (r.ok ? (r.json() as Promise<FeatureCollection>) : Promise.reject(new Error(`borders ${year}`))));
+    p = fetch(asset(`/geo/hist/${year}.json`)).then((r) => (r.ok ? (r.json() as Promise<FeatureCollection>) : Promise.reject(new Error(`borders ${year}`))));
     p.catch(() => histCache.delete(year));
     histCache.set(year, p);
   }
@@ -104,7 +105,7 @@ export default function BattleMap(props: Props) {
     (async () => {
       const ml = await import("maplibre-gl");
       if (cancelled || !container.current) return;
-      ml.setWorkerUrl("/vendor/maplibre-gl-worker.mjs");
+      ml.setWorkerUrl(asset("/vendor/maplibre-gl-worker.mjs"));
 
       const [x0, y0, x1, y1] = WORLD_RECT;
       map = new ml.Map({

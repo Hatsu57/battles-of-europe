@@ -133,3 +133,27 @@ No paid services or API keys are needed.
 3. Optional: once you have a custom domain, set the environment variable `NEXT_PUBLIC_SITE_URL=https://your-domain` and redeploy. Canonical URLs, the sitemap and share cards bake in the origin at build time.
 
 The build pre-renders about 7,000 files (6,545 battle pages plus share images for Tier 1 and 2) in a few minutes. That is well within Hobby's 45-minute build limit, and Vercel sets no cap on build output size. Alternatively, `npx vercel` deploys from the command line. It uploads only the source, about 10 MB, and builds on Vercel.
+
+## Hosting on GitHub Pages (free)
+
+The same code also builds as a fully static site for GitHub Pages, at `https://<user>.github.io/<repo>/`. `.github/workflows/pages.yml` runs on every push to `main`:
+
+1. `scripts/pages-prebuild.mjs` marks the sitemap, robots, manifest and share-image routes as static. Only the static export needs this, and the Vercel build rejects it, so the change exists only in the workflow's own checkout.
+2. `npm run build` runs with `GITHUB_PAGES=1`. `next.config.ts` then switches to `output: "export"`, adds the base path `/<repo>` and turns off Cache Components and Partial Prefetching. Static export does not support those two.
+3. `scripts/pages-postbuild.mjs` gives the share images a `.png` extension, so GitHub serves them as images.
+4. The `out/` folder is uploaded and deployed to Pages.
+
+One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+Differences from the Vercel build:
+- Share images exist only for Tier 1 and 2 battles. Tier 3 pages use the atlas card, because GitHub Pages cannot draw images on request.
+- Files in `public/` are fetched through `asset()` from `src/lib/basePath.ts`, which adds the sub-folder prefix. Use it for any new `fetch`, `<img>` or MapLibre URL that points to `public/`.
+
+The output is about 740 MB, under GitHub Pages' 1 GB limit. To try it locally:
+
+```bash
+node scripts/pages-prebuild.mjs   # edits 5 route files; revert them afterwards
+GITHUB_PAGES=1 NEXT_PUBLIC_BASE_PATH=/battles-of-europe npm run build && node scripts/pages-postbuild.mjs
+```
+
+Then serve `out/` so that it appears at `/battles-of-europe/`.

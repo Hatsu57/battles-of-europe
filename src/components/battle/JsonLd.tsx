@@ -1,4 +1,5 @@
 import type { HistDate, Location } from "@/lib/types";
+import { ogBattle } from "@/lib/og";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 /**
@@ -45,7 +46,7 @@ export default function BattleJsonLd(p: {
         headline: p.name,
         description: p.description,
         about: { "@id": `${url}#event` },
-        image: `${SITE_URL}/og/battle/${p.id}`,
+        image: `${SITE_URL}${ogBattle(p.id)}`,
         inLanguage: "en",
         isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
       },

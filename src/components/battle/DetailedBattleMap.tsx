@@ -3,6 +3,7 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "framer-motion";
 import type { DetailedEvent, DetailedMapData, DetailedPlace, DetailedUnit, DetailedUnitState, LatLng, Phase } from "@/lib/types";
+import { asset } from "@/lib/basePath";
 
 /**
  * Detailed battle map: real terrain at true scale, units moving smoothly
@@ -94,7 +95,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
 
   useEffect(() => {
     let live = true;
-    fetch(`/maps/${map.id}/base.json`)
+    fetch(asset(`/maps/${map.id}/base.json`))
       .then((r) => r.json())
       .then((j) => live && setBase(j))
       .catch(() => {});
@@ -302,7 +303,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
       >
         <svg viewBox={`${vb.x} ${vb.y} ${vb.w} ${vbH}`} className={full ? "absolute inset-0 block h-full w-full" : "block h-auto w-full"} role="img" aria-label={`Map at ${fmtClock}: ${ev.title}`}>
           <Defs />
-          <image href={`/maps/${map.id}/relief.webp`} x={0} y={0} width={W} height={H} preserveAspectRatio="none" />
+          <image href={asset(`/maps/${map.id}/relief.webp`)} x={0} y={0} width={W} height={H} preserveAspectRatio="none" />
           {base && <Water base={base} k={k} />}
           {map.labels?.map((l, i) => {
             const [x, y] = proj(l.at);

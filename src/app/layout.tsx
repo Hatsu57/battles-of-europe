@@ -5,6 +5,7 @@ import "@fontsource/ibm-plex-sans/400.css";
 import "@fontsource/ibm-plex-sans/500.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "./globals.css";
+import { OG_HOME } from "@/lib/og";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const DESCRIPTION =
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Battles of Europe — an interactive atlas, 100–1945",
     description: DESCRIPTION,
-    images: [{ url: "/og/home", width: 1200, height: 630, alt: "Battles of Europe: a dark map of Europe and the Mediterranean scattered with gold stars marking battles" }],
+    images: [{ url: OG_HOME, width: 1200, height: 630, alt: "Battles of Europe: a dark map of Europe and the Mediterranean scattered with gold stars marking battles" }],
   },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },

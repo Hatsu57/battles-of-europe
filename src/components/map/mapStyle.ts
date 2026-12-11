@@ -1,5 +1,6 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from "maplibre-gl";
 import { BORDER_TINTS } from "@/lib/borders";
+import { asset } from "@/lib/basePath";
 
 /**
  * The basemap: self-hosted Natural Earth layers, pre-projected to LAEA Europe
@@ -27,14 +28,14 @@ export function baseStyle(): StyleSpecification {
     version: 8,
     projection: { type: "identity" },
     // Self-hosted glyphs (digits for cluster counts); see public/glyphs/README.md
-    glyphs: `${typeof window === "undefined" ? "" : window.location.origin}/glyphs/{fontstack}/{range}.pbf`,
+    glyphs: `${typeof window === "undefined" ? "" : window.location.origin}${asset("/glyphs/")}{fontstack}/{range}.pbf`,
     state: Object.fromEntries(Object.entries(STATE_DEFAULTS).map(([k, v]) => [k, { default: v }])),
     sources: {
-      land: { type: "geojson", data: "/geo/land.json", tolerance: 0.25 },
-      lakes: { type: "geojson", data: "/geo/lakes.json", tolerance: 0.25 },
-      rivers: { type: "geojson", data: "/geo/rivers.json", tolerance: 0.25 },
-      borders: { type: "geojson", data: "/geo/borders.json", tolerance: 0.25 },
-      graticule: { type: "geojson", data: "/geo/graticule.json" },
+      land: { type: "geojson", data: asset("/geo/land.json"), tolerance: 0.25 },
+      lakes: { type: "geojson", data: asset("/geo/lakes.json"), tolerance: 0.25 },
+      rivers: { type: "geojson", data: asset("/geo/rivers.json"), tolerance: 0.25 },
+      borders: { type: "geojson", data: asset("/geo/borders.json"), tolerance: 0.25 },
+      graticule: { type: "geojson", data: asset("/geo/graticule.json") },
       // Historical borders for the selected year; filled in by BattleMap.
       hist: { type: "geojson", data: { type: "FeatureCollection", features: [] }, tolerance: 0.2 },
     },

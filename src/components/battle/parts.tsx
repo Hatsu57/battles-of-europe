@@ -3,6 +3,7 @@ import Reveal from "@/components/battle/Reveal";
 import { formatFigure } from "@/lib/format";
 import { CONFIDENCE_BADGE } from "@/lib/labels";
 import type { Commander, Figure, Side, Source } from "@/lib/types";
+import { asset } from "@/lib/basePath";
 
 /** Shared building blocks of the battle pages. */
 
@@ -112,10 +113,10 @@ export function Locator({ left, top, lat, lng, approx, bordersYear }: { left: nu
     <figure className="glass relative overflow-hidden rounded-sm">
       <div className="relative aspect-[106/97] w-full bg-[#03060d]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/geo/locator.svg" alt="" className="absolute inset-0 h-full w-full" />
+        <img src={asset("/geo/locator.svg")} alt="" className="absolute inset-0 h-full w-full" />
         {bordersYear != null && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={`/geo/hist/locator-${bordersYear}.svg`} alt="" className="absolute inset-0 h-full w-full" />
+          <img src={asset(`/geo/hist/locator-${bordersYear}.svg`)} alt="" className="absolute inset-0 h-full w-full" />
         )}
         <span className="absolute -translate-x-1/2 -translate-y-1/2" style={{ left: `${left}%`, top: `${top}%` }}>
           <span className="absolute left-1/2 top-1/2 block size-14 -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full bg-amber/25 blur-md" />

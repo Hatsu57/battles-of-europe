@@ -13,6 +13,7 @@ import FilterPanel from "./FilterPanel";
 import MapTooltip from "./MapTooltip";
 import SearchBox from "./SearchBox";
 import Timeline from "./Timeline";
+import { asset } from "@/lib/basePath";
 
 const BattleMap = dynamic(() => import("./map/BattleMap"), { ssr: false });
 
@@ -38,7 +39,7 @@ export default function Atlas() {
   const play = useRef<{ start: number; end: number; pos: number } | null>(null);
 
   useEffect(() => {
-    fetch("/data/battles.json")
+    fetch(asset("/data/battles.json"))
       .then((r) => r.json() as Promise<BattlePoint[]>)
       .then((pts) => {
         setPoints(pts);

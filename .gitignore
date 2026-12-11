@@ -47,3 +47,6 @@ next-env.d.ts
 /public/vendor/
 /public/data/battles.json
 /scripts/.cache/
+
+# Review screenshots from development phases (kept locally, not part of the site)
+/screenshots-phase*/

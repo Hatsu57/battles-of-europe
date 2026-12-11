@@ -20,7 +20,7 @@ const NE_BASE = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/
 
 // Coarse lon/lat pre-clip [west, south, east, north]; the final clip is the
 // projected rectangle WORLD_RECT (see src/lib/projection.ts).
-const BBOX: [number, number, number, number] = [-75, 12, 120, 85];
+const BBOX: [number, number, number, number] = [-75, 0, 120, 85];
 
 const LAYERS: { name: string; out: string; keep?: string[] }[] = [
   { name: "ne_50m_land", out: "land.json" },

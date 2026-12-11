@@ -83,7 +83,10 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   const [hover, setHover] = useState<{ id: string; x: number; y: number } | null>(null);
   const [cw, setCw] = useState(0);
   const [ch, setCh] = useState(0);
-  const root = useRef<HTMLDivElement>(null);
+  // Auto-zoom (the story camera) is opt-in: by default the whole battlefield stays in view.
+  const [camOn, setCamOn] = useState(false);
+  const [full, setFull] = useState(false);
+  const root = useRef<HTMLElement>(null);
   const box = useRef<HTMLDivElement>(null);
   const inView = useInView(root, { amount: 0.4, once: true });
   const reduced = useReducedMotion();
@@ -110,6 +113,36 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
+
+  // Full screen: the browser's Fullscreen API where available, otherwise a fixed overlay (e.g. iPhone Safari).
+  useEffect(() => {
+    const onChange = () => {
+      if (!document.fullscreenElement) setFull(false);
+    };
+    document.addEventListener("fullscreenchange", onChange);
+    return () => document.removeEventListener("fullscreenchange", onChange);
+  }, []);
+  useEffect(() => {
+    if (!full) return;
+    const onKey = (ev: KeyboardEvent) => ev.key === "Escape" && setFull(false);
+    window.addEventListener("keydown", onKey);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [full]);
+  const toggleFull = () => {
+    if (full) {
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+      setFull(false);
+      return;
+    }
+    setFull(true);
+    const el = root.current;
+    if (el?.requestFullscreen) el.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
+  };
 
   useEffect(() => {
     if (inView && !started.current && !reduced) {
@@ -162,11 +195,11 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   const cams = useMemo(
     () =>
       map.events.map((evt) => {
-        if (!evt.view) return { cx: W / 2, cy: H / 2, w: W };
+        if (!evt.view || !camOn) return { cx: W / 2, cy: H / 2, w: W };
         const [cx, cy] = proj(evt.view.center);
         return { cx, cy, w: W / evt.view.zoom };
       }),
-    [map.events, proj, H],
+    [map.events, proj, H, camOn],
   );
   const autoVb = (() => {
     const a = cams[seg];
@@ -182,10 +215,16 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   const setVb = (v: { x: number; y: number; w: number } | ((v: { x: number; y: number; w: number }) => { x: number; y: number; w: number })) =>
     setUserVb((cur) => (typeof v === "function" ? v(cur ?? autoVb) : v));
   const zoom = W / vb.w;
-  // Counter-scale so symbols and labels keep their size when zoomed, and grow on narrow (phone) screens.
-  const ui = cw ? clamp(640 / cw, 1, 1.8) : 1;
-  const k = ui / zoom;
   const vbH = vb.w * (H / W);
+  // The SVG keeps its aspect ratio ("meet"); in full screen it may be letterboxed inside the box.
+  const px = cw && ch ? Math.min(cw / vb.w, ch / vbH) : cw / vb.w || 1; // screen px per canvas unit
+  const ox = cw ? (cw - vb.w * px) / 2 : 0;
+  const oy = ch ? (ch - vbH * px) / 2 : 0;
+  const rw = vb.w * px; // on-screen width of the drawn map
+  // Counter-scale so symbols and labels keep about the same size on screen whatever the zoom
+  // and however large the map is drawn (phone, page, full screen).
+  const ui = rw ? clamp(1000 / rw, 0.75, 1.8) : 1;
+  const k = ui / zoom;
 
   const go = (i: number) => {
     setPlaying(false);
@@ -207,7 +246,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   const onPointerMove = (ev: React.PointerEvent) => {
     const d = drag.current;
     if (!d || !box.current) return;
-    const scale = vb.w / box.current.clientWidth;
+    const scale = 1 / px;
     setVb((v) => ({ ...v, x: clamp(d.vx - (ev.clientX - d.x) * scale, 0, W - v.w), y: clamp(d.vy - (ev.clientY - d.y) * scale, 0, H - v.w * (H / W)) }));
   };
   const onPointerUp = () => (drag.current = null);
@@ -215,7 +254,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
     if (!ev.ctrlKey && !ev.metaKey) return; // plain wheel scrolls the page
     ev.preventDefault();
     const r = box.current!.getBoundingClientRect();
-    zoomBy(ev.deltaY < 0 ? 1.25 : 0.8, vb.x + ((ev.clientX - r.left) / r.width) * vb.w, vb.y + ((ev.clientY - r.top) / r.height) * vbH);
+    zoomBy(ev.deltaY < 0 ? 1.25 : 0.8, vb.x + (ev.clientX - r.left - ox) / px, vb.y + (ev.clientY - r.top - oy) / px);
   };
 
   const showHover = (u: DetailedUnit, ev: React.PointerEvent | React.MouseEvent) => {
@@ -233,7 +272,10 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
   const fmtClock = map.clock === "hour" ? fmtHour(clock) : fmtDay(clock);
 
   return (
-    <figure ref={root} className="glass overflow-hidden rounded-sm">
+    <figure
+      ref={root}
+      className={full ? "fixed inset-0 z-[100] flex flex-col overflow-hidden bg-night" : "glass overflow-hidden rounded-sm"}
+    >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-gold/15 px-4 py-2.5">
         <p className="eyebrow">{map.scope === "naval" ? "Naval map" : map.scope === "operational" ? "Campaign map" : "Battle map"} · real terrain, to scale</p>
         <div className="flex flex-wrap items-center gap-4 text-[0.75rem] text-parchment/85">
@@ -244,7 +286,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
 
       <div
         ref={box}
-        className={`relative touch-pan-y select-none bg-[#050b17] ${zoom > 1.001 ? "cursor-grab active:cursor-grabbing" : ""}`}
+        className={`relative select-none bg-[#050b17] ${full ? "min-h-0 flex-1 touch-none" : "touch-pan-y"} ${zoom > 1.001 ? "cursor-grab active:cursor-grabbing" : ""}`}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
@@ -254,7 +296,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
         }}
         onWheel={onWheel}
       >
-        <svg viewBox={`${vb.x} ${vb.y} ${vb.w} ${vbH}`} className="block h-auto w-full" role="img" aria-label={`Map at ${fmtClock}: ${ev.title}`}>
+        <svg viewBox={`${vb.x} ${vb.y} ${vb.w} ${vbH}`} className={full ? "absolute inset-0 block h-full w-full" : "block h-auto w-full"} role="img" aria-label={`Map at ${fmtClock}: ${ev.title}`}>
           <Defs />
           <image href={`/maps/${map.id}/relief.webp`} x={0} y={0} width={W} height={H} preserveAspectRatio="none" />
           {base && <Water base={base} k={k} />}
@@ -349,7 +391,7 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
 
         {/* Scale bar */}
         <div className="pointer-events-none absolute bottom-3 left-3 rounded-sm bg-night/70 px-2 py-1">
-          <div className="h-[5px] border-x border-b border-parchment/70" style={{ width: (nice / kmPerUnit) * (cw / vb.w) }} />
+          <div className="h-[5px] border-x border-b border-parchment/70" style={{ width: (nice / kmPerUnit) * px }} />
           <p className="mt-0.5 font-mono text-[0.6rem] text-parchment/80">{nice} km</p>
         </div>
 
@@ -362,12 +404,32 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
             −
           </ZoomBtn>
           {userVb && (
-            <ZoomBtn label="Follow the story camera" onClick={() => setUserVb(null)}>
+            <ZoomBtn label={camOn ? "Back to the auto-zoom camera" : "Show the whole map"} onClick={() => setUserVb(null)}>
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden>
-                <path d="M1 4V1h3M8 1h3v3M11 8v3H8M4 11H1V8" />
+                <rect x="1.5" y="1.5" width="9" height="9" rx="1" />
               </svg>
             </ZoomBtn>
           )}
+        </div>
+
+        {/* View options */}
+        <div className="absolute bottom-3 right-3 flex items-center gap-1.5">
+          <button
+            onClick={() => {
+              setCamOn((v) => !v);
+              setUserVb(null);
+            }}
+            aria-pressed={camOn}
+            title={camOn ? "The map zooms in on key moments. Click to keep the whole battlefield in view." : "Keep the whole battlefield in view. Click to let the map zoom in on key moments."}
+            className={`h-8 rounded-sm border px-2.5 font-mono text-[0.66rem] uppercase tracking-[0.12em] backdrop-blur-sm transition ${camOn ? "border-gold/70 bg-gold/15 text-gold" : "border-gold/30 bg-night/85 text-parchment hover:border-gold hover:text-gold"}`}
+          >
+            Auto-zoom: {camOn ? "on" : "off"}
+          </button>
+          <ZoomBtn label={full ? "Exit full screen" : "Full screen"} onClick={toggleFull}>
+            <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden>
+              {full ? <path d="M4 1v3H1M8 1v3h3M11 8H8v3M1 8h3v3" /> : <path d="M1 4V1h3M8 1h3v3M11 8v3H8M4 11H1V8" />}
+            </svg>
+          </ZoomBtn>
         </div>
 
         {/* Unit card */}
@@ -388,12 +450,12 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
 
       {/* Caption */}
       <div className="grid gap-4 border-t border-gold/15 px-4 py-4 sm:grid-cols-[1fr_auto] sm:items-start sm:px-5">
-        <div aria-live="polite" className="min-h-[6.5rem]">
+        <div aria-live="polite" className={full ? "min-h-[4.5rem]" : "min-h-[6.5rem]"}>
           <p className="eyebrow !text-mist">
             {phase ? `Phase ${ev.phase! + 1} · ${phase.title}` : "Opening positions"} · {map.clock === "hour" ? fmtHour(new Date(ts(ev.t))) : fmtDay(new Date(ts(ev.t)))}
           </p>
           <p className="mt-1 font-display text-2xl text-ivory">{ev.title}</p>
-          <p className="mt-1 max-w-2xl text-[0.92rem] leading-relaxed text-parchment/85">{ev.caption}</p>
+          <p className={`mt-1 text-[0.92rem] leading-relaxed text-parchment/85 ${full ? "max-w-4xl line-clamp-3" : "max-w-2xl"}`}>{ev.caption}</p>
         </div>
         <div className="flex items-center gap-2">
           <CtlButton label="Previous event" onClick={() => go(Math.ceil(p - 1e-6) - 1)} disabled={p <= 0}>
@@ -465,12 +527,12 @@ export default function DetailedBattleMap({ map, sides, phases }: Props) {
         </div>
         <div className="mt-1 flex justify-between font-mono text-[0.62rem] text-mist">
           <span>{fmtDay(new Date(ts(map.events[0].t)))}</span>
-          <span className="hidden sm:inline">Drag the timeline · hover or tap a unit · zoom with + / − or Ctrl + scroll</span>
+          <span className="hidden sm:inline">Drag the timeline · hover or tap a unit · zoom with + / − or Ctrl + scroll · full screen ⤢ bottom right</span>
           <span>{fmtDay(new Date(ts(map.events[last].t)))}</span>
         </div>
       </div>
 
-      <figcaption className="border-t border-gold/10 px-4 py-2.5 text-[0.72rem] leading-relaxed text-mist sm:px-5">
+      <figcaption className={`${full ? "hidden" : ""} border-t border-gold/10 px-4 py-2.5 text-[0.72rem] leading-relaxed text-mist sm:px-5`}>
         {map.note} Terrain from SRTM and GMTED elevation data (Mapzen Terrarium tiles); {base?.riverSource === "ne" ? "rivers, coastline and lakes from Natural Earth." : "rivers © OpenStreetMap contributors (ODbL); coastline and lakes from Natural Earth."} Modern river courses and place locations are used.
       </figcaption>
     </figure>

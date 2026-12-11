@@ -5,7 +5,7 @@
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
-import type { Battle, BattleMapData, ImportedBattle } from "./types";
+import type { AnyBattleMap, Battle, ImportedBattle } from "./types";
 
 const DIR = path.join(process.cwd(), "data", "battles");
 
@@ -93,7 +93,7 @@ export function getRelatedForImported(b: ImportedBattle, max = 8): RelatedCard[]
 
 const MAPS = path.join(process.cwd(), "data", "maps");
 
-export function getBattleMap(id: string): BattleMapData | undefined {
+export function getBattleMap(id: string): AnyBattleMap | undefined {
   const file = path.join(MAPS, `${id}.json`);
-  return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as BattleMapData) : undefined;
+  return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as AnyBattleMap) : undefined;
 }

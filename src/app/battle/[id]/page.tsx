@@ -5,12 +5,13 @@ import { getAllBattles, getBattle, getBattleMap, getImportedBattle, getImportedB
 import { formatDate } from "@/lib/format";
 import { TIER_LABEL, TYPE_LABEL } from "@/lib/labels";
 import { locatorPosition } from "@/lib/projection";
-import type { Battle } from "@/lib/types";
+import type { Battle, BattleMapData } from "@/lib/types";
 import { SITE_NAME } from "@/lib/site";
 import Reveal from "@/components/battle/Reveal";
 import ShareButton from "@/components/battle/ShareButton";
 import ImportedView from "@/components/battle/ImportedView";
 import BattleAnimation from "@/components/battle/BattleAnimation";
+import DetailedBattleMap from "@/components/battle/DetailedBattleMap";
 import BattleJsonLd from "@/components/battle/JsonLd";
 import { Commanders, FigureCell, FigureInline, Locator, Prose, Row, Section, SideHead, SourcesSection } from "@/components/battle/parts";
 
@@ -197,7 +198,11 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
           <Section title="How the battle unfolded">
             {map && (
               <div className="mb-12">
-                <BattleAnimation map={map} sides={{ a: a.name, b: sideB.name }} phases={b.phases} />
+                {"version" in map && map.version === 2 ? (
+                  <DetailedBattleMap map={map} sides={{ a: a.name, b: sideB.name }} phases={b.phases} />
+                ) : (
+                  <BattleAnimation map={map as BattleMapData} sides={{ a: a.name, b: sideB.name }} phases={b.phases} />
+                )}
               </div>
             )}
             <ol className="relative ml-2 border-l border-gold/25">

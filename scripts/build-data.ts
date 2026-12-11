@@ -10,7 +10,7 @@ import path from "node:path";
 import Ajv2020 from "ajv/dist/2020";
 import addFormats from "ajv-formats";
 import { existsSync } from "node:fs";
-import type { Battle, BattleMapData, BattlePoint, ImportedBattle } from "../src/lib/types";
+import type { Battle, BattleMapData, BattlePoint, DetailedMapData, ImportedBattle, LatLng } from "../src/lib/types";
 import { casualtyScore, figureMid, formatDate, fractionalYear, informativeDescription } from "../src/lib/format";
 import { project } from "../src/lib/projection";
 
@@ -58,13 +58,21 @@ for (const b of battles) {
 // Animated battle maps (data/maps/<id>.json): structural checks.
 const MAPS = path.join(ROOT, "data", "maps");
 let mapCount = 0;
+let detailedCount = 0;
 for (const file of existsSync(MAPS) ? readdirSync(MAPS).filter((f) => f.endsWith(".json")) : []) {
-  const m: BattleMapData = JSON.parse(readFileSync(path.join(MAPS, file), "utf8"));
+  const raw = JSON.parse(readFileSync(path.join(MAPS, file), "utf8")) as BattleMapData | DetailedMapData;
   const where = `maps/${file}`;
-  const battle = battles.find((b) => b.id === m.id);
-  if (`${m.id}.json` !== file) errors.push(`${where}: id does not match file name`);
-  if (!battle) { errors.push(`${where}: no battle "${m.id}"`); continue; }
-  if (!m.note?.trim()) errors.push(`${where}: note is required`);
+  const battle = battles.find((b) => b.id === raw.id);
+  if (`${raw.id}.json` !== file) errors.push(`${where}: id does not match file name`);
+  if (!battle) { errors.push(`${where}: no battle "${raw.id}"`); continue; }
+  if (!raw.note?.trim()) errors.push(`${where}: note is required`);
+  if ("version" in raw && raw.version === 2) {
+    errors.push(...checkDetailed(raw, battle, where));
+    mapCount++;
+    detailedCount++;
+    continue;
+  }
+  const m = raw as BattleMapData;
   const unitIds = new Set<string>();
   for (const u of m.units) {
     if (unitIds.has(u.id)) errors.push(`${where}: duplicate unit ${u.id}`);
@@ -158,4 +166,42 @@ mkdirSync(path.join(ROOT, "public", "data"), { recursive: true });
 writeFileSync(path.join(ROOT, "public", "data", "battles.json"), JSON.stringify(points));
 
 const byTier = [1, 2, 3].map((t) => points.filter((b) => b.t === t).length);
-console.log(`✓ ${points.length} battles valid (${battles.length} curated, ${imported.length} imported; tier 1: ${byTier[0]}, tier 2: ${byTier[1]}, tier 3: ${byTier[2]}; ${mapCount} animated maps) → public/data/battles.json`);
+console.log(`✓ ${points.length} battles valid (${battles.length} curated, ${imported.length} imported; tier 1: ${byTier[0]}, tier 2: ${byTier[1]}, tier 3: ${byTier[2]}; ${mapCount} animated maps, ${detailedCount} detailed) → public/data/battles.json`);
+
+function checkDetailed(m: DetailedMapData, battle: Battle, where: string): string[] {
+  const out: string[] = [];
+  const [w, s, e, n] = m.bbox;
+  const inBox = ([lat, lng]: LatLng) => lat >= s - 0.3 && lat <= n + 0.3 && lng >= w - 0.3 && lng <= e + 0.3;
+  if (!(w < e && s < n)) out.push(`${where}: bad bbox`);
+  for (const f of ["relief.webp", "base.json"])
+    if (!existsSync(path.join(ROOT, "public", "maps", m.id, f))) out.push(`${where}: missing public/maps/${m.id}/${f} (run scripts/detailed/basemap.py)`);
+  const ids = new Set<string>();
+  for (const u of m.units) {
+    if (ids.has(u.id)) out.push(`${where}: duplicate unit ${u.id}`);
+    ids.add(u.id);
+  }
+  const seen = new Set<string>();
+  let prev = "";
+  for (const [i, ev] of m.events.entries()) {
+    if (Number.isNaN(Date.parse(ev.t))) out.push(`${where}: event ${i} bad time ${ev.t}`);
+    if (ev.t < prev) out.push(`${where}: event ${i} is earlier than the one before`);
+    prev = ev.t;
+    if (ev.phase != null && !(ev.phase >= 0 && ev.phase < (battle.phases?.length ?? 0))) out.push(`${where}: event ${i} refers to missing phase ${ev.phase}`);
+    if (!ev.title || !ev.caption) out.push(`${where}: event ${i} needs a title and caption`);
+    for (const [id, st] of Object.entries(ev.units ?? {})) {
+      if (!ids.has(id)) out.push(`${where}: event ${i} moves unknown unit ${id}`);
+      if (!inBox(st.at)) out.push(`${where}: event ${i} puts ${id} outside the map`);
+      seen.add(id);
+    }
+    for (const [k, f] of Object.entries(ev.fronts ?? {})) if (f && f.length < 2) out.push(`${where}: event ${i} front ${k} needs two points`);
+    for (const [k, a] of Object.entries(ev.areas ?? {})) if (a && a.poly.length < 3) out.push(`${where}: event ${i} area ${k} needs three points`);
+    for (const a of ev.arrows ?? []) if (a.path.length < 2) out.push(`${where}: event ${i} arrow needs two points`);
+    if (ev.view) {
+      const [la, ln] = ev.view.center;
+      if (!(ev.view.zoom >= 1 && ev.view.zoom <= 6)) out.push(`${where}: event ${i} view zoom must be 1–6`);
+      if (la < s || la > n || ln < w || ln > e) out.push(`${where}: event ${i} view centre outside the map`);
+    }
+  }
+  for (const id of ids) if (!seen.has(id)) out.push(`${where}: unit ${id} never placed`);
+  return out;
+}

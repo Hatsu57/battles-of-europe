@@ -60,6 +60,31 @@ Fourteen Tier 1 battles have an animated schematic map on their page: Hastings, 
 
 The maps live in `data/maps/<battle-id>.json` (types in `src/lib/types.ts`, validated by `npm run data`). They are written with the small helpers in `scripts/maps/`; run `node scripts/maps/<file>.mjs` to regenerate them.
 
+## Detailed battle maps (modern battles)
+
+Ten modern battles have a detailed map instead: the Marne, Verdun, Jutland, Caporetto, Sedan 1940, Kursk, Normandy, Market Garden, the Bulge and Berlin. Each one shows:
+
+- real terrain at true scale;
+- towns at their real coordinates;
+- units with NATO-style symbols, moving smoothly between dated events, with hover cards for commander and role;
+- front lines and pockets that change shape over time;
+- a running clock, a draggable timeline and a camera that zooms in for close-up moments.
+
+Each map's note cites its sources and says that positions are approximate.
+
+- **Data:** `data/maps/<id>.json` (`version: 2`, type `DetailedMapData`), checked by `npm run data`.
+- **Authoring:** `scripts/detailed/battles/<id>.mjs`. Units are placed relative to real towns. Build the map with:
+
+  ```bash
+  NODE_USE_ENV_PROXY=1 node scripts/detailed/run.mjs <id>
+  ```
+
+  This geocodes places once with OpenStreetMap Nominatim; the results are cached in `scripts/detailed/geocode.json`.
+- **Terrain:** generated with `python3 scripts/detailed/basemap.py <id>`, which needs numpy, Pillow, pyshp and shapely, plus the Natural Earth shapefiles in `scripts/geo-src/`. It writes `public/maps/<id>/relief.webp` and `base.json`.
+  - Elevation comes from the free AWS Terrarium tiles.
+  - Rivers come from OpenStreetMap through Overpass. If Overpass is unavailable, the script falls back to Natural Earth rivers, and the map credits that source instead.
+  - Re-run the script later to get the more detailed OpenStreetMap rivers.
+
 ## SEO and sharing
 
 - Every page has a canonical URL, a description, Open Graph and Twitter/X card tags, and a 1200×630 share image (`/og/home`, `/og/battle/<id>`). Share images for Tier 1 and 2 are drawn at build time. Tier 3 images are drawn on first request and then cached.

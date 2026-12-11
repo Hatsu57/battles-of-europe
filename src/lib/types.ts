@@ -233,3 +233,74 @@ export interface MapStep {
   /** Highlighted areas, e.g. an encirclement. */
   zones?: { d: string; side: "a" | "b"; label?: string; lx?: number; ly?: number }[];
 }
+
+/* ---------- Detailed maps (version 2) ----------
+ * Drawn on real terrain at true scale: positions are [lat, lng]. Units move
+ * smoothly between events; fronts and areas morph between the events that
+ * define them. Canvas: 1000 units wide, height from the bounding box.
+ */
+export type LatLng = [number, number];
+
+export interface DetailedMapData {
+  id: string;
+  version: 2;
+  /** What the map is based on and how far to trust it. */
+  note: string;
+  scope: "tactical" | "operational" | "naval";
+  /** [west, south, east, north] in degrees. */
+  bbox: [number, number, number, number];
+  /** Clock style in the caption: hours (a battle of a day or two) or days. */
+  clock: "hour" | "day";
+  places: DetailedPlace[];
+  /** Free labels: rivers, seas, regions, ridges. */
+  labels?: { text: string; at: LatLng; kind: "river" | "sea" | "region" | "ridge"; rotate?: number }[];
+  units: DetailedUnit[];
+  events: DetailedEvent[];
+}
+
+export interface DetailedPlace {
+  label: string;
+  lat: number;
+  lng: number;
+  kind: "capital" | "city" | "town" | "village" | "point";
+  /** Label position relative to the dot (default right). */
+  pos?: "left" | "right" | "above" | "below";
+}
+
+export interface DetailedUnit {
+  id: string;
+  side: "a" | "b";
+  name: string;
+  /** Short label on the map (defaults to name). */
+  short?: string;
+  kind: "inf" | "armor" | "mech" | "cav" | "art" | "para" | "mtn" | "ship" | "fleet" | "air" | "hq";
+  echelon?: "army-group" | "army" | "corps" | "div" | "bde" | "regt" | "bn" | "squadron" | "fleet";
+  commander?: string;
+  /** One or two sentences for the hover card. Only facts the sources agree on. */
+  info?: string;
+  /** Draw the path it has travelled (used for fleets). */
+  trail?: boolean;
+}
+
+export interface DetailedUnitState {
+  at: LatLng;
+  s?: "ok" | "routed" | "surrendered" | "gone";
+}
+
+export interface DetailedEvent {
+  /** ISO date-time (local time of the battle). */
+  t: string;
+  phase?: number;
+  title: string;
+  caption: string;
+  units?: Record<string, DetailedUnitState>;
+  /** Front lines; null removes one. */
+  fronts?: Record<string, LatLng[] | null>;
+  /** Shaded areas (pockets, bridgeheads, salients); null removes one. */
+  areas?: Record<string, { side: "a" | "b"; poly: LatLng[]; label?: string } | null>;
+  arrows?: { side: "a" | "b"; kind: "attack" | "move" | "retreat" | "air"; path: LatLng[] }[];
+  /** Camera for this event: centre and zoom (1 = whole map). Omitted = whole map. */
+  view?: { center: LatLng; zoom: number };
+}
+
+export type AnyBattleMap = BattleMapData | DetailedMapData;

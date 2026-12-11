@@ -60,6 +60,29 @@ Fourteen Tier 1 battles have an animated schematic map on their page: Hastings, 
 
 The maps live in `data/maps/<battle-id>.json` (types in `src/lib/types.ts`, validated by `npm run data`). They are written with the small helpers in `scripts/maps/`; run `node scripts/maps/<file>.mjs` to regenerate them.
 
+## Historical borders
+
+The home map and the locator on each battle page show the borders of the battle's time, not today's.
+
+- **Home map:** the borders follow the end of the timeline window (pick "Napoleonic" and you see 1815). When a battle card is pinned, they follow that battle's date instead. A switch under the search box goes back to modern borders.
+- **Battle pages:** the locator shows the borders of the nearest earlier snapshot, labelled with its year.
+
+The borders are snapshots from the [historical-basemaps](https://github.com/aourednik/historical-basemaps) project (GPL-3.0): AD 100, 200 … 1000, 1100, 1200, 1279, 1300, 1400, 1492, 1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1871–1880, 1900, 1914, 1920, 1930, 1938 and 1945. The site always uses the latest snapshot before the date, so a battle of 1187 is shown on the borders of 1100. The 1945 snapshot shows the post-war occupation zones, so it only applies after May 1945.
+
+The data is drawn at world scale and has errors. Spot checks found some: in the 1300 and 1400 snapshots, Crécy and Agincourt fall inside the Holy Roman Empire, and the 1200 snapshot still shows a Fatimid Caliphate in the Levant. For that reason the site draws the borders but does not name the state a battle was fought in.
+
+To rebuild them:
+
+```bash
+git clone --depth 1 https://github.com/aourednik/historical-basemaps scripts/geo-src/historical-basemaps
+```
+
+```bash
+python3 scripts/prepare-borders.py
+```
+
+The script writes `public/geo/hist/`. Corrections, each with a reason, and spelling fixes for the labels go in `scripts/borders-fixes.json`. The first two correct the 1815 snapshot, which missed the new United Kingdom of the Netherlands.
+
 ## Detailed battle maps
 
 22 battles have a detailed map instead.

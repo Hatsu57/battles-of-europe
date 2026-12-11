@@ -106,13 +106,17 @@ export function FigureCell({ f }: { f?: Figure }) {
   );
 }
 
-export function Locator({ left, top, lat, lng, approx }: { left: number; top: number; lat: number; lng: number; approx: boolean }) {
+export function Locator({ left, top, lat, lng, approx, bordersYear }: { left: number; top: number; lat: number; lng: number; approx: boolean; bordersYear?: number }) {
   const fmt = (v: number, pos: string, neg: string) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? pos : neg}`;
   return (
     <figure className="glass relative overflow-hidden rounded-sm">
       <div className="relative aspect-[106/97] w-full bg-[#03060d]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/geo/locator.svg" alt="" className="absolute inset-0 h-full w-full" />
+        {bordersYear != null && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={`/geo/hist/locator-${bordersYear}.svg`} alt="" className="absolute inset-0 h-full w-full" />
+        )}
         <span className="absolute -translate-x-1/2 -translate-y-1/2" style={{ left: `${left}%`, top: `${top}%` }}>
           <span className="absolute left-1/2 top-1/2 block size-14 -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full bg-amber/25 blur-md" />
           <span className="relative block size-2.5 rounded-full bg-ivory shadow-[0_0_12px_4px_rgba(255,210,122,.8)]" />
@@ -124,6 +128,12 @@ export function Locator({ left, top, lat, lng, approx }: { left: number; top: nu
         </span>
         {approx && <span className="text-gold">approx. site</span>}
       </figcaption>
+      {bordersYear != null && (
+        <p className="border-t border-gold/15 px-3 py-2 text-[0.62rem] leading-snug text-mist">
+          <span className="font-mono uppercase tracking-[0.15em] text-gold">Borders c. {bordersYear}</span> · the nearest earlier snapshot. Approximate, from the
+          historical-basemaps project.
+        </p>
+      )}
     </figure>
   );
 }

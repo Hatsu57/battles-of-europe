@@ -55,10 +55,36 @@ interface Props {
   /** The map moved; new screen position of the highlighted star (null if none). */
   onMove: (a: StarAnchor | null) => void;
   onReady?: () => void;
+  /** Snapshot year of the historical borders to draw, or null for modern borders. */
+  bordersYear: number | null;
+}
+
+const HIST_LAYERS = ["hist-fill", "hist-line", "hist-label"];
+const histCache = new Map<number, Promise<FeatureCollection>>();
+const loadHist = (year: number) => {
+  let p = histCache.get(year);
+  if (!p) {
+    p = fetch(`/geo/hist/${year}.json`).then((r) => (r.ok ? (r.json() as Promise<FeatureCollection>) : Promise.reject(new Error(`borders ${year}`))));
+    p.catch(() => histCache.delete(year));
+    histCache.set(year, p);
+  }
+  return p;
+};
+
+function showBorders(map: MlMap, year: number | null, current: () => number | null) {
+  for (const id of HIST_LAYERS) map.setLayoutProperty(id, "visibility", year == null ? "none" : "visible");
+  map.setLayoutProperty("borders", "visibility", year == null ? "visible" : "none");
+  if (year == null) return;
+  loadHist(year)
+    .then((fc) => {
+      // A newer request may have superseded this one while it loaded.
+      if (current() === year) (map.getSource("hist") as GeoJSONSource | undefined)?.setData(fc);
+    })
+    .catch(() => {});
 }
 
 export default function BattleMap(props: Props) {
-  const { points, from, to, fade, highlightId, focus } = props;
+  const { points, from, to, fade, highlightId, focus, bordersYear } = props;
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MlMap | null>(null);
   const loaded = useRef(false);
@@ -96,7 +122,7 @@ export default function BattleMap(props: Props) {
         dragRotate: false,
         pitchWithRotate: false,
         touchPitch: false,
-        attributionControl: { compact: true, customAttribution: "Natural Earth" },
+        attributionControl: { compact: true, customAttribution: "Natural Earth · historical-basemaps" },
       });
       map.touchZoomRotate.disableRotation();
       map.addControl(new ml.NavigationControl({ showCompass: false }), "bottom-right");
@@ -157,6 +183,7 @@ export default function BattleMap(props: Props) {
         for (const layer of starLayers(MAJOR, MINOR)) map.addLayer(layer);
         loaded.current = true;
         syncState(map, latest.current);
+        showBorders(map, latest.current.bordersYear, () => latest.current.bordersYear);
         latest.current.onReady?.();
 
         // Slow "breathing" glow on Tier 1 stars.
@@ -212,6 +239,13 @@ export default function BattleMap(props: Props) {
   useEffect(() => {
     if (mapRef.current && loaded.current) syncState(mapRef.current, { from, to, fade, highlightId });
   }, [from, to, fade, highlightId]);
+
+  // Historical borders for the selected year (or modern borders).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !loaded.current) return;
+    showBorders(map, bordersYear, () => latest.current.bordersYear);
+  }, [bordersYear]);
 
   // Fly to a battle (e.g. arriving from a detail page via /?focus=id).
   useEffect(() => {

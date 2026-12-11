@@ -1,0 +1,47 @@
+{
+  "_comment": "Corrections applied on top of historical-basemaps by scripts/prepare-borders.py. Each fix moves the polygon part that contains `at` [lng, lat] to the named state. Keep a reason for every entry.",
+  "fixes": [
+    {
+      "year": 1815,
+      "at": [
+        4.9,
+        52.37
+      ],
+      "name": "United Kingdom of the Netherlands",
+      "reason": "The source leaves the northern Netherlands unnamed; the kingdom was created at the Congress of Vienna in 1815."
+    },
+    {
+      "year": 1815,
+      "at": [
+        4.35,
+        50.85
+      ],
+      "name": "United Kingdom of the Netherlands",
+      "reason": "The source still shows the former Austrian Netherlands as Austrian; the Congress of Vienna gave them to the new Kingdom of the Netherlands."
+    }
+  ],
+  "_comment_renames": "Spelling corrections for labels in the source data (applied to NAME and SUBJECTO).",
+  "renames": {
+    "Britany": "Brittany",
+    "Burgandy": "Burgundy",
+    "Cyraneica (UK Lybia)": "Cyrenaica (UK)",
+    "Fezzan (Frech Lybia)": "Fezzan (France)",
+    "Tripolitana (UK Lybia)": "Tripolitania (UK)",
+    "Irlanda": "Ireland",
+    "Castille": "Castile",
+    "Castilla": "Castile",
+    "Bukara Khanate": "Bukhara Khanate",
+    "Peshemegs": "Pechenegs",
+    "Kwarezm": "Khwarezm",
+    "Quazaq Khanate": "Kazakh Khanate",
+    "Tukular Caliphate": "Tukulor Empire",
+    "Mamluke Sultanate": "Mamluk Sultanate",
+    "Milano (Austria)": "Milan (Austria)",
+    "Austria Hungary": "Austria-Hungary",
+    "Rajastan": "Rajasthan",
+    "Turingians": "Thuringians",
+    "Boethuk": "Beothuk",
+    "Dumonii": "Dumnonii",
+    "Samoyèdes": "Samoyeds"
+  }
+}

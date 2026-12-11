@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { RelatedCard } from "@/lib/battles";
-import { formatDate, informativeDescription } from "@/lib/format";
+import { formatDate, fractionalYear, informativeDescription } from "@/lib/format";
+import { borderYear } from "@/lib/borders";
 import { TIER_LABEL, TYPE_LABEL } from "@/lib/labels";
 import { locatorPosition } from "@/lib/projection";
 import type { ImportedBattle } from "@/lib/types";
@@ -79,7 +80,7 @@ export default function ImportedView({ b, related }: { b: ImportedBattle; relate
           </Reveal>
 
           <Reveal delay={0.15}>
-            <Locator left={pos.left} top={pos.top} lat={b.location.lat} lng={b.location.lng} approx={b.location.confidence === "low"} />
+            <Locator left={pos.left} top={pos.top} lat={b.location.lat} lng={b.location.lng} approx={b.location.confidence === "low"} bordersYear={borderYear(fractionalYear(b.date.start))} />
             <Link href={`/?focus=${b.id}`} className="mt-3 flex items-center justify-between text-[0.78rem] text-mist transition hover:text-gold">
               Show on the atlas <span aria-hidden>→</span>
             </Link>

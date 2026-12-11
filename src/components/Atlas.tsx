@@ -6,6 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import type { BattlePoint } from "@/lib/types";
 import { ERAS, YEAR_MAX, YEAR_MIN, formatYear, windowEnd } from "@/lib/eras";
+import { borderYear } from "@/lib/borders";
 import type { StarAnchor } from "./map/BattleMap";
 import { activeFilterCount, applyFilters, DEFAULT_FILTERS, majorOnly, type Filters } from "@/lib/filters";
 import FilterPanel from "./FilterPanel";
@@ -26,6 +27,7 @@ export default function Atlas() {
   const [viewport, setViewport] = useState({ w: 1200, h: 800 });
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);
   const [panel, setPanel] = useState(false);
+  const [histBorders, setHistBorders] = useState(true);
 
   // Timeline
   const [from, setFrom] = useState(YEAR_MIN);
@@ -166,6 +168,9 @@ export default function Atlas() {
   };
 
   const showYear = playing || fade > 0;
+  // Borders follow the selected battle, otherwise the end of the timeline window.
+  const bordersFor = tip?.pinned ? tip.point.y : end;
+  const bordersYear = histBorders ? borderYear(bordersFor) : null;
   const nFilters = activeFilterCount(filters);
 
   return (
@@ -183,6 +188,7 @@ export default function Atlas() {
           onBackground={() => setTip(null)}
           onMove={onMove}
           onReady={() => setReady(true)}
+          bordersYear={bordersYear}
         />
       )}
       <div className="map-vignette absolute inset-0" />
@@ -253,6 +259,27 @@ export default function Atlas() {
           </button>
         </div>
 
+        <button
+          onClick={() => setHistBorders((h) => !h)}
+          aria-pressed={histBorders}
+          title="Switch between the borders of the selected year and today's borders"
+          className={`glass flex w-full items-center gap-2 rounded-sm px-3 py-1.5 text-left text-[0.75rem] transition ${histBorders ? "!border-gold/60 text-ivory" : "text-parchment/80 hover:text-ivory"}`}
+        >
+          <span className={`relative h-3.5 w-6 shrink-0 rounded-full border transition ${histBorders ? "border-gold bg-gold/30" : "border-slate"}`}>
+            <span className={`absolute top-1/2 size-2 -translate-y-1/2 rounded-full transition-all ${histBorders ? "left-3 bg-ivory shadow-[0_0_6px_rgba(245,158,11,.9)]" : "left-0.5 bg-mist"}`} />
+          </span>
+          <span className="flex-1">
+            {histBorders ? (
+              <>
+                Borders of <span className="font-mono text-gold">{bordersYear}</span>
+                <span className="text-mist">{tip?.pinned ? " · selected battle" : " · end of timeline"}</span>
+              </>
+            ) : (
+              "Historical borders (showing today's)"
+            )}
+          </span>
+        </button>
+
         <AnimatePresence mode="wait">
           {panel && points ? (
             <motion.div key="panel" initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6, transition: { duration: 0.12 } }} transition={{ duration: 0.2 }}>
@@ -281,7 +308,9 @@ export default function Atlas() {
                 </li>
               </ul>
               <p className="mt-2 max-w-[16rem] text-[0.68rem] leading-snug text-mist">
-                Brightness within each tier follows casualties (log scale). Modern borders shown dashed for reference.
+                Brightness within each tier follows casualties (log scale). {histBorders
+                  ? "Borders are approximate snapshots from the historical-basemaps project, the latest one before the selected year."
+                  : "Modern borders shown dashed for reference."}
               </p>
             </motion.aside>
           )}

@@ -1,4 +1,5 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from "maplibre-gl";
+import { BORDER_TINTS } from "@/lib/borders";
 
 /**
  * The basemap: self-hosted Natural Earth layers, pre-projected to LAEA Europe
@@ -34,6 +35,8 @@ export function baseStyle(): StyleSpecification {
       rivers: { type: "geojson", data: "/geo/rivers.json", tolerance: 0.25 },
       borders: { type: "geojson", data: "/geo/borders.json", tolerance: 0.25 },
       graticule: { type: "geojson", data: "/geo/graticule.json" },
+      // Historical borders for the selected year; filled in by BattleMap.
+      hist: { type: "geojson", data: { type: "FeatureCollection", features: [] }, tolerance: 0.2 },
     },
     layers: [
       { id: "sea", type: "background", paint: { "background-color": COLORS.sea } },
@@ -58,6 +61,25 @@ export function baseStyle(): StyleSpecification {
         paint: { "line-color": COLORS.river, "line-width": ["interpolate", ["linear"], ["zoom"], 2, 0.5, 8, 1.6] },
       },
       {
+        id: "hist-fill",
+        type: "fill",
+        source: "hist",
+        filter: ["!=", ["geometry-type"], "Point"],
+        paint: { "fill-color": ["match", ["get", "c"], ...BORDER_TINTS.flatMap((t, i) => [i, t]), BORDER_TINTS[0]] as unknown as ExpressionSpecification, "fill-opacity": 0.075 },
+      },
+      {
+        id: "hist-line",
+        type: "line",
+        source: "hist",
+        filter: ["!=", ["geometry-type"], "Point"],
+        layout: { "line-join": "round" },
+        paint: {
+          "line-color": "#c9a86a",
+          "line-width": ["interpolate", ["linear"], ["zoom"], 2, 0.6, 8, 1.5],
+          "line-opacity": ["case", ["==", ["get", "p"], 1], 0.28, 0.45],
+        },
+      },
+      {
         id: "borders",
         type: "line",
         source: "borders",
@@ -73,6 +95,29 @@ export function baseStyle(): StyleSpecification {
         type: "line",
         source: "land",
         paint: { "line-color": COLORS.coast, "line-width": ["interpolate", ["linear"], ["zoom"], 2, 0.6, 8, 1.4] },
+      },
+      {
+        id: "hist-label",
+        type: "symbol",
+        source: "hist",
+        filter: ["==", ["geometry-type"], "Point"],
+        layout: {
+          "text-field": ["get", "n"],
+          "text-font": ["sans"],
+          "text-transform": "uppercase",
+          "text-letter-spacing": 0.12,
+          "text-max-width": 7,
+          "text-size": ["interpolate", ["linear"], ["zoom"], 2, ["interpolate", ["linear"], ["get", "a"], 1, 7, 400, 11], 6, ["interpolate", ["linear"], ["get", "a"], 1, 10, 400, 15]],
+          "symbol-sort-key": ["-", 0, ["get", "a"]],
+          "text-padding": 4,
+        },
+        paint: {
+          "text-color": "#d8c7a0",
+          // Small states only appear as you zoom in.
+          "text-opacity": ["step", ["zoom"], ["case", [">=", ["get", "a"], 60], 0.5, 0], 3, ["case", [">=", ["get", "a"], 8], 0.5, 0], 4.5, ["case", [">=", ["get", "a"], 1.5], 0.5, 0], 6, 0.5],
+          "text-halo-color": "rgba(3, 6, 13, 0.85)",
+          "text-halo-width": 1.2,
+        },
       },
     ],
   };

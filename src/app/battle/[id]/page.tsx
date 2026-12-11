@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllBattles, getBattle, getBattleMap, getImportedBattle, getImportedBattles, getRelated, getRelatedForImported } from "@/lib/battles";
-import { formatDate } from "@/lib/format";
+import { formatDate, fractionalYear } from "@/lib/format";
+import { borderYear } from "@/lib/borders";
 import { TIER_LABEL, TYPE_LABEL } from "@/lib/labels";
 import { locatorPosition } from "@/lib/projection";
 import type { Battle, BattleMapData } from "@/lib/types";
@@ -137,7 +138,7 @@ export default async function BattlePage({ params }: PageProps<"/battle/[id]">) 
           </Reveal>
 
           <Reveal delay={0.15}>
-            <Locator left={pos.left} top={pos.top} lat={b.location.lat} lng={b.location.lng} approx={b.location.confidence === "low"} />
+            <Locator left={pos.left} top={pos.top} lat={b.location.lat} lng={b.location.lng} approx={b.location.confidence === "low"} bordersYear={borderYear(fractionalYear(b.date.start))} />
             <Link
               href={`/?focus=${b.id}`}
               className="mt-3 flex items-center justify-between text-[0.78rem] text-mist transition hover:text-gold"
